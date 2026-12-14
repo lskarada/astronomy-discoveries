@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.npz
+*.fits
+*.parquet
+*.tar.gz

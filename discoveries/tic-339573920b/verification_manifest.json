@@ -1,0 +1,94 @@
+{
+  "repository": "https://github.com/lskarada/astronomy-discoveries",
+  "object": "TIC 339573920 b (Gaia-BDASOI-00386 b)",
+  "author": "Lance Skarada (lance.skarada@gmail.com)",
+  "epistemic_status": "Archival candidate \u2014 externally unrefereed; vetted across 6+ public archives and a 4-role adversarial audit (unanimous GO, 2026-12-13). Formal confirmation requires speckle/AO imaging and 5-8 ground spectra.",
+  "mcmc_convergence": {
+    "coupled_max_split_rhat": 1.0074,
+    "coupled_min_n_over_tau": 127.7,
+    "decoupled_max_split_rhat": 1.0116,
+    "decoupled_min_n_over_tau": 82.6
+  },
+  "files": [
+    {
+      "path": "DISCOVERY.md",
+      "bytes": 5491,
+      "sha256": "c8e64d29cbacf9f1938a962b6d347f2e693070594089cc0abb46ca71d87fd8dc"
+    },
+    {
+      "path": "exofop_ctoi.csv",
+      "bytes": 1242,
+      "sha256": "c6e0201c7c4d9da8b4b3255766f0ee9fde489334e0ea058029a18c994640d569"
+    },
+    {
+      "path": "figures/fig1_rnaas_summary.png",
+      "bytes": 432947,
+      "sha256": "00a3d149324de96f91132d75ec4e61bde617ba203ea97241ed35319608595391"
+    },
+    {
+      "path": "figures/fig1_sed_and_hrd.png",
+      "bytes": 215006,
+      "sha256": "c92a5f2897fd0f821e376452105110040a71209f76ac5b0cde6e290e38e4db10"
+    },
+    {
+      "path": "figures/fig2_tess_s23_s50_joint_transit.png",
+      "bytes": 269305,
+      "sha256": "80bb88073c3ad65e0a83a9979211c1a6857b9d6028ee909e2f0bc72c6aa8390d"
+    },
+    {
+      "path": "figures/fig3_gaia_rv_and_robustness.png",
+      "bytes": 221483,
+      "sha256": "7547db822afc005f515e677d01a972e96b9e63cda209ca1101f0e150660e917b"
+    },
+    {
+      "path": "figures/fig4_posterior_and_mass_radius.png",
+      "bytes": 369489,
+      "sha256": "97eb9899fc7d57d5b53feb411e51571c24d95003dee66bfa0a477033a8a76799"
+    },
+    {
+      "path": "figures/fig5_archival_vetting_and_baseline.png",
+      "bytes": 312663,
+      "sha256": "cfaae7e28495b71c32796b772a8dc32d581ec791e874f05d573cd4543e8b138d"
+    },
+    {
+      "path": "figures/tic339573920_real_sky_portrait.png",
+      "bytes": 1074083,
+      "sha256": "554885781c4e19ac1fcd72e315772e28108e245bb5d78919e6d5c86a729da891"
+    },
+    {
+      "path": "figures/tic339573920b_artists_concept.jpg",
+      "bytes": 531281,
+      "sha256": "a7b5447894c395d58895f7936d577f7b6176bbd6b7e83c8540a80a1bb609f809"
+    },
+    {
+      "path": "results/bdasoi386_joint_mcmc_results.json",
+      "bytes": 48585,
+      "sha256": "e01eb05c1c6d24ed45ae187f10d03023c04c2604a3bc0c681cefabdbf742fad3"
+    },
+    {
+      "path": "results/precovery_and_fpp_summary.json",
+      "bytes": 2337,
+      "sha256": "40f4c4e1d0072b02f99dbbb4f201c9bfaa0a432fc3164ed52e6f220354cb7046"
+    },
+    {
+      "path": "scripts/make_rnaas_figure.py",
+      "bytes": 10757,
+      "sha256": "cc7e2a9b0be78298d91244d1f3ee26aa6607fad583c4804d558aab4e21ad2072"
+    },
+    {
+      "path": "scripts/step3_joint_mcmc_and_sed.py",
+      "bytes": 122520,
+      "sha256": "fe0af0a97bfeab048fbafd7976c400fd3c6b162f0e8e3d5ba4943fff385a43a9"
+    },
+    {
+      "path": "scripts/step4_fetch_precovery.py",
+      "bytes": 7818,
+      "sha256": "c2dc2756f1a3f20e932a873a993118f8ec8585cbfadc00c61bb8f3b9cea23f8c"
+    },
+    {
+      "path": "scripts/step4_precovery_and_fpp.py",
+      "bytes": 15729,
+      "sha256": "d4a7f9eeefddf9eba497dbd26317ee48f9aa6976da0f8c4730539f8af02708a4"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIC 339573920 b (Gaia-BDASOI-00386 b) — Verification Dossier</title>
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --ink: #191d24;
+    --muted: #58606d;
+    --border: #e3ddd0;
+    --accent: #1e3a5f;
+    --warm: #9a4a12;
+    --ok-bg: #edf7f1;
+    --ok-ink: #175c38;
+    --warn-bg: #fdf5e6;
+    --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 820px; }
+
+  .status-box {
+    background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309;
+    border-radius: 6px; padding: 0.9rem 1.1rem; margin-bottom: 1.6rem; font-size: 0.92rem;
+  }
+  .status-box strong { color: var(--warn-ink); }
+
+  .metrics {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem;
+  }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem;
+  }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.08rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+
+  .viewer {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.15rem; margin-bottom: 2.2rem;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  .tab {
+    font-family: var(--mono); font-size: 0.76rem; padding: 0.38rem 0.72rem;
+    border: 1px solid var(--border); border-radius: 5px; background: var(--bg);
+    color: var(--ink); cursor: pointer;
+  }
+  .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+  .art-tag {
+    display: inline-block; font-family: var(--mono); font-size: 0.72rem; font-weight: 700;
+    background: #fef2f2; color: #991b1b; border: 1px solid #fecaca;
+    padding: 0.15rem 0.5rem; border-radius: 4px; margin-right: 0.45rem;
+  }
+
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.85em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  pre {
+    background: #171b22; color: #e6edf3; padding: 0.95rem 1.1rem; border-radius: 7px;
+    overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; line-height: 1.5;
+  }
+  table {
+    width: 100%; border-collapse: collapse; background: var(--card);
+    border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+    font-size: 0.86rem; margin-bottom: 1.25rem;
+  }
+  th, td { text-align: left; padding: 0.62rem 0.8rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.73rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+
+  .cite-box {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>tic-339573920b</code></div>
+
+  <div class="badges">
+    <span class="badge b-warn">Archival Candidate · Externally Unrefereed</span>
+    <span class="badge b-ok">4-Agent Adversarial Audit: GO (2026-12-13)</span>
+    <span class="badge b-neutral">MCMC Split-Rhat ≤ 1.012</span>
+    <span class="badge b-neutral">Unassociated BEB FPP &lt; 10⁻⁸</span>
+  </div>
+
+  <h1>TIC 339573920 b (Gaia-BDASOI-00386 b)</h1>
+  <p class="lede">
+    Candidate room-temperature, 74.156-day transiting brown dwarf orbiting a K7 dwarf (375 ly away) in a gyrochronology-dated wide binary (WDS 13563+1148 / TYC 903-367-1). Discovered independently from public ESA Gaia DR4 + NASA TESS archives by <strong>Lance Skarada</strong>.
+  </p>
+
+  <div class="status-box">
+    <strong>Epistemic Status:</strong> Strong multi-instrument archival <strong>candidate</strong> (zero prior entries across ExoFOP-TESS, NASA Exoplanet Archive, SIMBAD, VizieR, Gaia DR4 transit/EB tables, or arXiv:2612.06171). Not yet formally confirmed: high-resolution <strong>speckle/AO imaging</strong> is needed to rule out an unresolved &lt;1″ M-dwarf tertiary (which could dilute R₂ by ~4–8%), and <strong>5–8 ground spectra</strong> (V = 13.0) are needed to pin host [Fe/H], eccentricity, and TYC 903-367-1's v sin i.
+  </div>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="label">Orbital Period</div>
+      <div class="val">74.15635 ± 0.00021 d</div>
+      <div class="note">±18 s; TESS S23 &amp; S50 (SNR 79.5)</div>
+    </div>
+    <div class="metric">
+      <div class="label">Dynamical Mass M₂</div>
+      <div class="val">50.6 (+4.5/−3.9) M_Jup</div>
+      <div class="note">Astro 51.5 · RV-only 48.5 · a0_h3 46.4</div>
+    </div>
+    <div class="metric">
+      <div class="label">Equatorial Radius R₂</div>
+      <div class="val">0.965 ± 0.065 R_Jup</div>
+      <div class="note">±0.057 stat; incl. ±0.005 PSF sys</div>
+    </div>
+    <div class="metric">
+      <div class="label">Equilibrium Temp</div>
+      <div class="val">295 ± 10 K</div>
+      <div class="note">Room temperature (S = 1.27 S⊕)</div>
+    </div>
+    <div class="metric">
+      <div class="label">Exact z → −z Ω-Flip</div>
+      <div class="val">6.2σ / 11.2σ rejected</div>
+      <div class="note">Free jitter / zero jitter (LOO 5.9–6.6σ)</div>
+    </div>
+    <div class="metric">
+      <div class="label">Co-Eval Wide Binary Age</div>
+      <div class="val">~1.0–2.0 Gyr</div>
+      <div class="note">Matches Sonora Bobcat (+0.9–1.7σ)</div>
+    </div>
+  </div>
+
+  <div class="viewer">
+    <div class="tabs" id="figTabs">
+      <button class="tab active" data-src="./assets/fig1_rnaas_summary.png" data-art="0" data-cap="Four-panel summary: (a) clean pre-step TESS S23 &amp; S50 transits (combined SNR = 79.5), (b) 27 raw Gaia DR4 RVS epochs breaking the sky-invariant z → −z nodal flip at 6.2σ free jitter / 11.2σ zero jitter, (c) astrometry-only vs RV-only vs joint dynamical mass, (d) mass–radius vs exact Marley+2021 Sonora Bobcat [M/H]=0 tracks.">4-Panel Summary</button>
+      <button class="tab" data-src="./assets/fig2_tess_s23_s50_joint_transit.png" data-art="0" data-cap="Corner-sky (x≤1, y≤1), fixed-pedestal (c₀=0) Moffat PSF deblending anchored to TICv8.2 (FR = 0.2120), strictly excluding S23 post-focus-step cadences (t ≥ 1936.14). Residuals are flat (1.64 ppt S50, 2.18 ppt S23) and WCS diff-image centroids sit 0.7″±1.8″ (S50) and 1.8″±2.8″ (S23) on target (&gt;15σ off TYC 903-367-1).">TESS Transits</button>
+      <button class="tab" data-src="./assets/fig3_gaia_rv_and_robustness.png" data-art="0" data-cap="Left: 27 raw Gaia DR4 EPOCH_RVS velocities crossing downward right through TESS primary transit. Right: full 27-point leave-one-out jackknife proving K₁ and the 6.2σ Ω-flip rejection (LOO 5.9–6.6σ) are not driven by any single epoch (outlier_status=8 sits at z = −0.06 with zero impact).">Gaia RVs &amp; LOO</button>
+      <button class="tab" data-src="./assets/fig4_posterior_and_mass_radius.png" data-art="0" data-cap="Left: (e, ω₁) posterior vs Gaia DR4 NSS and LIA (astro+RVS). Middle: Astrometry-only (51.5 M_Jup) vs independent RV-only (48.5 M_Jup, 99.4% &lt; 80) vs joint (50.6 M_Jup) + detrended a0_h3 (46.4 M_Jup). Right: Marley+2021 Sonora Bobcat cooling tracks.">Mass &amp; Cooling</button>
+      <button class="tab" data-src="./assets/fig5_archival_vetting_and_baseline.png" data-art="0" data-cap="68-year archival sky imaging (1954 POSS1 Red 4.0″ East PM shift, 1989 DSS2 Red, 2012 Pan-STARRS1 i; SDSS DR16 empty 1″–23.2″ down to r = 22.0) + 6-year RV residual baseline (27 Gaia RVS + 2 LAMOST DR7 K7 spectra; Gaia DR3 RUWE 1.30 collapses to DR4 2-body GOF −0.20).">68-Yr Plates &amp; RVs</button>
+      <button class="tab" data-src="./assets/fig1_sed_and_hrd.png" data-art="0" data-cap="9-band dereddened SED (Gaia + 2MASS + AllWISE at A_V = 0.085; PS1 excluded due to bright saturation; zero mid-IR excess) and co-eval Gaia DR4 CMD for wide binary WDS 13563+1148 (5,243 AU).">9-Band SED &amp; CMD</button>
+      <button class="tab" data-src="./assets/tic339573920_real_sky_portrait.png" data-art="0" data-cap="Actual archival telescope photons of the wide binary system (375 ly away) from DSS2 Red (2′×2′) and Pan-STARRS1 g+i (60″×60″). The brown dwarf's 0.0027″ orbit is unresolved inside TIC 339573920's disk.">Real Sky Photo</button>
+      <button class="tab" data-src="./assets/tic339573920b_artists_concept.jpg" data-art="1" data-cap="Scientifically grounded visualization of the cool (~295 K) banded brown dwarf transiting its warm orange-red K7 dwarf host star, with the brighter golden G8V wide binary partner TYC 903-367-1 sparkling in the distant upper-left sky (5,243 AU away).">Artist's Concept</button>
+    </div>
+    <div class="fig-stage">
+      <img id="figImg" src="./assets/fig1_rnaas_summary.png" alt="Diagnostic figure">
+      <div class="fig-cap" id="figCap">Four-panel summary: (a) clean pre-step TESS S23 &amp; S50 transits (combined SNR = 79.5), (b) 27 raw Gaia DR4 RVS epochs breaking the sky-invariant z → −z nodal flip at 6.2σ free jitter / 11.2σ zero jitter, (c) astrometry-only vs RV-only vs joint dynamical mass, (d) mass–radius vs exact Marley+2021 Sonora Bobcat [M/H]=0 tracks.</div>
+    </div>
+  </div>
+
+  <h2>Why It Survived Adversarial Vetting</h2>
+  <ul>
+    <li><strong>Two real, on-target TESS transits (10 orbits apart):</strong> QLP Sector 50 recovers S50 (SNR 36.2), while TESS-SPOC Sector 23 masked <code>BTJD 1935.224–1936.141</code> right across the S23 transit before a +3.3% spacecraft focus jump at <code>BTJD 1936.14</code>. Both dips are blatant in raw un-detrended pixels (S23 ranks #1 blindly across the entire sector), match in depth to 470 ppm (<code>2.72%</code> vs <code>2.67%</code>), and localize on-target (&gt;15σ off <code>TYC 903-367-1</code>).</li>
+    <li><strong>Three independent dynamical mass checks below 80 M_Jup:</strong> Gaia astrometry alone gives <code>51.5 ± 3.6 M_Jup</code>, 27 raw Gaia DR4 RVS epochs alone give <code>48.5 ± 10.9 M_Jup</code> (<code>99.4% &lt; 80</code>), and the joint fit gives <code>50.6 (+4.5/−3.9) M_Jup</code> (<code>100% &lt; 80</code>; detrended <code>a0_h3</code> gives <code>46.4 ± 3.9 M_Jup</code>).</li>
+    <li><strong>Six+ public archives checked:</strong> Two archival <strong>LAMOST DR7</strong> ground spectra (<code>2014-03-26</code> SNR_i=99; <code>2018-01-05</code> SNR_i=59) independently confirm a <strong>K7 dwarf</strong> (<code>log g = 4.78 ± 0.07</code>). Fitting the single 74.16 d orbit collapses Gaia DR3 <code>RUWE = 1.300</code> to DR4 <code>astrometric_gof_al = −0.202</code> (<code>ipd_frac_multi_peak = 0</code>), with no 5-yr RV drift (<code>−0.51 ± 0.37 km/s/yr</code>). SDSS DR16 &amp; Pan-STARRS1 rule out any source between 1″ and 23.2″ down to <code>r = 22.0</code> (&lt;0.02% flux). Non-circular unassociated BEB chance-coincidence probability is <strong><code>FPP_BEB &lt; 10⁻⁸</code></strong>.</li>
+    <li><strong>Co-eval wide-binary age benchmark:</strong> Physically bound (<code>WDS 13563+1148</code> / El-Badry+2021, 5,243 AU) to constant-RV G8V star <code>TYC 903-367-1</code> (<code>TIC 339573918</code>), whose <code>13.5–14.0 d</code> starspot period in Gaia DR4, 9 ASAS-SN seasons, and TESS S50+S23 implies a co-eval age of <code>~1.0–2.0 Gyr</code> (thin-disk UVW + quiet GALEX NUV; caveat: 27.1 d double-dip harmonic would give ~3.5–4.5 Gyr).</li>
+  </ul>
+
+  <h2>Converged Posterior Parameters (48 Walkers × 44,000 Steps)</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Value</th><th>Parameter</th><th>Value</th></tr></thead>
+    <tbody>
+      <tr><td>Gaia DR4 / TIC ID</td><td><code>3727609748355971584</code> / <code>339573920</code></td><td><code>t0_S50</code> (BJD_TDB)</td><td><code>2459677.12571 ± 0.00078</code></td></tr>
+      <tr><td>J2000 RA, Dec</td><td><code>13:56:22.84</code>, <code>+11:47:36.51</code></td><td>Orbital period <code>P</code></td><td><code>74.15635 ± 0.00021 d</code></td></tr>
+      <tr><td>Distance <code>d</code></td><td><code>115.13 ± 0.12 pc</code></td><td>Radius ratio <code>R₂/R₁</code></td><td><code>0.1549 ± 0.0028</code> (stat) / <code>±0.0057</code> (tot)</td></tr>
+      <tr><td>Host SpT, <code>T_eff</code>, <code>[Fe/H]</code></td><td>K7V, <code>4230 ± 120 K</code>, <code>0.00 to +0.25</code></td><td>Duration <code>T₁₄</code>, <code>T₂₃</code></td><td><code>5.28 (+0.11/−0.10) h</code>, <code>3.67 (+0.12/−0.15) h</code></td></tr>
+      <tr><td>Host <code>M₁</code>, <code>R₁</code> (<code>ρ=+0.85</code>)</td><td><code>0.641 ± 0.039 M☉</code>, <code>0.640 ± 0.034 R☉</code></td><td>Impact param <code>b</code>, inc <code>i</code></td><td><code>0.37 (+0.11/−0.19)</code>, <code>89.76 (+0.12/−0.07)°</code></td></tr>
+      <tr><td>Eccentricity <code>e</code>, <code>ω₁</code></td><td><code>0.144 (+0.056/−0.051)</code>, <code>112.9° (+17.9/−12.3)</code></td><td><code>a</code>, <code>K₁</code></td><td><code>0.3051 ± 0.0062 AU</code>, <code>3.18 (+0.23/−0.20) km/s</code></td></tr>
+      <tr><td><strong>Companion Mass <code>M₂</code></strong></td><td><strong><code>50.6 (+4.5/−3.9) M_Jup</code></strong></td><td><strong>Companion Radius <code>R₂</code></strong></td><td><strong><code>0.965 ± 0.057</code> (stat) / <code>±0.065</code> (tot) <code>R_Jup</code></strong></td></tr>
+      <tr><td><strong>Equilibrium Temp <code>T_eq</code></strong></td><td><strong><code>295 ± 10 K</code></strong> (<code>S = 1.27 S⊕</code>)</td><td>MCMC Diagnostics</td><td><code>max Split-Rhat = 1.0074</code>, <code>min N/τ = 127.7</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Upcoming Geocentric UTC Full-Transit Windows (2027–2028)</h2>
+  <table>
+    <thead><tr><th>Cycle</th><th>Geocentric UTC Mid-Transit</th><th>1σ Unc.</th><th>LTT (min)</th><th>Verified Full-Transit Sites (Depth ~28 mmag, T₁₄ = 5.28 h)</th></tr></thead>
+    <tbody>
+      <tr><td><code>+24</code></td><td>2027-02-20 08:58 UTC</td><td>±7.6 min</td><td>+4.8</td><td>Partial only (Americas: McDonald, KPNO, Chile)</td></tr>
+      <tr><td><code>+25</code></td><td><strong>2027-05-05 12:41 UTC</strong></td><td>±7.9 min</td><td>+7.2</td><td><strong>FULL at Siding Spring Observatory (Australia)</strong>; partial Hawaii/East Asia</td></tr>
+      <tr><td><code>+29</code></td><td><strong>2028-02-26 03:43 UTC</strong></td><td>±9.1 min</td><td>+5.3</td><td><strong>FULL at La Palma (Canary Islands)</strong>; partial SAAO</td></tr>
+      <tr><td><code>+30</code></td><td><strong>2028-05-10 07:27 UTC</strong></td><td>±9.4 min</td><td>+6.9</td><td><strong>FULL at KPNO &amp; McDonald (US Southwest)</strong>; partial Hawaii</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Verification Artifacts &amp; Reproduction</h2>
+  <ul>
+    <li><strong>Full Source Code &amp; JSON Posteriors:</strong> <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/tic-339573920b"><code>github.com/lskarada/astronomy-discoveries/discoveries/tic-339573920b</code></a></li>
+    <li><strong>SHA-256 Artifact Manifest:</strong> <a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a></li>
+    <li><strong>ExoFOP-TESS CTOI CSV Row:</strong> <a href="./assets/exofop_ctoi.csv"><code>exofop_ctoi.csv</code></a> · <a href="https://exofop.ipac.caltech.edu/tess/target.php?id=339573920">ExoFOP Target Page</a></li>
+  </ul>
+  <pre># Clone and inspect exact JSON posteriors + SHA-256 verification manifest
+git clone https://github.com/lskarada/astronomy-discoveries.git
+cd astronomy-discoveries/discoveries/tic-339573920b
+shasum -a 256 scripts/*.py results/*.json exofop_ctoi.csv</pre>
+
+  <div class="cite-box">
+    <strong>Citation &amp; Provenance:</strong> If referencing this candidate, please credit <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>) and link <code>https://lskarada.github.io/astronomy-discoveries/tic-339573920b/</code> plus the GitHub repository commit. Built using public ESA Gaia DR4, NASA TESS, LAMOST DR7, SDSS, Pan-STARRS1, ZTF, ASAS-SN, 2MASS, AllWISE, GALEX, and POSS1/DSS2 archives with AI-assisted pipelines verified by a 4-role adversarial audit (pixels, orbits/RVs, stellar/age physics, live scoop checks).
+  </div>
+</div>
+
+<script>
+const img = document.getElementById('figImg');
+const cap = document.getElementById('figCap');
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    img.src = btn.dataset.src;
+    cap.innerHTML = (btn.dataset.art === '1' ? '<span class="art-tag">ARTIST\'S CONCEPT — NOT A TELESCOPE PHOTO</span>' : '') + btn.dataset.cap;
+  });
+});
+</script>
+</body>
+</html>
