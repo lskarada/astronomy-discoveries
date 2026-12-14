@@ -75,14 +75,14 @@
     "z_score": -1.3597526252705523
   },
   "non_circular_beb_fpp": {
-    "P_gaia_only": 74.01759144175297,
-    "eP_gaia_only": 0.13971546,
-    "dP_tess_minus_gaia": 0.1387553217750508,
-    "dt0_tess_minus_gaia_d": 1.1769681069999933,
+    "P_gaia_only": 74.01759124600018,
+    "eP_gaia_only": 0.13724071,
+    "dP_tess_minus_gaia": 0.13875551752784077,
+    "dt0_tess_minus_gaia_d": 1.1769854417070746,
     "max_beb_G_100pct": 16.59,
     "p_beb_within_0p7arcsec": 8.908451390387723e-07,
-    "p_period_match": 0.011325588196958314,
-    "p_phase_match": 0.09925707515665139,
-    "combined_unassociated_beb_fpp": 1.0014388940052526e-09
+    "p_period_match": 0.011124980509879777,
+    "p_phase_match": 0.09779430735468277,
+    "combined_unassociated_beb_fpp": 9.692036666038306e-10
   }
 }

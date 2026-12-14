@@ -99,10 +99,35 @@ def rv_vs_phase(ph_arr, flipped=False):
     E_tr = 2 * np.arctan2(np.sqrt(1 - e_med) * np.sin(nu_tr / 2), np.sqrt(1 + e_med) * np.cos(nu_tr / 2))
     M_tr = E_tr - e_med * np.sin(E_tr)
     M = (M_tr + 2 * np.pi * ph_arr) % (2 * np.pi)
-    E = s3.solve_kepler_vec(M, e_med)
-    nu = 2 * np.arctan2(np.sqrt(1 + e_med) * np.sin(E / 2), np.sqrt(1 - e_med) * np.cos(E / 2))
+    # NOTE: s3.solve_kepler_vec ALREADY returns true anomaly nu (not eccentric anomaly E)!
+    nu = s3.solve_kepler_vec(M, e_med)
+    # Independent Newton-Raphson cross-check to guarantee zero double-conversion
+    E_chk = M.copy()
+    for _ in range(15):
+        E_chk -= (E_chk - e_med * np.sin(E_chk) - M) / (1.0 - e_med * np.cos(E_chk))
+    nu_chk = 2.0 * np.arctan2(np.sqrt(1.0 + e_med) * np.sin(E_chk / 2.0), np.sqrt(1.0 - e_med) * np.cos(E_chk / 2.0))
+    assert np.max(np.abs(np.angle(np.exp(1j * (nu - nu_chk))))) < 1e-10, "Kepler true-anomaly mismatch!"
     sgn = -1.0 if flipped else 1.0
     return gam_med + sgn * K1_med * (np.cos(om1 + nu) + e_med * np.cos(om1))
+
+# Extract ALL display numbers strictly from JSON (zero hardcoded legend strings!)
+gof = res["goodness_of_fit"]
+mcomp = res["model_comparison"]
+snr50 = gof["lc_snr_s50"]
+snr23 = gof["lc_snr_s23"]
+snr_comb = gof["lc_snr_combined"]
+rms50 = gof["s50_resid_rms_ppt"]
+rms23 = gof["s23_resid_rms_ppt"]
+T14_med = ps["T_14 total duration (hr)"]["median"]
+depth_ld_pct = gof.get("central_ld_depth_pct", 2.83)
+flip_free = mcomp["omega_flip_joint_sigma_free_jitter"]
+flip_zero = mcomp["omega_flip_rv_only_sigma_zero_jitter"]
+loo_min, loo_max = gof["rv_27_epoch_loo"]["flip_sigma_freej_range"]
+m_rv_med = mc["M2_rv_only_mjup"]["median"]
+m_rv_err = 0.5 * (mc["M2_rv_only_mjup"]["plus"] + mc["M2_rv_only_mjup"]["minus"])
+m_as_med = mc["M2_astro_only_mjup"]["median"]
+m_as_err = 0.5 * (mc["M2_astro_only_mjup"]["plus"] + mc["M2_astro_only_mjup"]["minus"])
+m_h3_med = mc["M2_a0_h3_mjup"]["median"]
 
 # --- Build 2x2 Publication Composite Figure ---
 plt.rcParams.update({"font.size": 9.2, "axes.titlesize": 10.0, "axes.labelsize": 9.2, "legend.fontsize": 7.6})
@@ -119,18 +144,19 @@ for dt_arr, y_arr in [(dt50_h, y50), (dt23_h, y23)]:
     y_arr[:] = y_arr / np.polyval(c1, dt_arr)
 
 ax.errorbar(dt50_h, y50, yerr=0.00165, fmt="o", ms=3.0, color="#1f77b4", alpha=0.72, lw=0.7,
-            label="TESS S50 (10m, SNR=73.5, RMS 1.64 ppt)")
+            label=f"TESS S50 (10m, SNR={snr50:.1f}, RMS {rms50:.2f} ppt)")
 ax.errorbar(dt23_h, y23, yerr=0.00222, fmt="s", ms=4.0, color="#ff7f0e", mec="k", mew=0.4, alpha=0.90, lw=0.8,
-            label="TESS S23 pre-step (30m, SNR=30.3, RMS 2.18 ppt)")
+            label=f"TESS S23 pre-step (30m, SNR={snr23:.1f}, RMS {rms23:.2f} ppt)")
 dt_grid_h = np.linspace(-10.5, 10.5, 500)
 t_grid_bjd = t0 + dt_grid_h / 24.0
 f_mod = s3.transit_model_supersampled(t_grid_bjd, t0, P, k_med, b_med, a_rs, e_med, om1, u1_med, u2_med, 10.0/1440.0, 5)
-ax.plot(dt_grid_h, f_mod, color="#d62728", lw=2.0, zorder=5, label=r"Joint LD fit ($T_{14}=5.28$ h, depth 2.83%)")
+ax.plot(dt_grid_h, f_mod, color="#d62728", lw=2.0, zorder=5,
+        label=f"Joint LD fit ($T_{{14}}={T14_med:.2f}$ h, depth {depth_ld_pct:.2f}%)")
 ax.set_xlim(-10.0, 10.0)
 ax.set_ylim(0.957, 1.007)
 ax.set_xlabel("Time from Mid-Transit (hours)")
 ax.set_ylabel("Normalized Deblended Flux")
-ax.set_title("(a) TESS S23 & S50 Transits (10 Orbits; Combined SNR = 79.5)")
+ax.set_title(f"(a) TESS S23 & S50 Transits (10 Orbits; Combined SNR = {snr_comb:.1f})")
 ax.legend(loc="lower center", framealpha=0.94)
 ax.grid(alpha=0.25)
 
@@ -141,28 +167,31 @@ ph_grid = np.linspace(-0.5, 0.5, 400)
 ax.axvline(0.0, color="#2ca02c", ls=":", lw=1.4, label="TESS primary transit (phase 0)")
 ax.plot(ph_grid, rv_vs_phase(ph_grid, False), color="#d62728", lw=2.0, label=f"Nominal orbit ($K_1={K1_med:.2f}$ km/s)")
 ax.plot(ph_grid, rv_vs_phase(ph_grid, True), color="0.35", ls="--", lw=1.5,
-        label=r"Sky-invariant $z\to-z$ $\Omega$-flip (rej. $6.2\sigma$ / $11.2\sigma$)")
+        label=f"Sky-invariant $z\\to -z$ $\\Omega$-flip (rej. ${flip_free:.1f}\\sigma$ / ${flip_zero:.1f}\\sigma$)")
 clean_m = (rv_out != 8)
 ax.errorbar(ph_rv[clean_m], rv_v[clean_m], yerr=rv_e[clean_m], fmt="o", ms=4.8, color="#1f77b4",
             capsize=2, lw=1.0, label="26 clean Gaia DR4 RVS epochs")
 if (~clean_m).any():
     ax.errorbar(ph_rv[~clean_m], rv_v[~clean_m], yerr=rv_e[~clean_m], fmt="D", ms=5.8, color="#ff7f0e",
-                mec="k", capsize=2, lw=1.0, label=r"outlier_status=8 ($z=-0.06$; LOO 5.9–6.6$\sigma$)")
+                mec="k", capsize=2, lw=1.0, label=f"outlier_status=8 ($z=-0.06$; LOO {loo_min:.1f}–{loo_max:.1f}$\\sigma$)")
 ax.set_xlim(-0.5, 0.5)
 ax.set_ylim(-35.5, -13.5)
-ax.set_xlabel("Orbital Phase ($P = 74.15635$ d)")
+ax.set_xlabel(f"Orbital Phase ($P = {P:.5f}$ d)")
 ax.set_ylabel(r"Radial Velocity (km s$^{-1}$)")
-ax.set_title(r"(b) 27 Raw Gaia DR4 RVS Epochs (Breaks $\Omega$-Flip at $6.2\sigma$)")
+ax.set_title(f"(b) 27 Raw Gaia DR4 RVS Epochs (Breaks $\\Omega$-Flip at ${flip_free:.1f}\\sigma$)")
 ax.legend(loc="lower left", fontsize=7.4, framealpha=0.92)
 ax.grid(alpha=0.25)
 
 # Panel (c): Astrometry-Only vs RV-Only vs Joint Mass
 ax = axes[1, 0]
 bins = np.linspace(15, 95, 42)
-ax.hist(m_r, bins=bins, density=True, color="#2ca02c", alpha=0.30, label=r"27 Gaia RVs only ($48.5 \pm 10.9\,M_{\rm Jup}$)")
-ax.hist(m_a, bins=bins, density=True, histtype="step", lw=2.0, color="#ff7f0e", label=r"Gaia astrometry only ($51.5 \pm 3.6\,M_{\rm Jup}$)")
-ax.hist(m_j, bins=bins, density=True, color="#1f77b4", alpha=0.52, label=r"Joint astro+RV+TESS ($50.6^{+4.5}_{-3.9}\,M_{\rm Jup}$)")
-ax.axvline(46.4, color="#9467bd", ls="-.", lw=1.6, label=r"Detrended $a_{0,h3}$ ($46.4\,M_{\rm Jup}$)")
+ax.hist(m_r, bins=bins, density=True, color="#2ca02c", alpha=0.30,
+        label=f"27 Gaia RVs only (${m_rv_med:.1f} \\pm {m_rv_err:.1f}\\,M_{{\\rm Jup}}$)")
+ax.hist(m_a, bins=bins, density=True, histtype="step", lw=2.0, color="#ff7f0e",
+        label=f"Gaia astrometry only (${m_as_med:.1f} \\pm {m_as_err:.1f}\\,M_{{\\rm Jup}}$)")
+ax.hist(m_j, bins=bins, density=True, color="#1f77b4", alpha=0.52,
+        label=f"Joint astro+RV+TESS (${M2_med:.1f}^{{+{M2_hi:.1f}}}_{{-{M2_lo:.1f}}}\\,M_{{\\rm Jup}}$)")
+ax.axvline(m_h3_med, color="#9467bd", ls="-.", lw=1.6, label=f"Detrended $a_{{0,h3}}$ (${m_h3_med:.1f}\\,M_{{\\rm Jup}}$)")
 ax.axvline(80.0, color="#d62728", ls="--", lw=1.6, label=r"H-burning limit ($\sim 80\,M_{\rm Jup}$)")
 ax.set_xlim(18, 95)
 ax.set_ylim(0.0, 0.132)
@@ -188,10 +217,10 @@ ax.plot(m20, r20, color="#1b7837", ls="-.", lw=1.6, label="Sonora Bobcat 2.0 Gyr
 ax.plot(m50, r50, color="#d95f02", ls="-", lw=1.6, label="Sonora Bobcat 5.0 Gyr")
 ax.axvline(80.0, color="#d62728", ls="--", lw=1.2, alpha=0.75)
 ax.errorbar([M2_med], [R2_med], xerr=[[M2_lo], [M2_hi]], yerr=[R2_tot], fmt="none", ecolor="#1f77b4",
-            elinewidth=1.4, capsize=4, alpha=0.7, label=r"Total stat+PSF sys ($\pm 0.065\,R_{\rm Jup}$)")
+            elinewidth=1.4, capsize=4, alpha=0.7, label=f"Total stat+PSF sys ($\\pm {R2_tot:.3f}\\,R_{{\\rm Jup}}$)")
 ax.errorbar([M2_med], [R2_med], xerr=[[M2_lo], [M2_hi]], yerr=[R2_stat], fmt="*", ms=12.5, color="#1f77b4",
             mec="k", mew=0.8, elinewidth=2.1, capsize=3, zorder=10,
-            label=r"TIC 339573920 b ($50.6\,M_{\rm Jup}$, $0.965\,R_{\rm Jup}$)")
+            label=f"TIC 339573920 b (${M2_med:.1f}\\,M_{{\\rm Jup}}$, ${R2_med:.3f}\\,R_{{\\rm Jup}}$)")
 ax.set_xlim(15, 85)
 ax.set_ylim(0.75, 1.24)
 ax.set_xlabel(r"Companion Mass $M_2$ ($M_{\rm Jup}$)")

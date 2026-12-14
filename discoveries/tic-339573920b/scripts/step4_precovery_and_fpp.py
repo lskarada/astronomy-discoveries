@@ -40,7 +40,9 @@ for idx, r in nss.iterrows():
 
 # Pick OrbitalAlternative (the one used in Gaia k1_a0 and our 7x7 covariance)
 sol_col = "solution_type" if "solution_type" in nss.columns else ("nss_solution_type" if "nss_solution_type" in nss.columns else None)
-if sol_col and (nss[sol_col] == "Orbital").any():
+if sol_col and (nss[sol_col] == "OrbitalAlternative").any():
+    row_orb = nss[nss[sol_col] == "OrbitalAlternative"].iloc[0]
+elif sol_col and (nss[sol_col] == "Orbital").any():
     row_orb = nss[nss[sol_col] == "Orbital"].iloc[0]
 else:
     row_orb = nss.iloc[0]
@@ -48,13 +50,12 @@ else:
 P_gaia = float(row_orb["period"])
 eP_gaia = float(row_orb["period_error"])
 e_gaia = float(row_orb["eccentricity"])
-tp_gaia = float(row_orb["t_periastron"]) + 2457936.875  # Gaia DR4 ref epoch J2017.5 = 2457936.875? Check!
-# Wait: verify exact Gaia DR4 t_periastron reference epoch from step3!
 step3_txt = (BASE / "src/step3_joint_mcmc_and_sed.py").read_text()
 import re
-m_ref = re.search(r"GAIA_REF_BJD\s*=\s*([0-9\.]+)", step3_txt)
-gaia_ref = float(m_ref.group(1)) if m_ref else 2457936.875
-print("GAIA_REF_BJD from step3:", gaia_ref)
+m_ref = re.search(r"GAIA_DR4_REF_BJD\s*=\s*([0-9\.]+)", step3_txt)
+assert m_ref is not None, "Failed to find GAIA_DR4_REF_BJD in step3_joint_mcmc_and_sed.py"
+gaia_ref = float(m_ref.group(1))
+print("GAIA_DR4_REF_BJD from step3:", gaia_ref, "using solution:", row_orb[sol_col] if sol_col else "row0")
 
 # Compute Gaia-only predicted primary transit epoch near TESS S50 using Orbital Campbell params
 # Check if arg_periastron exists

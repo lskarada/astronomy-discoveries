@@ -22,8 +22,8 @@
     },
     {
       "path": "figures/fig1_rnaas_summary.png",
-      "bytes": 432947,
-      "sha256": "00a3d149324de96f91132d75ec4e61bde617ba203ea97241ed35319608595391"
+      "bytes": 432912,
+      "sha256": "c0f9ebb0533331fdd890880ceb264f9385fdad9cf33b6a899ed006646450606a"
     },
     {
       "path": "figures/fig1_sed_and_hrd.png",
@@ -68,12 +68,12 @@
     {
       "path": "results/precovery_and_fpp_summary.json",
       "bytes": 2337,
-      "sha256": "40f4c4e1d0072b02f99dbbb4f201c9bfaa0a432fc3164ed52e6f220354cb7046"
+      "sha256": "fcb5858058c3094705ea6e32dd81cd76a2921f36a2dcdafb07a525db3b145f5f"
     },
     {
       "path": "scripts/make_rnaas_figure.py",
-      "bytes": 10757,
-      "sha256": "cc7e2a9b0be78298d91244d1f3ee26aa6607fad583c4804d558aab4e21ad2072"
+      "bytes": 12368,
+      "sha256": "d6278611d61d8cb730ead7f85c5dbec0d09ecc513e1a522246eca7ae414424a3"
     },
     {
       "path": "scripts/step3_joint_mcmc_and_sed.py",
@@ -87,8 +87,8 @@
     },
     {
       "path": "scripts/step4_precovery_and_fpp.py",
-      "bytes": 15729,
-      "sha256": "d4a7f9eeefddf9eba497dbd26317ee48f9aa6976da0f8c4730539f8af02708a4"
+      "bytes": 15811,
+      "sha256": "07ec028a6bd9b3834c78d9a905f4f8f2b21ba675c86ba1d152b0bf17192ad605"
     }
   ]
 }
