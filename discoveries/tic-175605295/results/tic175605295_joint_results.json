@@ -1,0 +1,1622 @@
+{
+  "slug": "tic-175605295",
+  "discovery_type": "hierarchical_multiple",
+  "claim_scope": "ARCHIVAL_CONFIRMED_HIERARCHICAL_SYSTEM",
+  "posterior_summary": {
+    "P_in (days)": {
+      "median": 5.496061558656127,
+      "minus": 6.671456178608537e-07,
+      "plus": 6.579679618923251e-07,
+      "std": 6.708045105246002e-07
+    },
+    "T0_pri (BTJD)": {
+      "median": 1494.7676364070246,
+      "minus": 0.0005303315153923904,
+      "plus": 0.0005144188903614122,
+      "std": 0.0005200266296007767
+    },
+    "dT_sec0 (days)": {
+      "median": 2.730684663868938,
+      "minus": 0.00022972150563393967,
+      "plus": 0.00022488321553737478,
+      "std": 0.0002302432790224603
+    },
+    "Apsidal drift d(T_sec-T_pri)/dN (s/cycle)": {
+      "median": -0.6782172355368112,
+      "minus": 0.05415721916829108,
+      "plus": 0.05481720207551333,
+      "std": 0.0554483574500366
+    },
+    "P_out (days)": {
+      "median": 559.9056241119581,
+      "minus": 1.9534769636737792,
+      "plus": 2.08724672076778,
+      "std": 2.0328739838010024
+    },
+    "t_periastron_out (days rel J2017.5)": {
+      "median": 78.98124545040875,
+      "minus": 26.067458446758245,
+      "plus": 25.09991913865713,
+      "std": 25.291770736932794
+    },
+    "u_tp_orth (days)": {
+      "median": 109.63314183161037,
+      "minus": 2.5855940045414343,
+      "plus": 2.578993792184889,
+      "std": 2.598769132744236
+    },
+    "e_out": {
+      "median": 0.16294146126976594,
+      "minus": 0.05620452601404077,
+      "plus": 0.05664046458623964,
+      "std": 0.056149204555142926
+    },
+    "omega_out (deg)": {
+      "median": 304.38798654435635,
+      "minus": 16.967175787075234,
+      "plus": 16.344833738065063,
+      "std": 16.403400286219327
+    },
+    "A_LTTE (min)": {
+      "median": -7.395196103995471,
+      "minus": 1.808548506256403,
+      "plus": 1.2287375831540706,
+      "std": 1.6515967743890496
+    },
+    "B_dyn_obs (min)": {
+      "median": 3.2046006435893757,
+      "minus": 0.8151198802589268,
+      "plus": 1.1952118704008479,
+      "std": 1.1507150258643337
+    },
+    "A_dyn_phys (min)": {
+      "median": 6.651790739681508,
+      "minus": 2.55730421103375,
+      "plus": 5.598890108240329,
+      "std": 9.00178555057579
+    },
+    "ETV_jitter (min)": {
+      "median": 0.38768051617153854,
+      "minus": 0.13986767879767192,
+      "plus": 0.1276918977465712,
+      "std": 0.13823452447680545
+    },
+    "Conj_B_near_S88 (BTJD)": {
+      "median": 3775.2277036503037,
+      "minus": 11.845999915470657,
+      "plus": 13.586923900013062,
+      "std": 13.008381141673475
+    },
+    "Conj_A_near_S88 (BTJD)": {
+      "median": 3464.927151010319,
+      "minus": 13.482327859293946,
+      "plus": 13.030459359287306,
+      "std": 13.500094747478071
+    },
+    "i_out_gaia (deg)": {
+      "median": 88.12248399305379,
+      "minus": 1.5293115377426147,
+      "plus": 1.5293115377426147
+    },
+    "Omega_out_gaia (deg)": {
+      "median": 46.308146691583964,
+      "minus": 1.5642873048782349,
+      "plus": 1.5642873048782349
+    },
+    "a0_photocenter_gaia (mas)": {
+      "median": 0.3358451320328189,
+      "minus": 0.010806779377162457,
+      "plus": 0.010806779377162457
+    },
+    "a_photocenter (AU)": {
+      "median": 0.24784506386423252,
+      "minus": 0.008110739338470997,
+      "plus": 0.008110739338470997
+    }
+  },
+  "convergence": {
+    "model_a_unconstrained": {
+      "T0_mid": {
+        "split_rhat": 1.0041023653804488,
+        "tau_int": 49.16717080958544,
+        "n_over_tau": 284.74284302871894,
+        "min_walker_std": 0.00044174249318144757
+      },
+      "dP_in_us_d": {
+        "split_rhat": 1.0026326480600571,
+        "tau_int": 44.45464229355138,
+        "n_over_tau": 314.92773932478246,
+        "min_walker_std": 0.6329078022403909
+      },
+      "dT_sec_mid": {
+        "split_rhat": 1.0022041933443788,
+        "tau_int": 36.48460978959053,
+        "n_over_tau": 383.72344067098555,
+        "min_walker_std": 0.0001246413844363422
+      },
+      "d_aps_s_cyc": {
+        "split_rhat": 1.0027442760450676,
+        "tau_int": 36.03349186140527,
+        "n_over_tau": 388.5274303652795,
+        "min_walker_std": 0.05143588191160445
+      },
+      "P_out": {
+        "split_rhat": 1.0040798065431082,
+        "tau_int": 56.90190617434875,
+        "n_over_tau": 246.03745184043004,
+        "min_walker_std": 1.8732735328689702
+      },
+      "u_tp_orth": {
+        "split_rhat": 1.0025634815437425,
+        "tau_int": 38.17494038107145,
+        "n_over_tau": 366.7327272878131,
+        "min_walker_std": 2.47634561281003
+      },
+      "e_out": {
+        "split_rhat": 1.0034254903748463,
+        "tau_int": 43.46331137327976,
+        "n_over_tau": 322.1107540509874,
+        "min_walker_std": 0.053026260230409204
+      },
+      "omega_deg": {
+        "split_rhat": 1.007871810951029,
+        "tau_int": 115.28110914900473,
+        "n_over_tau": 121.44227361574502,
+        "min_walker_std": 14.643797930789342
+      },
+      "A_ltte_min": {
+        "split_rhat": 1.0083572979342208,
+        "tau_int": 132.49254773220133,
+        "n_over_tau": 105.66632040541103,
+        "min_walker_std": 1.30867263034269
+      },
+      "B_dyn_min": {
+        "split_rhat": 1.007615985155739,
+        "tau_int": 120.42638061011117,
+        "n_over_tau": 116.25359766749098,
+        "min_walker_std": 0.8865429640738343
+      },
+      "jit_min": {
+        "split_rhat": 1.0030863801535455,
+        "tau_int": 41.397926861180075,
+        "n_over_tau": 338.1811859068761,
+        "min_walker_std": 0.13006663867502571
+      }
+    },
+    "model_b_h1_forced": {
+      "T0_mid": {
+        "split_rhat": 1.0021184514561436,
+        "tau_int": 33.71756590769945,
+        "n_over_tau": 355.8975767363973,
+        "min_walker_std": 0.00040516740163397733
+      },
+      "dP_in_us_d": {
+        "split_rhat": 1.0047963239576434,
+        "tau_int": 33.9317099583219,
+        "n_over_tau": 353.651496336009,
+        "min_walker_std": 0.7722413105846998
+      },
+      "dT_sec_mid": {
+        "split_rhat": 1.0012137001873458,
+        "tau_int": 14.388466478637,
+        "n_over_tau": 834.001317500845,
+        "min_walker_std": 0.0001461200085721438
+      },
+      "d_aps_s_cyc": {
+        "split_rhat": 1.0014807499086769,
+        "tau_int": 14.660649440819036,
+        "n_over_tau": 818.5176276426677,
+        "min_walker_std": 0.06084280887014013
+      },
+      "P_out": {
+        "split_rhat": 1.006290475686501,
+        "tau_int": 49.861295073722765,
+        "n_over_tau": 240.66763573343445,
+        "min_walker_std": 1.3015200043147666
+      },
+      "e_out": {
+        "split_rhat": 1.0071710191189251,
+        "tau_int": 51.273757364635486,
+        "n_over_tau": 234.03785126690627,
+        "min_walker_std": 0.05084457869980184
+      },
+      "omega_deg": {
+        "split_rhat": 1.0167097892160155,
+        "tau_int": 167.0605031929282,
+        "n_over_tau": 71.83026371075823,
+        "min_walker_std": 11.259290211643757
+      },
+      "A_ltte_min": {
+        "split_rhat": 1.0175165488150952,
+        "tau_int": 177.4949157231542,
+        "n_over_tau": 67.60757034143373,
+        "min_walker_std": 1.5479378233821515
+      },
+      "B_dyn_min": {
+        "split_rhat": 1.0034533148827562,
+        "tau_int": 47.377536378306274,
+        "n_over_tau": 253.28459260061243,
+        "min_walker_std": 1.0103539781758877
+      },
+      "jit_min": {
+        "split_rhat": 1.0016857615709622,
+        "tau_int": 18.485075697942086,
+        "n_over_tau": 649.1723483359033,
+        "min_walker_std": 0.127375926770281
+      }
+    }
+  },
+  "non_circular_etv_proof": {
+    "timing_source_primary": "raw 3x3 aperture (flux_ap3) cross-checked against continuous pointing-tracked Moffat PSF (flux_psf)",
+    "n_eclipses": 55,
+    "n_pri": 27,
+    "n_sec": 28,
+    "baseline_years": 7.88,
+    "null_rms_min": 2.6164505843535792,
+    "blind_etv_best_P_days": 562.0,
+    "blind_etv_P_err_days": 3.0,
+    "gaia_dr4_P_days": 558.7980570417639,
+    "gaia_dr4_P_err_days": 2.7298479080200195,
+    "period_agreement_sigma": 0.7894112690023173,
+    "post_etv_rms_min": 0.6636138461479623,
+    "ftest_F": 356.08629376130193,
+    "ftest_p_value": 6.50829222113396e-30,
+    "fixed_gaia_period_ap3": {
+      "F": 345.853011076107,
+      "p_value": 1.2690537255258033e-29
+    },
+    "fixed_gaia_period_psf": {
+      "F": 378.17581866492293,
+      "p_value": 1.633646491911084e-30,
+      "rms_min": 0.646649908285006,
+      "rchi2": 1.1141331074346021,
+      "blind_psf_long_alias_P_days": 2294.5,
+      "blind_psf_560d_P_days": 561.5,
+      "blind_psf_dchi2_560_vs_alias": 1.5660109890295004
+    },
+    "apsidal_ltte_free_pairs": {
+      "n_pairs": 21,
+      "slope_s_per_cycle": -0.6488928693149321,
+      "slope_err_s_per_cycle": 0.0521069577661363,
+      "slope_err_rchi2_scaled_s_per_cycle": 0.07097244650257588,
+      "significance_sigma": -12.453094502796706,
+      "significance_sigma_rchi2_scaled": -9.14288433457597,
+      "rchi2": 1.8551888116709676,
+      "psf_crosscheck": {
+        "slope_s_per_cycle": -0.7081658763130272,
+        "slope_err_s_per_cycle": 0.059629481783063265,
+        "significance_sigma": -11.87610314792589,
+        "rchi2": 0.9178697890409752
+      },
+      "dw_deg_per_yr": 0.7747138553068179,
+      "dw_err_deg_per_yr": 0.26713976387938293,
+      "U_aps_yr": 464.6877005412863,
+      "dw_gr_plus_tides_deg_yr": 0.030720726118831983,
+      "dw_3body_secular_h2_deg_yr": 0.9555900873464449,
+      "dw_3body_secular_h1_deg_yr": 0.6341643306935498,
+      "ratio_obs_over_gr_tides": 25.21795390871031,
+      "esinw_used": "TESS folded 200s duration ratio (Gaia DR4 EB pipeline swapped PRI/SEC -> spurious +0.0625)"
+    }
+  },
+  "inner_binary_geometry": {
+    "PRI": {
+      "t14_hr": 4.835807333505639,
+      "depth": 0.17491645930827393,
+      "b_eff": 0.20909252842474077,
+      "k_eff": 0.8805708434334167,
+      "dilution_scale": 0.22509044438121764,
+      "rchi2": 2.190862628686107
+    },
+    "SEC": {
+      "t14_hr": 4.9389296883375895,
+      "depth": 0.1457563972637217,
+      "b_eff": 0.2518440143883186,
+      "k_eff": 0.8537140169635025,
+      "dilution_scale": 0.20091857154117862,
+      "rchi2": 2.961653054047296
+    },
+    "dur_ratio_sec_over_pri": 1.02132474429191,
+    "esinw_tess": 0.01054988534233784,
+    "esinw_tess_err": 0.00345,
+    "esinw_gaia_swapped_spurious": 0.06247431762998045,
+    "ecosw_2019": -0.004987383236657681,
+    "gaia_eb_inclination_deg": 86.75301377113117,
+    "gaia_eb_eccentricity": 0.06277167770229186,
+    "gaia_eb_T1_K": 5508.578079292748,
+    "gaia_eb_T2_K": 5500.616786254538
+  },
+  "model_comparison_h1_vs_h2": {
+    "gaia_corr_tp_omega": 0.9967076778411865,
+    "s88_extra_btjd": 3710.6952713665382,
+    "model_a_conj_b_btjd": 3775.2277036503037,
+    "model_a_conj_b_err_d": 13.008381141673475,
+    "model_a_conj_b_psf_map_btjd": 3771.16969823454,
+    "h1_phase_offset_days": -64.5324322837655,
+    "h1_phase_tension_sigma": -4.960834986378917,
+    "model_a_map_breakdown": {
+      "chi2_gaia4": 1.8813364472192968,
+      "chi2_etv_wjit": 54.62753492970599,
+      "etv_rms_min": 0.6558061611036538,
+      "jit_min": 0.28284828413968827
+    },
+    "model_b_h1_map_breakdown": {
+      "chi2_gaia4": 25.047491538246156,
+      "chi2_etv_wjit": 53.04713491369649,
+      "etv_rms_min": 0.7359537051477776,
+      "jit_min": 0.4511334054171299
+    },
+    "h1_gaia_chi2_penalty": 23.16615509102686,
+    "h1_dlogp_vs_free": 19.732660298438134,
+    "laplace_ln_bf_180d": 16.93251259120968,
+    "laplace_ln_bf_full_orbit": 15.79968129174216,
+    "delta_bic_a_vs_b": 35.38778315297055,
+    "s88_extra_symmetry": {
+      "t_mid_btjd": 3710.6952713665382,
+      "t_mid_bjd_tdb": 2460710.6952713667,
+      "inner_binary_phase": 0.18460340071590053,
+      "depth_psf_deblended": 0.24683925406622864,
+      "oot_cadence_rms": 0.008102491502457971,
+      "lc_snr_integrated": 226.16525299412993,
+      "n_cadences_in_eclipse": 140,
+      "dur_10pct_hr": 7.388945521153801,
+      "fwhm_hr": 4.277810587223939,
+      "t14_approx_hr": 8.209939467948667,
+      "wing_left_50_hr": 2.1365988987781748,
+      "wing_right_50_hr": 2.1412116884457646,
+      "mirror_asymmetry_mean_flux": 0.0003861210595391576,
+      "mirror_asymmetry_rms_flux": 0.010184119150574334,
+      "mirror_asymmetry_over_oot_rms": 1.256912043349244
+    },
+    "omega_flip_invariance": {
+      "dtp_days": 0.0,
+      "max_dti_mas": 1.1102230246251565e-16,
+      "max_rv_antisym_kms": 7.993605777301127e-15
+    },
+    "adjudication_verdict": "H2_CANDIDATE_INVERTED_2PLUS2_QUADRUPLE: Correlated Gaia DR4 astrometry (corr(tp,omega)=+0.9967) and 7-sector TESS ETVs place outer conjunction Conj B at BTJD 3775.2 +/- 13.0 \u2014 64.5 d (4.96 sigma; polished Delta ln P_MAP = +19.73, Laplace ln B = +16.93) after the time-symmetric (L=2.14 h vs R=2.14 h) 24.7%, 8.2-h Sector 88 extra eclipse. Simultaneously matching the 24.7% S88 depth, Binary A's ~64% third-light folded profile, Gaia a_phot=0.248 AU, and A_LTTE<0 uniquely selects an inverted (2+2) quadruple (Binary B ~1.92 Msun, ~64% light; Binary A ~1.72 Msun, ~36% light). Honest caveat: Mardling-Aarseth stability caps coplanar P_B <= 74.3 d and circular PRI+SEC survival is 0%, requiring an eccentric Binary B (e_B~0.3-0.4 near periastron in a narrow ~1.3% PRI-only slot) or modest mutual inclination; monitoring 2027-2029 Conj A/B windows and catching a second Binary B eclipse will be decisive."
+  },
+  "rv_analysis": {
+    "n_gaia_clean_rvs": 27,
+    "gaia_rv_min_kms": 33.81877899169922,
+    "gaia_rv_max_kms": 113.81536102294922,
+    "gaia_rv_std_kms": 20.39290299898476,
+    "gaia_rv_at_P_in": {
+      "K_zero_jit_kms": 10.220080503948854,
+      "gamma_zero_jit_kms": 68.24758317343928,
+      "chi2_const_zj": 369.42251029317674,
+      "chi2_fit_zj": 315.3408036732565,
+      "dchi2_zj": 54.081706619920226,
+      "K_free_jit_kms": 8.705597337356815,
+      "jitter_free_kms": 18.416391643907303,
+      "jitter_const_kms": 19.494779960032496,
+      "dlogl_free_jit": 1.2763164387462922
+    },
+    "gaia_rv_at_P_out": {
+      "K_zero_jit_kms": 12.444034188903593,
+      "gamma_zero_jit_kms": 69.59007709180113,
+      "chi2_const_zj": 369.42251029317674,
+      "chi2_fit_zj": 308.69032478551264,
+      "dchi2_zj": 60.7321855076641,
+      "K_free_jit_kms": 9.337241737394915,
+      "jitter_free_kms": 18.488224013219163,
+      "jitter_const_kms": 19.494779960032496,
+      "dlogl_free_jit": 1.2115314637050432
+    },
+    "gaia_rv_p_value_P_out_free_jit": 0.2977409506341807,
+    "gaia_rv_p_value_P_in_free_jit": 0.2790633564901796,
+    "rv_27_epoch_loo_K_out_range_kms": [
+      9.191073810562823,
+      15.279119020577856
+    ],
+    "rv_27_epoch_loo_K_in_range_kms": [
+      7.217096199477287,
+      12.972599941285573
+    ],
+    "merle2017_vlt_uves_sb3": {
+      "citation": "Merle et al. (2017, A&A 608, A95, J/A+A/608/A95)",
+      "mjd": 56637.287,
+      "setup": "U580 (R~47,000)",
+      "ccf_flag": "2030A (SB3)",
+      "rv_peaks_kms": [
+        25.04,
+        96.07,
+        136.62
+      ],
+      "inner_binary_phase_at_mjd": 0.12521155584101962,
+      "interpretation": "MJD 56637.287 falls at Binary A octature phase 0.125 where A1/A2 separate by 111.6 km/s (25.04 & 136.62 km/s, midpoint 80.8 km/s = +11.0 km/s above Gaia mean, matching predicted outer-orbit v_A,out ~ +13 km/s), while 96.07 km/s resolves the outer companion (with Binary B2 blended near 25 km/s under H2)."
+    },
+    "vlt_uves_dr5": {
+      "setup": "U580 (R~47,000)",
+      "snr": 179.79,
+      "Teff_K": 5780.0,
+      "Teff_err_K": 80.0,
+      "logg": 4.4,
+      "logg_err": 0.11,
+      "feh": -0.45,
+      "feh_err": 0.08,
+      "rv_kms": 25.48,
+      "rv_err_kms": 0.37,
+      "vsini_upper_limit_kms": 10.58,
+      "l_vsini": 1,
+      "sflags": "SSP|SSA|PSC|SRV|SRO|BIN",
+      "pec_flags": "20020-11-01-00-A|20020-11-03-00-A|20030-11-09-00-A|20030-14-22-00-A",
+      "offset_from_gaia_mean_kms": -44.33
+    },
+    "sb2_blending_note": "Gaia DR4 RVS single-lined velocities suffer severe SB2/SB3 CCF peak-switching (jumping -64.9 km/s in 1.78 h between FOV1/FOV2) and yield a statistical null (free-jitter LRT p ~ 0.30) on P_out alone. In contrast, the VLT/UVES U580 spectrum (Merle+2017; Gaia-ESO DR5 Pec=20020/20030) directly resolves three CCF peaks (25.04, 96.07, 136.62 km/s); DR5 atmospheric parameters carry composite-spectrum SFlags (SSP|SSA|PSC|SRV|SRO|BIN) and vsini <= 10.58 km/s is an upper limit."
+  },
+  "sed_and_mass_closure": {
+    "sed_bands": [
+      {
+        "band": "SMSS_u",
+        "lam_um": 0.349,
+        "mag": 14.4867,
+        "err": 0.025,
+        "flam": 1.4338042026140176e-14,
+        "system": "AB"
+      },
+      {
+        "band": "SMSS_v",
+        "lam_um": 0.384,
+        "mag": 14.1594,
+        "err": 0.025,
+        "flam": 1.6010255187407692e-14,
+        "system": "AB"
+      },
+      {
+        "band": "SMSS_g",
+        "lam_um": 0.51,
+        "mag": 13.0642,
+        "err": 0.025,
+        "flam": 2.4888593282604717e-14,
+        "system": "AB"
+      },
+      {
+        "band": "SMSS_r",
+        "lam_um": 0.617,
+        "mag": 12.6985,
+        "err": 0.025,
+        "flam": 2.381498843035171e-14,
+        "system": "AB"
+      },
+      {
+        "band": "SMSS_i",
+        "lam_um": 0.779,
+        "mag": 12.4578,
+        "err": 0.025,
+        "flam": 1.8647722063486962e-14,
+        "system": "AB"
+      },
+      {
+        "band": "SMSS_z",
+        "lam_um": 0.916,
+        "mag": 12.3662,
+        "err": 0.025,
+        "flam": 1.4674041926182757e-14,
+        "system": "AB"
+      },
+      {
+        "band": "Gaia_BP",
+        "lam_um": 0.511,
+        "mag": 13.097129821777344,
+        "err": 0.03,
+        "flam": 2.37131852005701e-14,
+        "system": "Vega"
+      },
+      {
+        "band": "Gaia_G",
+        "lam_um": 0.622,
+        "mag": 12.703676223754883,
+        "err": 0.03,
+        "flam": 2.102222885770569e-14,
+        "system": "Vega"
+      },
+      {
+        "band": "Gaia_RP",
+        "lam_um": 0.777,
+        "mag": 12.125349044799805,
+        "err": 0.03,
+        "flam": 1.83570856561831e-14,
+        "system": "Vega"
+      },
+      {
+        "band": "2MASS_J",
+        "lam_um": 1.235,
+        "mag": 11.608,
+        "err": 0.03,
+        "flam": 7.115502296353258e-15,
+        "system": "Vega"
+      },
+      {
+        "band": "2MASS_H",
+        "lam_um": 1.662,
+        "mag": 11.295,
+        "err": 0.03,
+        "flam": 3.43739871169211e-15,
+        "system": "Vega"
+      },
+      {
+        "band": "2MASS_Ks",
+        "lam_um": 2.159,
+        "mag": 11.191,
+        "err": 0.03,
+        "flam": 1.4300396345136993e-15,
+        "system": "Vega"
+      },
+      {
+        "band": "WISE_W1",
+        "lam_um": 3.353,
+        "mag": 10.831,
+        "err": 0.03,
+        "flam": 3.8043834023603303e-16,
+        "system": "Vega"
+      },
+      {
+        "band": "WISE_W2",
+        "lam_um": 4.603,
+        "mag": 10.833,
+        "err": 0.03,
+        "flam": 1.1212878985855532e-16,
+        "system": "Vega"
+      },
+      {
+        "band": "WISE_W3",
+        "lam_um": 11.56,
+        "mag": 10.855,
+        "err": 0.101,
+        "flam": 2.9642927106835782e-18,
+        "system": "Vega"
+      }
+    ],
+    "fit_n_bands": 6,
+    "fit_bands_used": [
+      "Gaia_BP",
+      "Gaia_G",
+      "Gaia_RP",
+      "2MASS_J",
+      "2MASS_H",
+      "2MASS_Ks"
+    ],
+    "Teff_sed_K": 5786.876318927836,
+    "Av_mag": 0.40421772204130474,
+    "R_eff_rsun": 2.094070218710646,
+    "L_tot_lsun": 4.430512772046185,
+    "sed_rchi2": 3.0388163882805084,
+    "twomass_eclipse_coincidence": {
+      "jd_2mass": 2451220.7396,
+      "dt_from_binary_a_mid_sec_hr": 0.39334892721672077,
+      "est_dimming_mag": 0.151,
+      "Teff_ecl_corr_K": 5795.186940560549,
+      "Av_ecl_corr_mag": 0.600221873096354,
+      "L_tot_ecl_corr_lsun": 5.233163942192899,
+      "sed_rchi2_ecl_corr": 4.921624583725268,
+      "gaia_tentative_parallax_bias_mas": -0.06300398456829528,
+      "d_plxbias_corr_pc": 705.19,
+      "L_tot_ecl_and_plxbias_corr_lsun": 4.778479282703433
+    },
+    "wise_w1_minus_w2": -0.002,
+    "wise_w2_minus_w3": -0.022,
+    "closure_h2_quadruple": {
+      "hierarchy_branch": "INVERTED_ANTI_PHASE_fL_GT_fM",
+      "M_A_msun": 1.725,
+      "M_A_components_msun": [
+        0.875,
+        0.85
+      ],
+      "M_B_msun": 1.925,
+      "M_B_components_msun": [
+        1.0,
+        0.925
+      ],
+      "a_rel_au": 2.0469820059977137,
+      "a_AB_au": 1.0795727017933148,
+      "A_ltte_pred_min": 8.978532669063878,
+      "f_M_outer": 0.5273972602739726,
+      "L_B_over_Ltot_for_a_phot": 0.6484755419286425,
+      "L_A_over_Ltot_for_a_phot": 0.35152445807135746,
+      "max_possible_depth_B_pct": 32.423777096432126,
+      "max_possible_depth_A_pct": 17.576222903567874,
+      "note": "Only coeval (2+2) solution satisfying S88 24.7% depth, Binary A folded light curve (f_A~0.36), Gaia a_phot=0.248 AU, L_tot~4.5-5.2 L_sun, and A_LTTE<0 sign simultaneously."
+    },
+    "closure_h1_triple": {
+      "hierarchy_branch": "IN_PHASE_fM_GT_fL",
+      "M_A_msun": 1.8,
+      "M_C_msun": 1.0,
+      "a_rel_au": 1.87385398784455,
+      "a_AB_au": 0.6692335670873393,
+      "A_ltte_pred_min": 5.5658460382950725,
+      "L_C_over_Ltot_for_a_phot": 0.22487798193274386,
+      "note": "Astrophysically viable on mass/light alone, but dynamically rejected by -4.96 sigma outer-conjunction phase offset (Delta ln P_MAP = -19.73, Laplace ln B = -16.93) and S88 wing symmetry."
+    }
+  },
+  "s88_psf": {
+    "sector": 88,
+    "n_cadences": 11625,
+    "btjd_min": 3690.1568496358814,
+    "btjd_max": 3717.925716437663,
+    "cadence_sec": 200.00230024015764,
+    "sigma_cad": 0.0063830162600773685,
+    "moffat_params": {
+      "alpha": 0.9189931701728205,
+      "beta": 1.6734737889330766,
+      "dx_wcs": -0.00022833562748082403,
+      "dy_wcs": -0.007722174401911273,
+      "c0": 0.0
+    },
+    "target_px": [
+      5.276959260386661,
+      5.0385788381607215
+    ],
+    "neighbor_px": [
+      4.978791588856774,
+      5.635054110035885
+    ],
+    "stacked_pri_centroid": {
+      "x": 5.343521809535202,
+      "y": 5.035168567305166,
+      "centroid_err_arcsec": 1.161311336468494,
+      "off_tgt_arcsec": 1.3996469116669918,
+      "off_nb_arcsec": 14.743298207313638,
+      "sig_off_nb": 12.695388173982249
+    },
+    "s88_extra_vet": {
+      "extra_3710": {
+        "t_center_btjd": 3710.6953,
+        "n_in": 95,
+        "n_oot": 260,
+        "x": 5.255329962828731,
+        "y": 5.059795318103708,
+        "alpha_diff": 1.4739976555869996,
+        "beta_diff": 2.841715790630215,
+        "dx_from_target_arcsec": -0.09040943878997965,
+        "dy_from_target_arcsec": 0.060213195327929014,
+        "fixed_oot_prf_off_tgt_arcsec": 1.1341843352993413,
+        "target_px_local": [
+          5.2596351741996825,
+          5.056928023088092
+        ],
+        "neighbor_px_local": [
+          4.961467502669795,
+          5.6534032949632556
+        ],
+        "centroid_err_arcsec": 0.24969188304879703,
+        "off_tgt_arcsec": 0.10862548280177359,
+        "off_nb_arcsec": 13.909636187756266,
+        "sig_off_tgt": 0.43503810166125834,
+        "sig_off_nb": 55.70720208408986,
+        "diff_img_peak_ratio": 273.05967811656296
+      },
+      "flank_pri_3709": {
+        "t_center_btjd": 3709.68,
+        "n_in": 47,
+        "n_oot": 250,
+        "x": 5.259046235011886,
+        "y": 5.039633064564449,
+        "alpha_diff": 1.4452391779763398,
+        "beta_diff": 2.797411174198087,
+        "dx_from_target_arcsec": -0.012779898378724397,
+        "dy_from_target_arcsec": -0.32646377374325297,
+        "fixed_oot_prf_off_tgt_arcsec": 0.9212872073149426,
+        "target_px_local": [
+          5.259654801601349,
+          5.055178958552223
+        ],
+        "neighbor_px_local": [
+          4.961487130071462,
+          5.651654230427386
+        ],
+        "centroid_err_arcsec": 0.4356834881328404,
+        "off_tgt_arcsec": 0.3267138218215697,
+        "off_nb_arcsec": 14.290979526370968,
+        "sig_off_tgt": 0.7498880052161956,
+        "sig_off_nb": 32.801287897359174,
+        "diff_img_peak_ratio": 72.42455923547726
+      },
+      "flank_sec_3712": {
+        "t_center_btjd": 3712.4089,
+        "n_in": 48,
+        "n_oot": 251,
+        "x": 5.297920079713949,
+        "y": 5.036802728779046,
+        "alpha_diff": 1.5934118722277484,
+        "beta_diff": 3.4034900318382153,
+        "dx_from_target_arcsec": 0.2417549356887747,
+        "dy_from_target_arcsec": -0.9250891604173805,
+        "fixed_oot_prf_off_tgt_arcsec": 1.1603725851185616,
+        "target_px_local": [
+          5.286407939919245,
+          5.080854593560826
+        ],
+        "neighbor_px_local": [
+          4.988240268389358,
+          5.677329865435989
+        ],
+        "centroid_err_arcsec": 0.3822563869682899,
+        "off_tgt_arcsec": 0.9561565790453035,
+        "off_nb_arcsec": 14.940678694964483,
+        "sig_off_tgt": 2.5013488633340257,
+        "sig_off_nb": 39.08549132026377,
+        "diff_img_peak_ratio": 85.30848197215596
+      },
+      "direct_offset_extra_vs_eb_arcsec": 0.7159361564421782,
+      "step_jumps_detected": []
+    }
+  },
+  "sectors_psf_summary": [
+    {
+      "sector": 7,
+      "n_cadences": 1086,
+      "btjd_min": 1491.6594264932796,
+      "btjd_max": 1516.076361721285,
+      "cadence_sec": 1800.0204931180633,
+      "sigma_cad": 0.0020102411604077802,
+      "moffat_params": {
+        "alpha": 1.0621081260902263,
+        "beta": 1.9143683019369253,
+        "dx_wcs": -0.034640054895046395,
+        "dy_wcs": -0.006340290601557038,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.160026795787354,
+        5.925521907103253
+      ],
+      "neighbor_px": [
+        4.948303444179274,
+        6.55103302980252
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.202440957997394,
+        "y": 5.981524414956284,
+        "centroid_err_arcsec": 3.1659353221153945,
+        "off_tgt_arcsec": 1.4752768351863665,
+        "off_nb_arcsec": 13.096424656995374,
+        "sig_off_nb": 4.136668416916581
+      }
+    },
+    {
+      "sector": 8,
+      "n_cadences": 824,
+      "btjd_min": 1517.7013534967525,
+      "btjd_max": 1541.9927658986494,
+      "cadence_sec": 1799.9844586876861,
+      "sigma_cad": 0.002237057150146696,
+      "moffat_params": {
+        "alpha": 0.86238751083967,
+        "beta": 1.5308333744553497,
+        "dx_wcs": 0.029655090806236795,
+        "dy_wcs": -0.01613376473235905,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.577648708010947,
+        5.399738205293669
+      ],
+      "neighbor_px": [
+        5.116001293101036,
+        5.89623136543918
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.541586994394332,
+        "y": 5.432488493863304,
+        "centroid_err_arcsec": 3.12938832042151,
+        "off_tgt_arcsec": 1.022988567066732,
+        "off_nb_arcsec": 13.218005230612174,
+        "sig_off_nb": 4.223830307141872
+      }
+    },
+    {
+      "sector": 34,
+      "n_cadences": 3427,
+      "btjd_min": 2228.8813244590974,
+      "btjd_max": 2254.0621604927305,
+      "cadence_sec": 600.0068124158133,
+      "sigma_cad": 0.0038825024656583234,
+      "moffat_params": {
+        "alpha": 1.026425178650269,
+        "beta": 2.0719065702722186,
+        "dx_wcs": -0.0059956598670799785,
+        "dy_wcs": 0.009058135723389853,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.932731482793925,
+        5.801960224800073
+      ],
+      "neighbor_px": [
+        5.650166429406951,
+        6.396719723910582
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.922788007248264,
+        "y": 5.7389940193289215,
+        "centroid_err_arcsec": 0.6243361089303435,
+        "off_tgt_arcsec": 1.3386764135431808,
+        "off_nb_arcsec": 14.95172904994298,
+        "sig_off_nb": 23.94820487887419
+      }
+    },
+    {
+      "sector": 35,
+      "n_cadences": 2669,
+      "btjd_min": 2255.4788222421776,
+      "btjd_max": 2279.9785665654717,
+      "cadence_sec": 599.9941230067634,
+      "sigma_cad": 0.003961075972608628,
+      "moffat_params": {
+        "alpha": 1.905034802882302,
+        "beta": 3.4239140607820584,
+        "dx_wcs": -0.3224935341932742,
+        "dy_wcs": 0.11501129494744573,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.201726436540446,
+        5.763736723846154
+      ],
+      "neighbor_px": [
+        4.664772606314486,
+        6.212171936180871
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.194330196900075,
+        "y": 5.763552459278863,
+        "centroid_err_arcsec": 0.6116316349844769,
+        "off_tgt_arcsec": 0.1553692266300371,
+        "off_nb_arcsec": 14.574827219214875,
+        "sig_off_nb": 23.829420169845825
+      }
+    },
+    {
+      "sector": 88,
+      "n_cadences": 11625,
+      "btjd_min": 3690.1568496358814,
+      "btjd_max": 3717.925716437663,
+      "cadence_sec": 200.00230024015764,
+      "sigma_cad": 0.0063830162600773685,
+      "moffat_params": {
+        "alpha": 0.9189931701728205,
+        "beta": 1.6734737889330766,
+        "dx_wcs": -0.00022833562748082403,
+        "dy_wcs": -0.007722174401911273,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.276959260386661,
+        5.0385788381607215
+      ],
+      "neighbor_px": [
+        4.978791588856774,
+        5.635054110035885
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.343521809535202,
+        "y": 5.035168567305166,
+        "centroid_err_arcsec": 1.161311336468494,
+        "off_tgt_arcsec": 1.3996469116669918,
+        "off_nb_arcsec": 14.743298207313638,
+        "sig_off_nb": 12.695388173982249
+      },
+      "s88_extra_vet": {
+        "extra_3710": {
+          "t_center_btjd": 3710.6953,
+          "n_in": 95,
+          "n_oot": 260,
+          "x": 5.255329962828731,
+          "y": 5.059795318103708,
+          "alpha_diff": 1.4739976555869996,
+          "beta_diff": 2.841715790630215,
+          "dx_from_target_arcsec": -0.09040943878997965,
+          "dy_from_target_arcsec": 0.060213195327929014,
+          "fixed_oot_prf_off_tgt_arcsec": 1.1341843352993413,
+          "target_px_local": [
+            5.2596351741996825,
+            5.056928023088092
+          ],
+          "neighbor_px_local": [
+            4.961467502669795,
+            5.6534032949632556
+          ],
+          "centroid_err_arcsec": 0.24969188304879703,
+          "off_tgt_arcsec": 0.10862548280177359,
+          "off_nb_arcsec": 13.909636187756266,
+          "sig_off_tgt": 0.43503810166125834,
+          "sig_off_nb": 55.70720208408986,
+          "diff_img_peak_ratio": 273.05967811656296
+        },
+        "flank_pri_3709": {
+          "t_center_btjd": 3709.68,
+          "n_in": 47,
+          "n_oot": 250,
+          "x": 5.259046235011886,
+          "y": 5.039633064564449,
+          "alpha_diff": 1.4452391779763398,
+          "beta_diff": 2.797411174198087,
+          "dx_from_target_arcsec": -0.012779898378724397,
+          "dy_from_target_arcsec": -0.32646377374325297,
+          "fixed_oot_prf_off_tgt_arcsec": 0.9212872073149426,
+          "target_px_local": [
+            5.259654801601349,
+            5.055178958552223
+          ],
+          "neighbor_px_local": [
+            4.961487130071462,
+            5.651654230427386
+          ],
+          "centroid_err_arcsec": 0.4356834881328404,
+          "off_tgt_arcsec": 0.3267138218215697,
+          "off_nb_arcsec": 14.290979526370968,
+          "sig_off_tgt": 0.7498880052161956,
+          "sig_off_nb": 32.801287897359174,
+          "diff_img_peak_ratio": 72.42455923547726
+        },
+        "flank_sec_3712": {
+          "t_center_btjd": 3712.4089,
+          "n_in": 48,
+          "n_oot": 251,
+          "x": 5.297920079713949,
+          "y": 5.036802728779046,
+          "alpha_diff": 1.5934118722277484,
+          "beta_diff": 3.4034900318382153,
+          "dx_from_target_arcsec": 0.2417549356887747,
+          "dy_from_target_arcsec": -0.9250891604173805,
+          "fixed_oot_prf_off_tgt_arcsec": 1.1603725851185616,
+          "target_px_local": [
+            5.286407939919245,
+            5.080854593560826
+          ],
+          "neighbor_px_local": [
+            4.988240268389358,
+            5.677329865435989
+          ],
+          "centroid_err_arcsec": 0.3822563869682899,
+          "off_tgt_arcsec": 0.9561565790453035,
+          "off_nb_arcsec": 14.940678694964483,
+          "sig_off_tgt": 2.5013488633340257,
+          "sig_off_nb": 39.08549132026377,
+          "diff_img_peak_ratio": 85.30848197215596
+        },
+        "direct_offset_extra_vs_eb_arcsec": 0.7159361564421782,
+        "step_jumps_detected": []
+      }
+    },
+    {
+      "sector": 109,
+      "n_cadences": 11173,
+      "btjd_min": 4318.562146825454,
+      "btjd_max": 4345.278860277403,
+      "cadence_sec": 200.01074617321137,
+      "sigma_cad": 0.007029489801596333,
+      "moffat_params": {
+        "alpha": 1.249909200603895,
+        "beta": 2.51837811129151,
+        "dx_wcs": 0.07875848379949982,
+        "dy_wcs": -0.07026327820839093,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.587830220583783,
+        5.571804638963992
+      ],
+      "neighbor_px": [
+        6.236673076056135,
+        5.762036317053245
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.541620185441582,
+        "y": 5.569860830519464,
+        "centroid_err_arcsec": 0.31907948609081516,
+        "off_tgt_arcsec": 0.9712688973443869,
+        "off_nb_arcsec": 15.143751279781322,
+        "sig_off_nb": 47.46074862196301
+      }
+    },
+    {
+      "sector": 110,
+      "n_cadences": 9110,
+      "btjd_min": 4345.498445010271,
+      "btjd_max": 4370.668806424428,
+      "cadence_sec": 200.01103055546992,
+      "sigma_cad": 0.006816196420220924,
+      "moffat_params": {
+        "alpha": 1.2208273403813394,
+        "beta": 2.1597938457188435,
+        "dx_wcs": -0.0281906245915378,
+        "dy_wcs": -0.018938921692064927,
+        "c0": 0.0
+      },
+      "target_px": [
+        5.835307686806576,
+        5.233704603768305
+      ],
+      "neighbor_px": [
+        5.293360085245944,
+        4.833299480209574
+      ],
+      "stacked_pri_centroid": {
+        "x": 5.857944632077327,
+        "y": 5.272907194657367,
+        "centroid_err_arcsec": 0.5278648756401223,
+        "off_tgt_arcsec": 0.9506471589450495,
+        "off_nb_arcsec": 15.026533133998651,
+        "sig_off_nb": 28.466628160808252
+      }
+    }
+  ],
+  "ephemeris_outer_2027_2029": [
+    {
+      "branch": "Conj A (nu+w=+90 deg)",
+      "cycle_from_2017_5": 7,
+      "bjd_tdb": 2461583.6497,
+      "btjd": 4583.6497,
+      "sigma_days": 16.19,
+      "geocentric_utc": "2027-06-27 03:38 UTC",
+      "ltt_min": -3.524,
+      "observable_sites": [],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": -17.1,
+          "min_tgt_alt_deg": -26.2,
+          "max_sun_alt_deg": -20.9,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": -12.9,
+          "min_tgt_alt_deg": -21.6,
+          "max_sun_alt_deg": -22.0,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": -12.1,
+          "min_tgt_alt_deg": -20.7,
+          "max_sun_alt_deg": -22.1,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": -3.1,
+          "min_tgt_alt_deg": -18.5,
+          "max_sun_alt_deg": 19.4,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 82.1,
+          "min_tgt_alt_deg": 39.9,
+          "max_sun_alt_deg": 35.3,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "branch": "Conj B (nu+w=-90 deg)",
+      "cycle_from_2017_5": 7,
+      "bjd_tdb": 2461894.782,
+      "btjd": 4894.782,
+      "sigma_days": 16.5,
+      "geocentric_utc": "2028-05-03 06:45 UTC",
+      "ltt_min": -0.072,
+      "observable_sites": [],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": -13.9,
+          "min_tgt_alt_deg": -26.3,
+          "max_sun_alt_deg": -5.1,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": -9.9,
+          "min_tgt_alt_deg": -21.7,
+          "max_sun_alt_deg": -6.6,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": -9.1,
+          "min_tgt_alt_deg": -20.7,
+          "max_sun_alt_deg": -6.9,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": -6.4,
+          "min_tgt_alt_deg": -18.5,
+          "max_sun_alt_deg": 41.6,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 81.2,
+          "min_tgt_alt_deg": 37.3,
+          "max_sun_alt_deg": 41.7,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "branch": "Conj A (nu+w=+90 deg)",
+      "cycle_from_2017_5": 8,
+      "bjd_tdb": 2462143.8377,
+      "btjd": 5143.8377,
+      "sigma_days": 17.86,
+      "geocentric_utc": "2029-01-07 08:01 UTC",
+      "ltt_min": 3.849,
+      "observable_sites": [
+        "Paranal (VLT, Chile)",
+        "La Silla (ESO, Chile)",
+        "CTIO (Cerro Tololo, Chile)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": 53.4,
+          "min_tgt_alt_deg": 7.9,
+          "max_sun_alt_deg": 25.0,
+          "observable_full": false,
+          "observable_mid": true
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": 56.0,
+          "min_tgt_alt_deg": 11.0,
+          "max_sun_alt_deg": 25.8,
+          "observable_full": false,
+          "observable_mid": true
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": 56.5,
+          "min_tgt_alt_deg": 11.7,
+          "max_sun_alt_deg": 25.9,
+          "observable_full": false,
+          "observable_mid": true
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": -5.5,
+          "min_tgt_alt_deg": -18.5,
+          "max_sun_alt_deg": 79.7,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 11.9,
+          "min_tgt_alt_deg": -17.4,
+          "max_sun_alt_deg": 63.7,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "branch": "Conj B (nu+w=-90 deg)",
+      "cycle_from_2017_5": 8,
+      "bjd_tdb": 2462454.6829,
+      "btjd": 5454.6829,
+      "sigma_days": 18.31,
+      "geocentric_utc": "2029-11-14 04:21 UTC",
+      "ltt_min": 0.705,
+      "observable_sites": [
+        "Paranal (VLT, Chile)",
+        "La Silla (ESO, Chile)",
+        "CTIO (Cerro Tololo, Chile)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": 31.4,
+          "min_tgt_alt_deg": -10.3,
+          "max_sun_alt_deg": -16.6,
+          "observable_full": false,
+          "observable_mid": true
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": 33.5,
+          "min_tgt_alt_deg": -6.8,
+          "max_sun_alt_deg": -14.1,
+          "observable_full": false,
+          "observable_mid": true
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": 33.9,
+          "min_tgt_alt_deg": -6.1,
+          "max_sun_alt_deg": -13.5,
+          "observable_full": false,
+          "observable_mid": true
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 70.5,
+          "min_tgt_alt_deg": 24.8,
+          "max_sun_alt_deg": 59.7,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": -14.7,
+          "min_tgt_alt_deg": -19.6,
+          "max_sun_alt_deg": 76.5,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    }
+  ],
+  "ephemeris_inner_2027": [
+    {
+      "cycle": 532,
+      "bjd_tdb": 2461418.674994,
+      "btjd": 4418.674994,
+      "geocentric_utc": "2027-01-13 04:07 UTC",
+      "ltt_min": 3.999,
+      "full_sites_alt25": [
+        "Paranal (VLT, Chile)",
+        "La Silla (ESO, Chile)",
+        "CTIO (Cerro Tololo, Chile)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": 71.7,
+          "min_tgt_alt_deg": 46.0,
+          "max_sun_alt_deg": -25.0,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": 75.1,
+          "min_tgt_alt_deg": 48.0,
+          "max_sun_alt_deg": -21.7,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": 75.7,
+          "min_tgt_alt_deg": 48.4,
+          "max_sun_alt_deg": -21.0,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 28.3,
+          "min_tgt_alt_deg": 3.9,
+          "max_sun_alt_deg": 33.3,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": -15.6,
+          "min_tgt_alt_deg": -19.7,
+          "max_sun_alt_deg": 80.0,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "cycle": 533,
+      "bjd_tdb": 2461424.17085,
+      "btjd": 4424.17085,
+      "geocentric_utc": "2027-01-18 16:01 UTC",
+      "ltt_min": 4.123,
+      "full_sites_alt25": [],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": -25.7,
+          "min_tgt_alt_deg": -26.3,
+          "max_sun_alt_deg": 85.3,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": -21.1,
+          "min_tgt_alt_deg": -21.7,
+          "max_sun_alt_deg": 81.0,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": -20.2,
+          "min_tgt_alt_deg": -20.8,
+          "max_sun_alt_deg": 80.1,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 14.1,
+          "min_tgt_alt_deg": -7.1,
+          "max_sun_alt_deg": 50.7,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 64.4,
+          "min_tgt_alt_deg": 36.3,
+          "max_sun_alt_deg": -10.5,
+          "observable_full": false,
+          "observable_mid": true
+        }
+      }
+    },
+    {
+      "cycle": 534,
+      "bjd_tdb": 2461429.666689,
+      "btjd": 4429.666689,
+      "geocentric_utc": "2027-01-24 03:55 UTC",
+      "ltt_min": 4.207,
+      "full_sites_alt25": [
+        "Paranal (VLT, Chile)",
+        "La Silla (ESO, Chile)",
+        "CTIO (Cerro Tololo, Chile)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": 74.8,
+          "min_tgt_alt_deg": 52.0,
+          "max_sun_alt_deg": -23.7,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": 79.1,
+          "min_tgt_alt_deg": 54.1,
+          "max_sun_alt_deg": -20.7,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": 79.9,
+          "min_tgt_alt_deg": 54.4,
+          "max_sun_alt_deg": -20.1,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 22.7,
+          "min_tgt_alt_deg": -0.6,
+          "max_sun_alt_deg": 29.0,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": -12.9,
+          "min_tgt_alt_deg": -19.6,
+          "max_sun_alt_deg": 78.0,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "cycle": 535,
+      "bjd_tdb": 2461435.162516,
+      "btjd": 4435.162516,
+      "geocentric_utc": "2027-01-29 15:49 UTC",
+      "ltt_min": 4.252,
+      "full_sites_alt25": [
+        "SSO (Siding Spring, Australia)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": -26.3,
+          "min_tgt_alt_deg": -26.3,
+          "max_sun_alt_deg": 83.2,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": -21.7,
+          "min_tgt_alt_deg": -21.7,
+          "max_sun_alt_deg": 78.5,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": -20.8,
+          "min_tgt_alt_deg": -20.8,
+          "max_sun_alt_deg": 77.6,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 19.4,
+          "min_tgt_alt_deg": -3.2,
+          "max_sun_alt_deg": 52.6,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 58.3,
+          "min_tgt_alt_deg": 30.5,
+          "max_sun_alt_deg": -14.9,
+          "observable_full": true,
+          "observable_mid": true
+        }
+      }
+    },
+    {
+      "cycle": 536,
+      "bjd_tdb": 2461440.65833,
+      "btjd": 4440.65833,
+      "geocentric_utc": "2027-02-04 03:43 UTC",
+      "ltt_min": 4.258,
+      "full_sites_alt25": [
+        "Paranal (VLT, Chile)",
+        "La Silla (ESO, Chile)",
+        "CTIO (Cerro Tololo, Chile)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": 75.4,
+          "min_tgt_alt_deg": 54.5,
+          "max_sun_alt_deg": -22.9,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": 80.1,
+          "min_tgt_alt_deg": 57.1,
+          "max_sun_alt_deg": -20.2,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": 81.0,
+          "min_tgt_alt_deg": 57.5,
+          "max_sun_alt_deg": -19.6,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 17.3,
+          "min_tgt_alt_deg": -4.8,
+          "max_sun_alt_deg": 24.7,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": -9.7,
+          "min_tgt_alt_deg": -19.5,
+          "max_sun_alt_deg": 75.0,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "cycle": 537,
+      "bjd_tdb": 2461446.154133,
+      "btjd": 4446.154133,
+      "geocentric_utc": "2027-02-09 15:37 UTC",
+      "ltt_min": 4.223,
+      "full_sites_alt25": [],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": -26.1,
+          "min_tgt_alt_deg": -26.3,
+          "max_sun_alt_deg": 79.9,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": -21.5,
+          "min_tgt_alt_deg": -21.7,
+          "max_sun_alt_deg": 75.3,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": -20.6,
+          "min_tgt_alt_deg": -20.8,
+          "max_sun_alt_deg": 74.4,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 25.0,
+          "min_tgt_alt_deg": 1.1,
+          "max_sun_alt_deg": 53.5,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 52.3,
+          "min_tgt_alt_deg": 24.8,
+          "max_sun_alt_deg": -19.4,
+          "observable_full": false,
+          "observable_mid": true
+        }
+      }
+    },
+    {
+      "cycle": 538,
+      "bjd_tdb": 2461451.649928,
+      "btjd": 4451.649928,
+      "geocentric_utc": "2027-02-15 03:31 UTC",
+      "ltt_min": 4.149,
+      "full_sites_alt25": [
+        "Paranal (VLT, Chile)",
+        "La Silla (ESO, Chile)",
+        "CTIO (Cerro Tololo, Chile)"
+      ],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": 73.2,
+          "min_tgt_alt_deg": 48.5,
+          "max_sun_alt_deg": -22.5,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": 77.3,
+          "min_tgt_alt_deg": 51.0,
+          "max_sun_alt_deg": -20.1,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": 78.1,
+          "min_tgt_alt_deg": 51.5,
+          "max_sun_alt_deg": -19.6,
+          "observable_full": true,
+          "observable_mid": true
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 12.0,
+          "min_tgt_alt_deg": -8.5,
+          "max_sun_alt_deg": 20.4,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": -5.9,
+          "min_tgt_alt_deg": -18.6,
+          "max_sun_alt_deg": 71.4,
+          "observable_full": false,
+          "observable_mid": false
+        }
+      }
+    },
+    {
+      "cycle": 539,
+      "bjd_tdb": 2461457.145716,
+      "btjd": 4457.145716,
+      "geocentric_utc": "2027-02-20 15:25 UTC",
+      "ltt_min": 4.037,
+      "full_sites_alt25": [],
+      "visibility": {
+        "Paranal (VLT, Chile)": {
+          "mid_tgt_alt_deg": -25.0,
+          "min_tgt_alt_deg": -26.3,
+          "max_sun_alt_deg": 76.1,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "La Silla (ESO, Chile)": {
+          "mid_tgt_alt_deg": -20.5,
+          "min_tgt_alt_deg": -21.7,
+          "max_sun_alt_deg": 71.4,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "CTIO (Cerro Tololo, Chile)": {
+          "mid_tgt_alt_deg": -19.6,
+          "min_tgt_alt_deg": -20.8,
+          "max_sun_alt_deg": 70.5,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SAAO (Sutherland, S. Africa)": {
+          "mid_tgt_alt_deg": 30.7,
+          "min_tgt_alt_deg": 5.8,
+          "max_sun_alt_deg": 53.4,
+          "observable_full": false,
+          "observable_mid": false
+        },
+        "SSO (Siding Spring, Australia)": {
+          "mid_tgt_alt_deg": 46.2,
+          "min_tgt_alt_deg": 19.2,
+          "max_sun_alt_deg": -24.0,
+          "observable_full": false,
+          "observable_mid": true
+        }
+      }
+    }
+  ]
+}

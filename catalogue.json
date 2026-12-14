@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "tic-175605295",
+    "name": "TIC 175605295",
+    "alt_id": "Gaia DR4 5538434274654186880",
+    "category": "hierarchical-multiple",
+    "category_label": "Compact 559 d Multiple (Candidate 2+2 Quadruple)",
+    "status": "Archival 559 d hierarchical multiple · Candidate (2+2) quadruple (H1 −5.0σ + S109–S110 null)",
+    "key_evidence": "Dynamical link of Gaia DR4's unlinked 5.5 d EB + 558.8 d orbit via 7-sector TESS ETVs (RMS 2.62 → 0.65 min), 3-body apsidal precession, S88 24.7% extra eclipse (~13–14σ off NB w/ 1″ floor), and Merle+2017 UVES SB3",
+    "date": "2026-12-14"
+  },
+  {
+    "slug": "tic-339573920b",
+    "name": "TIC 339573920.01",
+    "alt_id": "Gaia-BDASOI-00386",
+    "category": "brown-dwarf",
+    "category_label": "Transiting Brown Dwarf Candidate",
+    "status": "Archival transit candidate (needs <1″ speckle + ground RVs)",
+    "key_evidence": "First TESS S23+S50 transits (SNR 79.5) of Gaia DR4 BDASOI-00386 (Ségransan+2026); 27 Gaia RVS (3.9σ det, 6.2σ Ω-flip), 2 LAMOST K7 spectra, SDSS/PS1/POSS1",
+    "date": "2026-12-13"
+  }
+]

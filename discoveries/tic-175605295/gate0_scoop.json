@@ -1,0 +1,201 @@
+{
+  "slug": "tic-175605295",
+  "checked_utc": "2026-12-14T11:18:05.476054+00:00",
+  "target": {
+    "tic_id": 175605295,
+    "gaia_source_id": 5538434274654186880,
+    "ra_deg": 116.78818801513893,
+    "dec_deg": -38.983410617059164,
+    "aliases_checked": [
+      "TIC 175605295",
+      "Gaia DR4 5538434274654186880",
+      "GES J07470917-3859003",
+      "2MASS 07470916-3859002",
+      "UCAC4 256-020313",
+      "07 47 09.17 -38 59 00.3"
+    ]
+  },
+  "verdict": "NOVEL-ARCHITECTURE-KNOWN-SB3",
+  "prior_hits": [],
+  "prior_spectroscopic_flags": [
+    "Merle et al. (2017, A&A 608, A95, J/A+A/608/A95): single-epoch Gaia-ESO SB3 candidate (07470917-3859003, MJD 56637.287, 3 CCF peaks at 25.0, 96.1, 136.6 km/s; zero periods/orbits/eclipses)"
+  ],
+  "services": {
+    "exofop_tess": {
+      "http_status": 200,
+      "tois": 0,
+      "ctois": 0,
+      "imaging": 0,
+      "spectroscopy": 0,
+      "stellar_companions": 0
+    },
+    "nasa_exoplanet_archive": {
+      "http_status": 200,
+      "rows": 0
+    },
+    "simbad": {
+      "http_status": 200,
+      "cone_arcsec": 3.0,
+      "main_id": "GES J07470917-3859003",
+      "sep_arcsec": 0.05804646255372257,
+      "otype": "EB*",
+      "nbref": 5,
+      "bibcodes": [
+        "2023A&A...676A.129H",
+        "2020MNRAS.496.4701J",
+        "2023A&A...674A..16M",
+        "2018A&A...612A..99R",
+        "2024A&A...685A..83G"
+      ]
+    },
+    "vizier_vsx": {
+      "http_status": 200,
+      "catalog": "B/vsx/vsx",
+      "rows": 1
+    },
+    "vizier_dr3_nss_orb": {
+      "http_status": 200,
+      "catalog": "I/357/tbo_orb",
+      "rows": 0
+    },
+    "vizier_dr3_veb": {
+      "http_status": 200,
+      "catalog": "I/358/veb",
+      "rows": 1
+    },
+    "vizier_tokovinin_msc": {
+      "http_status": 200,
+      "catalog": "J/ApJS/235/6",
+      "rows": 0
+    },
+    "vizier_prsa2022_tess_eb": {
+      "http_status": 200,
+      "catalog": "J/ApJS/258/16/tess-ebs",
+      "rows": 0
+    },
+    "vizier_gaia_eso_dr5": {
+      "http_status": 200,
+      "catalog": "J/A+A/676/A129",
+      "rows": 1
+    },
+    "vizier_merle2017_sb3": {
+      "http_status": 200,
+      "catalog": "J/A+A/608/A95",
+      "rows": 1
+    },
+    "mast_tess": {
+      "http_status": 200,
+      "products": 11
+    },
+    "mast_tesscut": {
+      "http_status": 200,
+      "sectors": [
+        7,
+        8,
+        34,
+        35,
+        88,
+        109,
+        110
+      ]
+    }
+  },
+  "catalog_notes": {
+    "simbad_bibcodes": [
+      "2023A&A...676A.129H",
+      "2020MNRAS.496.4701J",
+      "2023A&A...674A..16M",
+      "2018A&A...612A..99R",
+      "2024A&A...685A..83G"
+    ],
+    "vizier_vsx": {
+      "OID": "3569957",
+      "Name": "Gaia DR3 5538434274654186880",
+      "V": "0",
+      "RAJ2000": "116.78820",
+      "DEJ2000": "-38.98340",
+      "Type": "E",
+      "l_max": "",
+      "max": "12.680",
+      "u_max": "",
+      "n_max": "G",
+      "f_min": "",
+      "l_min": "",
+      "min": "12.830",
+      "u_min": "",
+      "n_min": "G",
+      "l_Period": "",
+      "Period": "0.966210000000",
+      "u_Period": "",
+      "Sp": "G"
+    },
+    "vizier_dr3_veb": {
+      "Source": "5538434274654186880",
+      "SolID": "375316653866487564",
+      "Rank": "0.60886246",
+      "TimeRef": "2252.0747043601195",
+      "Freq": "1.0349689712634808636",
+      "magModRef": "12.6849020",
+      "PhaseGauss1": "2.062669e-01",
+      "sigPhaseGauss1": "1.0836241e-01",
+      "DepthGauss1": "4.9028774e-03",
+      "PhaseGauss2": "8.749430e-01",
+      "sigPhaseGauss2": "1.2686554e-02",
+      "DepthGauss2": "4.691521e-01",
+      "AmpCHP": "",
+      "PhaseCHP": "",
+      "ModelType": "TWOGAUSSIANS",
+      "Nparam": "8",
+      "rchi2": "33.299572000",
+      "PhaseE1": "8.749430e-01",
+      "DurE1": "7.1044706e-02",
+      "DepthE1": "0.4691976000",
+      "PhaseE2": "2.062669e-01",
+      "DurE2": "4.000000e-01",
+      "DepthE2": "4.902644e-03",
+      "RA_ICRS": "116.78818902408",
+      "DE_ICRS": "-38.98340946491"
+    },
+    "vizier_gaia_eso_dr5": {
+      "Object": "07470917-3859003",
+      "RAJ2000": "116.78820833333",
+      "DEJ2000": "-38.98341666667",
+      "Teff": "5780.00",
+      "logg": "4.40",
+      "[Fe/H]": "-0.45",
+      "xi": "0.95",
+      "RV": "25.48",
+      "vsini": "10.58",
+      "Li1": "",
+      "EWLi": "",
+      "Ha10": "",
+      "EWHaCHR": "",
+      "FHaCHR": "",
+      "EWHbCHR": "",
+      "Gamma": ""
+    },
+    "vizier_merle2017_sb3": {
+      "Cluster": "NGC 2451",
+      "CName": "07470917-3859003",
+      "Flag": "2030A",
+      "Nexp": "2",
+      "NSp": "4",
+      "Setup": "U580",
+      "MJD": "56637.287",
+      "RV1": "25.04",
+      "RV2": "96.07",
+      "RV3": "136.62",
+      "SB": "SB3",
+      "Memb": "y",
+      "u_Memb": "",
+      "Rem": "CS",
+      "_RA": "116.78821",
+      "_DE": "-38.98342"
+    }
+  },
+  "web_search_findings": [
+    "Merle et al. (2017, A&A 608, A95, J/A+A/608/A95): single-epoch Gaia-ESO SB3 candidate 07470917-3859003 (MJD 56637.287; CCF peaks 25.0, 96.1, 136.6 km/s; zero orbital periods, zero eclipses, previously misassociated with NGC 2451A).",
+    "Zero prior orbital, astrometric, ETV, eclipse-architecture, or quadruple entries for TIC 175605295 / Gaia 5538434274654186880 / UCAC4 256-020313 across ExoFOP-TESS, NASA Exoplanet Archive, Tokovinin MSC, Prsa+2022, Gaia DR3 NSS, Kostov/Borkovits 2024-2026 catalogs, or skydex.org.",
+    "Gaia DR3 VariEclipsingBinary (I/358/veb) and AAVSO VSX (OID 3569957) list only an aliased 0.96621 d eclipsing binary period."
+  ]
+}

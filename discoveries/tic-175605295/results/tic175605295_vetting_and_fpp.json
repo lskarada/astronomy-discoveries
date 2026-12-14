@@ -1,0 +1,34 @@
+{
+  "slug": "tic-175605295",
+  "non_circular_beb_fpp": {
+    "n_field_stars_same_color_within_120arcsec": 3,
+    "n_field_stars_conservative_red_tess_within_120arcsec": 6,
+    "field_density_per_arcsec2": 0.00013262911924324613,
+    "localization_radius_arcsec": 2.5,
+    "p_star_in_loc": 0.002604166666666667,
+    "f_deep_long_eb": 0.002,
+    "combined_unassociated_beb_fpp_2p5arcsec": 5.208333333333334e-06,
+    "combined_unassociated_beb_fpp": 5.333333333333335e-07,
+    "combined_unassociated_beb_fpp_1p0arcsec": 8.333333333333334e-07,
+    "gaia_resolution_note": "Conservative 0.8\" Gaia binary roll-off (ipd_frac_multi_peak=0; zero reliance on NaN RUWE) with red-star TESS-band density (N=6 within 120\").",
+    "fixed_gaia_period_ftest_p_ap3": 1.2690537255258033e-29,
+    "fixed_gaia_period_ftest_p_psf": 1.633646491911084e-30,
+    "standalone_freq_space_period_match_p": 0.0025757874584152146,
+    "standalone_freq_space_period_match_p_3sig": 0.01006400952108348,
+    "neighbor_13_6_arcsec_exclusion_sigma": 55.70720208408986
+  },
+  "h2_binary_b_window_function": {
+    "total_clean_days": 160.04,
+    "mardling_aarseth_p_b_max_days": 74.34,
+    "survival_fractions_pri_only": {
+      "5-25d": 0.0,
+      "25-45d": 0.0,
+      "45-75d": 0.0373,
+      "75-115d": 0.097,
+      "115-155d": 0.3375
+    },
+    "allowed_stable_fraction_pri_only": 0.012768544791244426,
+    "allowed_stable_fraction_circular_pri_and_sec": 0.0,
+    "eccentricity_caveat": "Circular Binary B (T_14~8.2-9.3 h -> P_B~24-32 d, plus secondary eclipses) has 0.00% survival across 7 TESS sectors; H2 requires an eccentric Binary B (e_B~0.30-0.40 near periastron) in a narrow ~1-4% PRI-only window <= 74.3 d with missed/gapped secondary eclipse."
+  }
+}

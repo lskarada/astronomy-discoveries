@@ -166,8 +166,9 @@ ph_rv = (((rv_t - t0 + 0.5 * P) % P) / P) - 0.5
 ph_grid = np.linspace(-0.5, 0.5, 400)
 ax.axvline(0.0, color="#2ca02c", ls=":", lw=1.4, label="TESS primary transit (phase 0)")
 ax.plot(ph_grid, rv_vs_phase(ph_grid, False), color="#d62728", lw=2.0, label=f"Nominal orbit ($K_1={K1_med:.2f}$ km/s)")
+rv_det_free = mcomp.get("rv_detection_sigma_free_jitter", 3.9)
 ax.plot(ph_grid, rv_vs_phase(ph_grid, True), color="0.35", ls="--", lw=1.5,
-        label=f"Sky-invariant $z\\to -z$ $\\Omega$-flip (rej. ${flip_free:.1f}\\sigma$ / ${flip_zero:.1f}\\sigma$)")
+        label=f"Sky-invariant $z\\to -z$ $\\Omega$-flip (rej. ${flip_free:.1f}\\sigma$, free jitter)")
 clean_m = (rv_out != 8)
 ax.errorbar(ph_rv[clean_m], rv_v[clean_m], yerr=rv_e[clean_m], fmt="o", ms=4.8, color="#1f77b4",
             capsize=2, lw=1.0, label="26 clean Gaia DR4 RVS epochs")
@@ -178,7 +179,7 @@ ax.set_xlim(-0.5, 0.5)
 ax.set_ylim(-35.5, -13.5)
 ax.set_xlabel(f"Orbital Phase ($P = {P:.5f}$ d)")
 ax.set_ylabel(r"Radial Velocity (km s$^{-1}$)")
-ax.set_title(f"(b) 27 Raw Gaia DR4 RVS Epochs (Breaks $\\Omega$-Flip at ${flip_free:.1f}\\sigma$)")
+ax.set_title(f"(b) 27 Raw Gaia DR4 RVS (Det. ${rv_det_free:.1f}\\sigma$; $\\Omega$-Flip Rej. ${flip_free:.1f}\\sigma$)")
 ax.legend(loc="lower left", fontsize=7.4, framealpha=0.92)
 ax.grid(alpha=0.25)
 
@@ -220,11 +221,11 @@ ax.errorbar([M2_med], [R2_med], xerr=[[M2_lo], [M2_hi]], yerr=[R2_tot], fmt="non
             elinewidth=1.4, capsize=4, alpha=0.7, label=f"Total stat+PSF sys ($\\pm {R2_tot:.3f}\\,R_{{\\rm Jup}}$)")
 ax.errorbar([M2_med], [R2_med], xerr=[[M2_lo], [M2_hi]], yerr=[R2_stat], fmt="*", ms=12.5, color="#1f77b4",
             mec="k", mew=0.8, elinewidth=2.1, capsize=3, zorder=10,
-            label=f"TIC 339573920 b (${M2_med:.1f}\\,M_{{\\rm Jup}}$, ${R2_med:.3f}\\,R_{{\\rm Jup}}$)")
+            label=f"TIC 339573920.01 / BDASOI-00386 (${M2_med:.1f}\\,M_{{\\rm Jup}}$, ${R2_med:.3f}\\,R_{{\\rm Jup}}$)")
 ax.set_xlim(15, 85)
 ax.set_ylim(0.75, 1.24)
 ax.set_xlabel(r"Companion Mass $M_2$ ($M_{\rm Jup}$)")
-ax.set_ylabel(r"Equatorial Radius $R_2$ ($R_{\rm Jup}$)")
+ax.set_ylabel(r"Companion Radius $R_2$ ($R_{\rm Jup}$)")
 ax.set_title("(d) Mass–Radius vs. Sonora Bobcat (Marley+2021)")
 ax.legend(loc="upper right", fontsize=7.0, framealpha=0.92)
 ax.grid(alpha=0.25)

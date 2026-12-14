@@ -1,0 +1,117 @@
+{
+  "slug": "tic-175605295",
+  "generated_utc": "2026-12-14T11:31:57.163891+00:00",
+  "author": "Lance Skarada <lance.skarada@gmail.com>",
+  "files": [
+    {
+      "path": "figures/fig1_discovery_summary.png",
+      "bytes": 412589,
+      "sha256": "e60f43a3c8dd9af72fa9d30082adcb541113bc8c9fcd1e606396137e29322fab"
+    },
+    {
+      "path": "figures/fig2_pixel_centroid_and_morphology.png",
+      "bytes": 285881,
+      "sha256": "9419985b0e2934b840c955d948262ccce399899a0d69c43d3c14fb77ded7a679"
+    },
+    {
+      "path": "figures/fig3_etv_periodogram_and_h1_vs_h2.png",
+      "bytes": 260566,
+      "sha256": "eba709ee575d35b3a42e3b3a6096d42d07760fe4cffa0fca0073fb7037746046"
+    },
+    {
+      "path": "figures/fig4_sed_rv_and_mass_closure.png",
+      "bytes": 242972,
+      "sha256": "6c1e0e3b8a251c0c3d10c608576d8e1ec9d45b89e3f8af0ac770c95b6be88980"
+    },
+    {
+      "path": "figures/fig5_real_sky_portrait.png",
+      "bytes": 819983,
+      "sha256": "c58b4ffed62cc58da6e5b1011bc074246ebcd5593412651f151530197417536b"
+    },
+    {
+      "path": "figures/tic175605295_artists_concept.jpg",
+      "bytes": 854297,
+      "sha256": "d9f60700c3545bf75ae42f25ee28071d910c6f2ca7675db60074b8a926401aed"
+    },
+    {
+      "path": "gate0_scoop.json",
+      "bytes": 5458,
+      "sha256": "dcbd2344bb0a6bf514a8492e5f9b1044dd17012c53363dc765f3332fb068933c"
+    },
+    {
+      "path": "results/eclipse_times_7sec.json",
+      "bytes": 42496,
+      "sha256": "fd7be32b9e1632fb8b83e65280baa5f9e0da2d2b78cf568242557af2fece760e"
+    },
+    {
+      "path": "results/tic175605295_joint_results.json",
+      "bytes": 51457,
+      "sha256": "18f1d4bc3e73a650310e06e7e6aeb6db707775a743f70e864c90b046e03924a7"
+    },
+    {
+      "path": "results/tic175605295_vetting_and_fpp.json",
+      "bytes": 1726,
+      "sha256": "9c3c66789b56eee40eac22cec64ef24df005f8cae4980bd25de779f12e53d816"
+    },
+    {
+      "path": "scripts/astro_lib/__init__.py",
+      "bytes": 290,
+      "sha256": "05d15656358d49e50caed8483259833e4bacbcc34dcf7ad9e72297e67766128a"
+    },
+    {
+      "path": "scripts/astro_lib/archives.py",
+      "bytes": 7111,
+      "sha256": "9d2542d4176ef913ea2dd634bb17c6dcb00bdb9493b304f66e93bb8c14a37aa5"
+    },
+    {
+      "path": "scripts/astro_lib/orbit_mcmc.py",
+      "bytes": 11764,
+      "sha256": "bd7301400aa1a9d0d8e9a1a0463eeff12e18920a0101fad0f7894e7548bec3d0"
+    },
+    {
+      "path": "scripts/astro_lib/publish.py",
+      "bytes": 4373,
+      "sha256": "aff26d1450f8eb3b05f988feeefa43fee8165b858f9e2e0660034e80e88c9aa7"
+    },
+    {
+      "path": "scripts/astro_lib/tess_psf.py",
+      "bytes": 3028,
+      "sha256": "f1155d9e723e62f673ec9f7e8054303abbb06b3e4188310aa162d08e672cad72"
+    },
+    {
+      "path": "scripts/astro_lib/vetting.py",
+      "bytes": 7261,
+      "sha256": "a42d8c5789b711cdc8f5142f8fd9caa5dc244cf8994aef536615281399bec119"
+    },
+    {
+      "path": "scripts/tic175605295_fetch_all.py",
+      "bytes": 6453,
+      "sha256": "7674584462602a617d28733b536fc4281ae4535632e2f1ec0cb296e9d497319d"
+    },
+    {
+      "path": "scripts/tic175605295_gate0_scoop.py",
+      "bytes": 8380,
+      "sha256": "94aa909323064558ec0af1719851661c1bc840b1629870cedab57175ca0ae920"
+    },
+    {
+      "path": "scripts/tic175605295_joint_mcmc.py",
+      "bytes": 84415,
+      "sha256": "3f788cf11161fb664e26212e5a3a30d289493bfa43bf52fd86c8aa7741ee0a99"
+    },
+    {
+      "path": "scripts/tic175605295_make_figures.py",
+      "bytes": 33251,
+      "sha256": "aebcc74bd1ab4f3e0b6988174e5069a553ba62beaad6987e3eddfd2674a17698"
+    },
+    {
+      "path": "scripts/tic175605295_psf_and_etvs.py",
+      "bytes": 36942,
+      "sha256": "6f6293aa9ef864dbf59d28e71e084444eadbd4bb1880dfd945d695141d4e8a6a"
+    },
+    {
+      "path": "spec.json",
+      "bytes": 2869,
+      "sha256": "89717f87404fb496aaecd2475b9b41e1a69b72f5a22ac21043529ce6d0031b4e"
+    }
+  ]
+}

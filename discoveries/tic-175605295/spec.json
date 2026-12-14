@@ -1,0 +1,65 @@
+{
+  "slug": "tic-175605295",
+  "discovery_type": "hierarchical_multiple",
+  "claim_scope": "ARCHIVAL_CONFIRMED_HIERARCHICAL_SYSTEM",
+  "target": {
+    "name": "TIC 175605295",
+    "gaia_designation": "Gaia DR4 5538434274654186880",
+    "ges_designation": "GES J07470917-3859003",
+    "twomass_designation": "2MASS 07470916-3859002",
+    "ucac4_designation": "UCAC4 256-020313",
+    "gaia_source_id": 5538434274654186880,
+    "tic_id": 175605295,
+    "ra_j2000_deg": 116.78818801513893,
+    "dec_j2000_deg": -38.983410617059164,
+    "gal_lon_l_deg": 253.47,
+    "gal_lat_b_deg": -6.91,
+    "constellation": "Puppis",
+    "prior_spectroscopic_note": "Merle et al. (2017, A&A 608, A95, J/A+A/608/A95) single-epoch Gaia-ESO SB3 candidate (25.0, 96.1, 136.6 km/s at MJD 56637.287; zero orbital periods, zero eclipses, and previously associated with NGC 2451A before Gaia DR4 d=738 pc).",
+    "gmag_gaia": 12.7037,
+    "tmag_ticv82": 12.192,
+    "parallax_mas": 1.3550608,
+    "parallax_err_mas": 0.0080752,
+    "distance_pc": 737.97
+  },
+  "spectroscopic_prior": {
+    "source": "Gaia-ESO Survey DR5 (Hourihane+2023, J/A+A/676/A129)",
+    "object_cname": "07470917-3859003",
+    "Teff_K": 5780.0,
+    "Teff_err_K": 120.0,
+    "logg_cgs": 4.40,
+    "logg_err_cgs": 0.15,
+    "feh_dex": -0.45,
+    "feh_err_dex": 0.10,
+    "vsini_kms": 10.58,
+    "rv_ges_kms": 25.48
+  },
+  "tess_sectors": [7, 8, 34, 35, 88, 109, 110],
+  "tess_pixel_rules": {
+    "cutout_size_px": 11,
+    "quality_mask": "QUALITY == 0",
+    "c0_fixed": 0.0,
+    "extra_eclipse_btjd_window": [3710.1, 3711.3],
+    "neighbor_vet_radius_arcsec": 60.0
+  },
+  "hypotheses_to_adjudicate": {
+    "core_system": "Compact edge-on hierarchical multi-star system (P_in=5.496 d, P_out=558.8 d, i_out=88.1 deg) proved by Gaia DR4 3D astrometry (31.1 sigma), 7-sector TESS ETVs (p < 1e-10), Gaia DR4 + VLT/GES RVs, and pixel-verified Sector 88 extra eclipse.",
+    "H1_2plus1_triple": "BTJD 3710.696 extra eclipse is an outer third-body conjunction of the 558.8 d star crossing the inner binary.",
+    "H2_2plus2_quadruple": "BTJD 3710.696 extra eclipse is an internal eclipse of a wider eclipsing binary (P_B > 27 d) forming the 558.8 d outer companion."
+  },
+  "locked_acceptance_gates": {
+    "mcmc_max_split_rhat": 1.02,
+    "mcmc_min_n_over_tau": 50.0,
+    "pixel_centroid_max_offset_arcsec": 5.0,
+    "etv_period_agreement_sigma": 3.0,
+    "etv_null_ftest_max_p": 1e-8,
+    "ephemeris_utc_ltt_max_err_sec": 65.0
+  },
+  "paths": {
+    "mcmc_results_json": "results/tic175605295/tic175605295_joint_results.json",
+    "mcmc_chain_npz": "results/tic175605295/tic175605295_mcmc_chain.npz",
+    "precovery_fpp_json": "results/tic175605295/tic175605295_vetting_and_fpp.json",
+    "public_discovery_dir": "public_repo/discoveries/tic-175605295",
+    "public_dossier_html": "public_repo/docs/tic-175605295/index.html"
+  }
+}

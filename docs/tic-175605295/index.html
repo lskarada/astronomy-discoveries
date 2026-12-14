@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIC 175605295 (Gaia DR4 5538434274654186880) — Archival Note</title>
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --ink: #191d24;
+    --muted: #58606d;
+    --border: #e3ddd0;
+    --accent: #1e3a5f;
+    --warm: #9a4a12;
+    --ok-bg: #edf7f1;
+    --ok-ink: #175c38;
+    --warn-bg: #fdf5e6;
+    --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 850px; }
+
+  .status-box {
+    background: var(--ok-bg); border: 1px solid #bfe3cd; border-left: 4px solid #175c38;
+    border-radius: 6px; padding: 0.95rem 1.15rem; margin-bottom: 1.1rem; font-size: 0.92rem;
+  }
+  .status-box strong { color: var(--ok-ink); }
+  .caveat-box {
+    background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309;
+    border-radius: 6px; padding: 0.9rem 1.15rem; margin-bottom: 1.6rem; font-size: 0.91rem;
+  }
+  .caveat-box strong { color: var(--warn-ink); }
+
+  .metrics {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem;
+  }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem;
+  }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.06rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+
+  .viewer {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.15rem; margin-bottom: 2.2rem;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  .tab {
+    font-family: var(--mono); font-size: 0.76rem; padding: 0.38rem 0.72rem;
+    border: 1px solid var(--border); border-radius: 5px; background: var(--bg);
+    color: var(--ink); cursor: pointer;
+  }
+  .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.85em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  pre {
+    background: #171b22; color: #e6edf3; padding: 0.95rem 1.1rem; border-radius: 7px;
+    overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; line-height: 1.5;
+  }
+  table {
+    width: 100%; border-collapse: collapse; background: var(--card);
+    border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+    font-size: 0.86rem; margin-bottom: 1.25rem;
+  }
+  th, td { text-align: left; padding: 0.62rem 0.8rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.73rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+
+  .cite-box {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>tic-175605295</code></div>
+
+  <div class="badges">
+    <span class="badge b-warn">Archival 559 d Multiple · Candidate (2+2) Quadruple</span>
+    <span class="badge b-neutral">TESS 7 Sectors + Gaia DR4</span>
+    <span class="badge b-neutral">Externally Unrefereed</span>
+  </div>
+
+  <h1>TIC 175605295 (Gaia DR4 5538434274654186880)</h1>
+  <p class="lede">
+    Dynamical linkage and eclipse architecture of the <strong>Merle et al. (2017)</strong> Gaia-ESO SB3 candidate <code>GES J07470917-3859003</code> (<code>UCAC4 256-020313</code>; Puppis, <code>d = 738.0 ± 4.4 pc</code>, or <code>705.2 pc</code> with Gaia's tentative parallax bias — background to NGC 2451A/B). ESA Gaia DR4 published two unlinked NSS solutions for this source (a <code>5.496 d</code> eclipsing binary and an edge-on <code>558.8 d</code> astrometric orbit); 7.9-year NASA TESS eclipse timing variations, 3-body dynamical apsidal precession, and an on-target <code>24.7%</code> extra eclipse in Sector 88 prove they are physically bound and favor a <strong>photocenter-inverted (2+2) quadruple architecture</strong>. Analyzed independently from public archives by <strong>Lance Skarada</strong>.
+  </p>
+
+  <div class="status-box">
+    <strong>Prior Catalog Context &amp; Archival Evidence:</strong> Prior entries consisted of Merle et al. (2017)'s single-epoch VLT/UVES SB3 flag (no periods or eclipses), an aliased <code>0.96621 d</code> Gaia DR3 VEB / AAVSO VSX entry, and two unlinked Gaia DR4 <code>nss_two_body_orbit</code> rows (<code>EclipsingBinary P = 5.496046 d</code> and <code>Orbital P = 558.80 d</code>; zero prior entries in Tokovinin MSC, ExoFOP-TESS, Prša+2022, or Kostov/Borkovits triple catalogs). Five archives establish the bound compact multiple:
+    <strong>ESA Gaia DR4</strong> (<code>31.1σ</code> 3D edge-on outer orbit, <code>i = 88.1° ± 1.5°</code>, <code>a₀ = 0.336 mas</code>),
+    <strong>NASA TESS</strong> (7 sectors <code>S7–S110</code>, 2019–2026: fixed-Gaia-period common-mode ETVs reduce timing RMS from <code>2.62 → 0.65 min</code>; LTTE-free apsidal precession <code>-0.65 to -0.71 s/cyc</code>, <code>~25×</code> faster than GR+tides, matching 3-body secular theory and independent 3-body ODE integration),
+    <strong>raw TESS pixels</strong> (<code>24.7%</code>, <code>T₁₄ ≈ 8.2 h</code> extra eclipse at <code>BTJD 3710.6953</code> localized <code>0.11″ ± 0.25″</code> stat on-target via free-PRF difference imaging — <code>~13–14σ</code> off the <code>13.63″</code> neighbor accounting for the empirical <code>~1″</code> TESS PRF systematic floor),
+    <strong>ESO VLT/UVES</strong> (Merle+2017: 3 resolved SB3 CCF peaks at <code>25.04</code>, <code>96.07</code>, and <code>136.62 km/s</code> at MJD <code>56637.287</code>), and
+    <strong>Gaia DR4 + 2MASS photometry</strong> (showing Binary A has high third light, <code>l₃ ≈ 50–60%</code>, and catching 2MASS right at Binary A mid-secondary eclipse).
+  </div>
+
+  <div class="caveat-box">
+    <strong>Architecture Adjudication &amp; Open Follow-Up (Why H1 Is Rejected &amp; What H2 Requires):</strong>
+    Jointly fitting Gaia DR4's correlated covariance (<code>corr(t_p, ω) = +0.9967</code>) with 55 TESS eclipse times puts outer conjunction <code>Conj B</code> at <code>BTJD 3775.2 ± 13.0</code> (pure-PSF MAP <code>3771.2</code>) — <strong><code>64.5 d</code> (<code>-4.96σ</code>; unconstrained vs H1 <code>Δln P_MAP = -19.7</code>) after</strong> the time-symmetric (<code>L = 2.14 h</code> vs <code>R = 2.14 h</code>) Sector 88 extra eclipse. Moreover, the next outer conjunction <code>Conj B (k = +1)</code> at <code>BTJD 4335.1 ± 14.5</code> fell <strong>directly inside continuous TESS Sectors 109–110 (<code>BTJD 4318.6–4370.7</code>, covering <code>−1.1σ</code> to <code>+2.4σ</code>) with zero extra eclipse</strong>, decisively disfavoring a <code>(2+1)</code> outer-conjunction eclipse (H1).
+    <br><strong>Physical Architectures Consistent With the Single S88 Extra Eclipse:</strong>
+    (1) <strong>Photocenter-inverted (2+2) quadruple (preferred):</strong> To satisfy the <code>24.7%</code> S88 depth, Binary A's high third light (<code>l₃ ≈ 50–60%</code>), and Gaia's <code>a_phot = 0.248 AU</code>, Binary B must be the brighter, more massive pair (<code>f_L &gt; f_M</code>; note that pure Gaia astrometry is 180°-degenerate in <code>(ω, Ω)</code>, so the sign of <code>A_LTTE</code> alone does not break this). Rather than a fine-tuned eccentric <code>60–74 d</code> coplanar pair (where <code>P_B = 74 d, e_B = 0.35</code> disrupts and <code>~10°/yr</code> apsidal drift invalidates static linear window slots), the cleanest explanation for seeing only one Binary B eclipse in 7 sectors is an <strong>inclined, nodally precessing circular Binary B (<code>P_B ≈ 25–35 d</code>, <code>i_mut,B ≈ 15°–30°</code>)</strong>: it naturally gives an <code>8–10 h</code> eclipse, is deeply stable, and precesses through the eclipse window for only <code>~2–5 yr</code> around 2025.
+    (2) <strong>Wider bound <code>&lt;0.4″</code> <code>((2+1)+2)</code> visual multiple:</strong> Allowed if the <code>560 d</code> companion is faint/dark (e.g., WD or K/M pair) so Binary A alone provides <code>a_phot ≈ 0.25 AU</code>. Obtaining <strong><code>&lt;0.5″</code> AO/speckle imaging</strong>, multi-epoch high-resolution RVs, and catching a second Binary B eclipse will settle these architectures cleanly.
+  </div>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="label">Outer Orbit Period (Joint)</div>
+      <div class="val">559.91 (+2.09/−1.95) d</div>
+      <div class="note">Gaia DR4 31.1σ (558.8 d) · Blind ap3 ETV 562.0 d</div>
+    </div>
+    <div class="metric">
+      <div class="label">Inner Binary Period</div>
+      <div class="val">5.496062 ± 0.000001 d</div>
+      <div class="note">55 eclipses (7 sectors, 2019–2026; ap3 + PSF)</div>
+    </div>
+    <div class="metric">
+      <div class="label">Apsidal Precession (LTTE-Free)</div>
+      <div class="val">-0.65 to -0.71 s/cyc</div>
+      <div class="note">ap3 -9.1σ scaled / PSF -11.9σ (25× GR+tides)</div>
+    </div>
+    <div class="metric">
+      <div class="label">S88 Extra Eclipse (BTJD 3710.70)</div>
+      <div class="val">24.7% · 8.2 h · SNR 226</div>
+      <div class="note">0.11″ stat (~1″ sys floor → ~13–14σ off NB)</div>
+    </div>
+    <div class="metric">
+      <div class="label">H1 (2+1) Rejection</div>
+      <div class="val">-64.5 d (-4.96σ)</div>
+      <div class="note">Δln P = −19.7 + S109–S110 Conj B null</div>
+    </div>
+    <div class="metric">
+      <div class="label">VLT/UVES SB3 + Distance</div>
+      <div class="val">3 CCF Peaks · 705–738 pc</div>
+      <div class="note">Merle+2017 (25.0, 96.1, 136.6 km/s)</div>
+    </div>
+  </div>
+
+  <div class="viewer">
+    <div class="tabs" id="figTabs">
+      <button class="tab active" data-src="./assets/fig1_discovery_summary.png" data-cap="Four-panel summary: (a) Sector 88 continuous pointing-tracked Moffat PSF light curve isolating the 24.7%, 8.2 h extra eclipse on TIC 175605295 while the 13.63″ NGC 2451B neighbor shows ~2.9 d K0V spot modulation (note: ~13–14σ off neighbor with the empirical ~1″ TESS PRF systematic floor; 55.7σ shown in inset is stat-only); (b) 7.9-year common-mode ETVs across 55 eclipses (RMS 2.62 → 0.65 min); (c) LTTE-free differential apsidal precession across 21 PRI–SEC pairs (-9.1σ scaled, -11.9σ pure-PSF) vs exact GR+tidal rate; (d) Gaia DR4 31.1σ 3D astrometric sky-plane orbit.">4-Panel Summary</button>
+      <button class="tab" data-src="./assets/fig2_pixel_centroid_and_morphology.png" data-cap="Top row: 500× bootstrap isolated free-PRF Moffat difference-image centroids (c₀ = 0) showing the Sector 88 extra eclipse sits 0.11″ ± 0.25″ (stat) on TIC 175605295 and 0.72″ (drift-corrected) from flanking inner EB eclipses (flank_sec sits at 0.96″, setting an empirical ~1″ TESS PRF floor → ~13–14σ off the 13.63″ neighbor). Bottom row: time-symmetric wing overlay (L=2.14 h vs R=2.14 h) and Binary A's 7.9-year depth stability (constraining Binary A's precession, not Binary B's).">Pixel Proof &amp; Symmetry</button>
+      <button class="tab" data-src="./assets/fig3_etv_periodogram_and_h1_vs_h2.png" data-cap="Left: blind ap3 ETV-only periodogram recovering P_ETV = 562.0 ± 3.0 d (pure PSF has a 2295 d sampling alias beyond 1600 d broken by Gaia DR4). Middle: unconstrained joint Gaia+ETV posterior of Conj B (BTJD 3775.2 ± 13.0) vs observed BTJD 3710.70 (-4.96σ; Δln P = −19.7 tests unconstrained orbit vs H1, not full H2 vs H1). Right: static circular linear-ephemeris reference scan for Binary B (note: dynamic 3-body ETVs/apsidal drift invalidate static slots at 60–74 d; an inclined ~25–35 d nodally precessing circular Binary B is dynamically cleaner).">ETVs &amp; H1 Rejection</button>
+      <button class="tab" data-src="./assets/fig4_sed_rv_and_mass_closure.png" data-cap="Left: preliminary 6-band Gaia DR4 + 2MASS blackbody SED reference (L_tot ≈ 4.4–5.2 L☉; awaits full isochrone + coupled EB modeling) with SkyMapper DR4 + AllWISE cross-checks. Middle: 27 Gaia DR4 RVS epochs (SB2/SB3 peak-switched; statistical null on P_out) alongside Merle+2017 VLT/UVES SB3 peaks. Right: illustrative photocenter-inverted (2+2) mass–light closure (Binary A l₃ ≈ 50–60% robustly required; awaits coupled ellc/PHOEBE fit).">SED, RVs &amp; Closure</button>
+      <button class="tab" data-src="./assets/fig5_real_sky_portrait.png" data-cap="STScI DSS2 IR + Red + Blue archival field around TIC 175605295 (G = 12.70, d = 738 pc), cleanly separating it from the 13.63″ NGC 2451B foreground star (Gaia DR3 5538434274654188160, G = 13.14, d = 375 pc) relative to one 21″ TESS pixel.">DSS2 Archival Field</button>
+    </div>
+    <div class="fig-stage">
+      <img id="figImg" src="./assets/fig1_discovery_summary.png" alt="TIC 175605295 4-panel verification summary">
+      <div class="fig-cap" id="figCap">Four-panel summary: (a) Sector 88 continuous pointing-tracked Moffat PSF light curve isolating the 24.7%, 8.2 h extra eclipse on TIC 175605295 while the 13.63″ NGC 2451B neighbor shows ~2.9 d K0V spot modulation (note: ~13–14σ off neighbor with the empirical ~1″ TESS PRF systematic floor; 55.7σ shown in inset is stat-only); (b) 7.9-year common-mode ETVs across 55 eclipses (RMS 2.62 → 0.65 min); (c) LTTE-free differential apsidal precession across 21 PRI–SEC pairs (-9.1σ scaled, -11.9σ pure-PSF) vs exact GR+tidal rate; (d) Gaia DR4 31.1σ 3D astrometric sky-plane orbit.</div>
+    </div>
+  </div>
+
+  <h2>Independent Lines of Evidence (and Explicit Caveats)</h2>
+  <ul>
+    <li><strong>Prior Literature &amp; Gaia DR4 Dual NSS Entries:</strong> Merle et al. (2017, <em>A&amp;A</em> 608, A95) flagged <code>GES J07470917-3859003</code> from a single-epoch VLT/UVES spectrum as an SB3 candidate (<code>25.04</code>, <code>96.07</code>, <code>136.62 km/s</code>) with no periods or eclipses. Gaia DR4 places the system at <code>d = 738.0 ± 4.4 pc</code> (<code>705.2 pc</code> with Gaia's tentative parallax bias) and publishes two unlinked <code>nss_two_body_orbit</code> rows: <code>EclipsingBinary</code> (<code>P = 5.496046 d</code>) and <code>Orbital</code> (<code>31.1σ</code>, <code>P_out = 558.80 ± 2.73 d</code>, <code>i_out = 88.12° ± 1.53°</code>, <code>a₀ = 0.3358 ± 0.0108 mas</code>). Notably, Gaia's reported <code>astrometric_jitter = 0.032 mas</code> is naturally reproduced by photocenter kicks during Binary A's <code>17.5%</code> eclipses under a bright-Binary-B architecture.</li>
+    <li><strong>Dual-Pipeline 7-Sector TESS ETV Confirmation (2019–2026):</strong> Across 55 complete eclipses in Sectors 7, 8, 34, 35, 88, 109, and 110 (clustering into 4 TESS epochs), eclipse mid-times from both <code>flux_ap3</code> and continuous pointing-tracked Moffat PSF (<code>flux_psf</code>, <code>c₀ = 0</code>) show massive common-mode ETVs at Gaia's fixed <code>558.80 d</code> period (reducing timing RMS from <code>2.62 → 0.65 min</code>, <code>rχ² = 1.11</code> in PSF; independent 3-body ODE integration yields <code>A_dyn = +6.78 min</code>, matching our joint MCMC <code>+6.65 min</code> to 3%). In a blind search, <code>ap3</code> recovers <code>P_ETV = 562.0 ± 3.0 d</code> (<code>0.79σ</code> from Gaia), while pure PSF has a <code>2295 d</code> sampling-window alias within <code>Δχ² = 1.57</code> that Gaia DR4 cleanly breaks.</li>
+    <li><strong>LTTE-Free 3-Body Dynamical Apsidal Precession:</strong> Across 21 matched primary–secondary eclipse pairs over 7.9 years (where LTTE cancels identically), <code>t_SEC − t_PRI</code> drifts monotonically by <code>-5.6 min</code>: <code>-0.6489 ± 0.0710 s/cyc</code> (<code>-9.1σ</code> scaled) in <code>ap3</code> and <code>-0.7082 ± 0.0596 s/cyc</code> (<code>-11.9σ</code>, <code>rχ² = 0.92</code>) in continuous PSF. Using TESS's folded 200 s duration ratio (<code>e_in sin ω_in = +0.0105 ± 0.0034</code>; Gaia's EB table swapped PRI/SEC), this implies <code>dω/dt = 0.77 ± 0.27°/yr</code> (<code>U_aps ≈ 465 yr</code>) — <strong><code>25×</code> faster</strong> than isolated GR + classical tides (<code>0.0307°/yr</code>) and matching coplanar 3-body secular theory (<code>0.96°/yr</code>).</li>
+    <li><strong>On-Target Pixel Localization &amp; Bound-Neighbor Caveat:</strong> Isolated free-PRF Moffat difference imaging localizes the <code>24.7%</code>, <code>T₁₄ ≈ 8.2 h</code> extra eclipse to <code>0.11″ ± 0.25″</code> (stat) from TIC 175605295 and <code>0.72″</code> (drift-corrected) from flanking inner EB eclipses. Accounting for the empirical <code>~1″</code> TESS PRF systematic floor (seen on flanking <code>flank_sec</code> at <code>0.96″</code> and S109 at <code>0.97″</code>), the dip lies <code>~13–14σ</code> off the <code>13.63″</code> NGC 2451B neighbor (spotted K0V star, <code>P_rot ≈ 2.9 d</code>, zero eclipses). While an unassociated field BEB is negligible (<code>~5×10⁻⁷</code>), a <strong>bound wider <code>&lt;0.4″</code> visual binary (<code>((2+1)+2)</code>)</strong> is not excluded by Gaia DR4 and requires <code>&lt;0.5″</code> AO/speckle imaging.</li>
+    <li><strong>Spectroscopy &amp; Photometric Caveats:</strong> Merle+2017's single VLT/UVES spectrum resolves 3 peaks (<code>25.04</code>, <code>96.07</code>, <code>136.62 km/s</code>; composite-flagged parameters <code>[Fe/H] = −0.45</code> are likely continuum-veiling biased, and the <code>111.6 km/s</code> split may include blending near <code>25 km/s</code>), while Gaia DR4's 27 single-lined RVS epochs suffer SB2/SB3 peak-switching (statistical null on <code>P_out</code>). Full isochrone + coupled EB light-curve modeling (<code>ellc</code>/<code>PHOEBE</code>) and multi-epoch high-resolution RVs are left for formal follow-up.</li>
+  </ul>
+
+  <h2>Joint Posterior Parameters (64 Walkers × 36,000 Steps)</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Value (Model A Joint)</th><th>Parameter</th><th>Value</th></tr></thead>
+    <tbody>
+      <tr><td>Gaia DR4 / TIC / UCAC4</td><td><code>5538434274654186880</code> / <code>175605295</code> / <code>256-020313</code></td><td>Inner Period <code>P_in</code></td><td><code>5.496062 ± 0.000001 d</code></td></tr>
+      <tr><td>J2000 RA, Dec (Galactic)</td><td><code>07:47:09.17</code>, <code>−38:59:00.28</code> (<code>l=253.47°, b=−6.91°</code>)</td><td><code>T0_PRI</code> (BTJD)</td><td><code>1494.767636 ± 0.000530</code></td></tr>
+      <tr><td>Distance <code>d</code> (Gaia DR4)</td><td><code>738.0 ± 4.4 pc</code> (<code>705.2 pc</code> w/ <code>−0.063 mas</code> bias)</td><td>Inner PSF Depths (PRI / SEC)</td><td><code>17.49%</code> (<code>T₁₄=4.84 h</code>) / <code>14.58%</code> (<code>T₁₄=4.94 h</code>)</td></tr>
+      <tr><td><strong>Outer Period <code>P_out</code></strong></td><td><strong><code>559.91 (+2.09/−1.95) d</code></strong></td><td><strong>Apsidal Drift (Joint / PSF)</strong></td><td><strong><code>-0.6782 ± 0.0548 s/cyc</code></strong> (PSF <code>-0.708</code>)</td></tr>
+      <tr><td>Outer Eccentricity <code>e_out</code></td><td><code>0.163 (+0.057/−0.056)</code></td><td>LTTE Amplitude <code>|A_LTTE|</code></td><td><code>7.40 (+1.81/−1.23) min</code> (180° Ω-degenerate)</td></tr>
+      <tr><td>Outer Inc <code>i_out</code>, Node <code>Ω</code></td><td><code>88.12 ± 1.53°</code>, <code>46.31 ± 1.56°</code></td><td>Borkovits Dyn <code>B_dyn</code> / <code>A_dyn</code></td><td><code>+3.20 min</code> / <code>+6.65 min</code> (jitter <code>0.39 min</code>)</td></tr>
+      <tr><td>Photocenter <code>a₀</code></td><td><code>0.3358 ± 0.0108 mas</code> (<code>0.2478 AU</code>)</td><td>S88 Extra Eclipse (BTJD)</td><td><code>3710.69527</code> (<code>24.7%</code>, <code>FWHM=4.28 h</code>, <code>T₁₄≈8.2 h</code>)</td></tr>
+      <tr><td>VLT/UVES Composite Params</td><td><code>5780 ± 80 K</code>, <code>4.40 ± 0.11</code>, <code>[Fe/H]=−0.45</code> (flagged)</td><td>Binary A Third Light (Folded LC)</td><td><code>l₃ ≈ 50–60%</code> (profile χ²; awaits coupled EB fit)</td></tr>
+      <tr><td>MCMC Diagnostics (Model A)</td><td><code>Split-Rhat ≤ 1.0084</code>, <code>min N/τ = 105.7</code></td><td>MCMC Diagnostics (Model B H1)</td><td><code>Split-Rhat ≤ 1.0175</code>, <code>min N/τ = 67.6</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Upcoming 2027–2029 Outer Conjunction Windows (Geocentric UTC)</h2>
+  <table>
+    <thead><tr><th>Conjunction Branch</th><th>Nominal Geocentric UTC</th><th>1σ Window</th><th>BTJD</th><th>LTT</th><th>Mid-Date Southern Sites (Alt ≥ 25°, Sun ≤ −12°)</th></tr></thead>
+    <tbody>
+      <tr><td><code>Conj A (nu+w=+90 deg)</code></td><td><strong>2027-06-27 03:38 UTC</strong></td><td>±16.2 d</td><td><code>4583.65</code></td><td>-3.52 min</td><td>Daytime / low alt at nominal mid-date (wide ±16 d window)</td></tr>
+      <tr><td><code>Conj B (nu+w=-90 deg)</code></td><td><strong>2028-05-03 06:45 UTC</strong></td><td>±16.5 d</td><td><code>4894.78</code></td><td>-0.07 min</td><td>Daytime / low alt at nominal mid-date (wide ±16 d window)</td></tr>
+      <tr><td><code>Conj A (nu+w=+90 deg)</code></td><td><strong>2029-01-07 08:01 UTC</strong></td><td>±17.9 d</td><td><code>5143.84</code></td><td>+3.85 min</td><td>Paranal (VLT, Chile), La Silla (ESO, Chile), CTIO (Cerro Tololo, Chile)</td></tr>
+      <tr><td><code>Conj B (nu+w=-90 deg)</code></td><td><strong>2029-11-14 04:21 UTC</strong></td><td>±18.3 d</td><td><code>5454.68</code></td><td>+0.70 min</td><td>Paranal (VLT, Chile), La Silla (ESO, Chile), CTIO (Cerro Tololo, Chile)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Upcoming Early-2027 Inner-Binary Primary Eclipses (ETV-Corrected UTC)</h2>
+  <table>
+    <thead><tr><th>Cycle</th><th>Geocentric UTC Mid-Eclipse</th><th>BTJD</th><th>LTT</th><th>Verified Full-Eclipse Southern Sites (Depth ~17.5%, T₁₄ = 4.84 h)</th></tr></thead>
+    <tbody>
+      <tr><td><code>+532</code></td><td><strong>2027-01-13 04:07 UTC</strong></td><td><code>4418.6750</code></td><td>+4.00 min</td><td>Paranal (VLT, Chile), La Silla (ESO, Chile), CTIO (Cerro Tololo, Chile)</td></tr>
+      <tr><td><code>+533</code></td><td><strong>2027-01-18 16:01 UTC</strong></td><td><code>4424.1709</code></td><td>+4.12 min</td><td>Partial / daytime at listed southern sites</td></tr>
+      <tr><td><code>+534</code></td><td><strong>2027-01-24 03:55 UTC</strong></td><td><code>4429.6667</code></td><td>+4.21 min</td><td>Paranal (VLT, Chile), La Silla (ESO, Chile), CTIO (Cerro Tololo, Chile)</td></tr>
+      <tr><td><code>+535</code></td><td><strong>2027-01-29 15:49 UTC</strong></td><td><code>4435.1625</code></td><td>+4.25 min</td><td>SSO (Siding Spring, Australia)</td></tr>
+      <tr><td><code>+536</code></td><td><strong>2027-02-04 03:43 UTC</strong></td><td><code>4440.6583</code></td><td>+4.26 min</td><td>Paranal (VLT, Chile), La Silla (ESO, Chile), CTIO (Cerro Tololo, Chile)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Verification Artifacts &amp; Reproduction</h2>
+  <ul>
+    <li><strong>Full Source Code &amp; JSON Posteriors:</strong> <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/tic-175605295"><code>github.com/lskarada/astronomy-discoveries/discoveries/tic-175605295</code></a></li>
+    <li><strong>SHA-256 Artifact Manifest:</strong> <a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a></li>
+    <li><strong>ExoFOP-TESS Target Page:</strong> <a href="https://exofop.ipac.caltech.edu/tess/target.php?id=175605295">ExoFOP TIC 175605295</a> (0 TOIs, 0 CTOIs, 0 imaging, 0 spectra)</li>
+  </ul>
+  <pre># Clone and verify exact SHA-256 hashes of every script, spec, and posterior JSON
+git clone https://github.com/lskarada/astronomy-discoveries.git
+cd astronomy-discoveries/discoveries/tic-175605295
+shasum -a 256 scripts/*.py results/*.json spec.json gate0_scoop.json</pre>
+
+  <div class="cite-box">
+    <strong>Citation &amp; Provenance:</strong> Please cite <strong>Merle et al. (2017, A&amp;A 608, A95)</strong> for the single-epoch Gaia-ESO SB3 identification and <strong>ESA Gaia DR4</strong> for the unlinked <code>nss_two_body_orbit</code> rows, and credit <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>) with <code>https://lskarada.github.io/astronomy-discoveries/tic-175605295/</code> for the TESS ETV, apsidal precession, and Sector 88 eclipse linkage. Conducted independently using public ESA Gaia DR4, NASA TESS, ESO Gaia-ESO DR5 (VLT/UVES), SkyMapper DR4, 2MASS, AllWISE, and STScI DSS2 archives with AI-assisted scripts verified directly against raw public data.
+  </div>
+</div>
+
+<script>
+const img = document.getElementById('figImg');
+const cap = document.getElementById('figCap');
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    img.src = btn.dataset.src;
+    cap.textContent = btn.dataset.cap;
+  });
+});
+</script>
+</body>
+</html>

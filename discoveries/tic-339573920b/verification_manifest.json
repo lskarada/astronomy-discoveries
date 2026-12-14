@@ -12,18 +12,18 @@
   "files": [
     {
       "path": "DISCOVERY.md",
-      "bytes": 5491,
-      "sha256": "c8e64d29cbacf9f1938a962b6d347f2e693070594089cc0abb46ca71d87fd8dc"
+      "bytes": 6037,
+      "sha256": "4a16ff35f6d7693132da3673bf2da05d40ee62d26c1aa53c40465f185f0daaf0"
     },
     {
       "path": "exofop_ctoi.csv",
-      "bytes": 1242,
-      "sha256": "c6e0201c7c4d9da8b4b3255766f0ee9fde489334e0ea058029a18c994640d569"
+      "bytes": 1177,
+      "sha256": "fb530aeb5edbb0d18e3b0ed1f1588dfe29d161046651214d8ff38118218a1eee"
     },
     {
       "path": "figures/fig1_rnaas_summary.png",
-      "bytes": 432912,
-      "sha256": "c0f9ebb0533331fdd890880ceb264f9385fdad9cf33b6a899ed006646450606a"
+      "bytes": 435967,
+      "sha256": "b9cad280e9c0a8d83638d729748335670d5a8b532f218f32c5ef6bae3b64f68f"
     },
     {
       "path": "figures/fig1_sed_and_hrd.png",
@@ -72,8 +72,8 @@
     },
     {
       "path": "scripts/make_rnaas_figure.py",
-      "bytes": 12368,
-      "sha256": "d6278611d61d8cb730ead7f85c5dbec0d09ecc513e1a522246eca7ae414424a3"
+      "bytes": 12453,
+      "sha256": "5589c7534b89f17d763af4061c73d67c8231fed0531b6b08fc90c11c63dc84f7"
     },
     {
       "path": "scripts/step3_joint_mcmc_and_sed.py",

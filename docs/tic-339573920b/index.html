@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TIC 339573920 b (Gaia-BDASOI-00386 b) — Verification Dossier</title>
+<title>TIC 339573920.01 (Transiting Gaia-BDASOI-00386) — Archival Note</title>
 <style>
   :root {
     --bg: #faf8f3;
@@ -51,7 +51,7 @@
     background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem;
   }
   .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
-  .metric .val { font-family: var(--mono); font-size: 1.08rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .val { font-family: var(--mono); font-size: 1.06rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
   .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
 
   .viewer {
@@ -67,11 +67,6 @@
   .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
   .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
   .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
-  .art-tag {
-    display: inline-block; font-family: var(--mono); font-size: 0.72rem; font-weight: 700;
-    background: #fef2f2; color: #991b1b; border: 1px solid #fecaca;
-    padding: 0.15rem 0.5rem; border-radius: 4px; margin-right: 0.45rem;
-  }
 
   h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
   p { margin: 0 0 0.9rem; }
@@ -103,80 +98,78 @@
   <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>tic-339573920b</code></div>
 
   <div class="badges">
-    <span class="badge b-warn">Archival Candidate · Externally Unrefereed</span>
-    <span class="badge b-ok">4-Agent Adversarial Audit: GO (2026-12-13)</span>
-    <span class="badge b-neutral">MCMC Split-Rhat ≤ 1.012</span>
-    <span class="badge b-neutral">Unassociated BEB FPP &lt; 10⁻⁸</span>
+    <span class="badge b-warn">Archival Transit Candidate · Externally Unrefereed</span>
+    <span class="badge b-neutral">TESS S23+S50</span>
+    <span class="badge b-neutral">Gaia DR4 Astro+RVS</span>
   </div>
 
-  <h1>TIC 339573920 b (Gaia-BDASOI-00386 b)</h1>
+  <h1>TIC 339573920.01 (Transiting Gaia-BDASOI-00386)</h1>
   <p class="lede">
-    Candidate room-temperature, 74.156-day transiting brown dwarf orbiting a K7 dwarf (375 ly away) in a gyrochronology-dated wide binary (WDS 13563+1148 / TYC 903-367-1). Discovered independently from public ESA Gaia DR4 + NASA TESS archives by <strong>Lance Skarada</strong>.
+    First TESS transit detection and joint characterization of the ESA Gaia DR4 astrometric/RVS brown dwarf candidate <strong><code>Gaia-BDASOI-00386</code></strong> (Gaia Collaboration / Ségransan et al. 2026, <code>arXiv:2612.06171</code>): a weakly irradiated, 74.156-day transiting brown dwarf candidate orbiting a K7 dwarf (<code>d = 115.13 pc</code>) in the wide binary <code>WDS 13563+1148</code> (<code>TYC 903-367-1</code>). Analyzed independently from public NASA TESS + ESA Gaia DR4 archives by <strong>Lance Skarada</strong>.
   </p>
 
   <div class="status-box">
-    <strong>Epistemic Status:</strong> Strong multi-instrument archival <strong>candidate</strong> (zero prior entries across ExoFOP-TESS, NASA Exoplanet Archive, SIMBAD, VizieR, Gaia DR4 transit/EB tables, or arXiv:2612.06171). Not yet formally confirmed: high-resolution <strong>speckle/AO imaging</strong> is needed to rule out an unresolved &lt;1″ M-dwarf tertiary (which could dilute R₂ by ~4–8%), and <strong>5–8 ground spectra</strong> (V = 13.0) are needed to pin host [Fe/H], eccentricity, and TYC 903-367-1's v sin i.
+    <strong>Credit, Epistemic Status &amp; Follow-Up Needs:</strong> ESA Gaia DR4 discovered and flagged the astrometric+RVS brown dwarf candidate (<code>Gaia-BDASOI-00386</code>, Tier 1, <code>strict_sample = True</code>, <code>gold_sample = False</code> due to a 2.1σ scan-angle harmonic). This note reports its <strong>previously unflagged TESS S23+S50 transits</strong> (zero prior entries across ExoFOP-TESS, NASA Exoplanet Archive, Gaia DR4 transit/EB tables, or SIMBAD/VizieR variable catalogs), refining <code>P</code> by ~650× and measuring its radius (<code>0.965 R_Jup</code>). Status remains <strong>candidate</strong> (provisional designation <code>TIC 339573920.01</code>): high-resolution <strong>&lt;1″ speckle/AO imaging</strong> is needed to bound unresolved M-dwarf third-light dilution (which would bias observed <code>R₂</code> low by ~4–8%), and <strong>5–8 ground spectra</strong> are needed to pin host <code>[Fe/H]</code> and eccentricity (plus Ca II H&amp;K / Li I spectroscopy of the <code>V = 10.9</code> wide partner <code>TYC 903-367-1</code> to confirm the co-eval age).
   </div>
 
   <div class="metrics">
     <div class="metric">
       <div class="label">Orbital Period</div>
       <div class="val">74.15635 ± 0.00021 d</div>
-      <div class="note">±18 s; TESS S23 &amp; S50 (SNR 79.5)</div>
+      <div class="note">±18 s; TESS S23+S50 (LC SNR 79.5)</div>
     </div>
     <div class="metric">
       <div class="label">Dynamical Mass M₂</div>
       <div class="val">50.6 (+4.5/−3.9) M_Jup</div>
-      <div class="note">Astro 51.5 · RV-only 48.5 · a0_h3 46.4</div>
+      <div class="note">Astro 51.5 · RV 48.5 · a0_h3 46.4</div>
     </div>
     <div class="metric">
-      <div class="label">Equatorial Radius R₂</div>
-      <div class="val">0.965 ± 0.065 R_Jup</div>
-      <div class="note">±0.057 stat; incl. ±0.005 PSF sys</div>
+      <div class="label">Companion Radius R₂</div>
+      <div class="val">0.965 ± 0.064 R_Jup</div>
+      <div class="note">±0.057 stat; ±0.031 PSF sys (σ_k=0.005)</div>
     </div>
     <div class="metric">
-      <div class="label">Equilibrium Temp</div>
-      <div class="val">295 ± 10 K</div>
-      <div class="note">Room temperature (S = 1.27 S⊕)</div>
+      <div class="label">Internal Teff (1–2 Gyr)</div>
+      <div class="val">~1,200–1,460 K</div>
+      <div class="note">Weakly irradiated: T_eq,irr ≈ 295 K (1.27 S⊕)</div>
     </div>
     <div class="metric">
-      <div class="label">Exact z → −z Ω-Flip</div>
-      <div class="val">6.2σ / 11.2σ rejected</div>
-      <div class="note">Free jitter / zero jitter (LOO 5.9–6.6σ)</div>
+      <div class="label">Gaia RVS (Free Jitter)</div>
+      <div class="val">3.9σ det · 6.2σ Ω-flip</div>
+      <div class="note">27 epochs; LOO flip 5.9–6.6σ (df=25 t: 6.1σ)</div>
     </div>
     <div class="metric">
       <div class="label">Co-Eval Wide Binary Age</div>
       <div class="val">~1.0–2.0 Gyr</div>
-      <div class="note">Matches Sonora Bobcat (+0.9–1.7σ)</div>
+      <div class="note">Consistent w/ Sonora Bobcat (+0.9–1.7σ)</div>
     </div>
   </div>
 
   <div class="viewer">
     <div class="tabs" id="figTabs">
-      <button class="tab active" data-src="./assets/fig1_rnaas_summary.png" data-art="0" data-cap="Four-panel summary: (a) clean pre-step TESS S23 &amp; S50 transits (combined SNR = 79.5), (b) 27 raw Gaia DR4 RVS epochs breaking the sky-invariant z → −z nodal flip at 6.2σ free jitter / 11.2σ zero jitter, (c) astrometry-only vs RV-only vs joint dynamical mass, (d) mass–radius vs exact Marley+2021 Sonora Bobcat [M/H]=0 tracks.">4-Panel Summary</button>
-      <button class="tab" data-src="./assets/fig2_tess_s23_s50_joint_transit.png" data-art="0" data-cap="Corner-sky (x≤1, y≤1), fixed-pedestal (c₀=0) Moffat PSF deblending anchored to TICv8.2 (FR = 0.2120), strictly excluding S23 post-focus-step cadences (t ≥ 1936.14). Residuals are flat (1.64 ppt S50, 2.18 ppt S23) and WCS diff-image centroids sit 0.7″±1.8″ (S50) and 1.8″±2.8″ (S23) on target (&gt;15σ off TYC 903-367-1).">TESS Transits</button>
-      <button class="tab" data-src="./assets/fig3_gaia_rv_and_robustness.png" data-art="0" data-cap="Left: 27 raw Gaia DR4 EPOCH_RVS velocities crossing downward right through TESS primary transit. Right: full 27-point leave-one-out jackknife proving K₁ and the 6.2σ Ω-flip rejection (LOO 5.9–6.6σ) are not driven by any single epoch (outlier_status=8 sits at z = −0.06 with zero impact).">Gaia RVs &amp; LOO</button>
-      <button class="tab" data-src="./assets/fig4_posterior_and_mass_radius.png" data-art="0" data-cap="Left: (e, ω₁) posterior vs Gaia DR4 NSS and LIA (astro+RVS). Middle: Astrometry-only (51.5 M_Jup) vs independent RV-only (48.5 M_Jup, 99.4% &lt; 80) vs joint (50.6 M_Jup) + detrended a0_h3 (46.4 M_Jup). Right: Marley+2021 Sonora Bobcat cooling tracks.">Mass &amp; Cooling</button>
-      <button class="tab" data-src="./assets/fig5_archival_vetting_and_baseline.png" data-art="0" data-cap="68-year archival sky imaging (1954 POSS1 Red 4.0″ East PM shift, 1989 DSS2 Red, 2012 Pan-STARRS1 i; SDSS DR16 empty 1″–23.2″ down to r = 22.0) + 6-year RV residual baseline (27 Gaia RVS + 2 LAMOST DR7 K7 spectra; Gaia DR3 RUWE 1.30 collapses to DR4 2-body GOF −0.20).">68-Yr Plates &amp; RVs</button>
-      <button class="tab" data-src="./assets/fig1_sed_and_hrd.png" data-art="0" data-cap="9-band dereddened SED (Gaia + 2MASS + AllWISE at A_V = 0.085; PS1 excluded due to bright saturation; zero mid-IR excess) and co-eval Gaia DR4 CMD for wide binary WDS 13563+1148 (5,243 AU).">9-Band SED &amp; CMD</button>
-      <button class="tab" data-src="./assets/tic339573920_real_sky_portrait.png" data-art="0" data-cap="Actual archival telescope photons of the wide binary system (375 ly away) from DSS2 Red (2′×2′) and Pan-STARRS1 g+i (60″×60″). The brown dwarf's 0.0027″ orbit is unresolved inside TIC 339573920's disk.">Real Sky Photo</button>
-      <button class="tab" data-src="./assets/tic339573920b_artists_concept.jpg" data-art="1" data-cap="Scientifically grounded visualization of the cool (~295 K) banded brown dwarf transiting its warm orange-red K7 dwarf host star, with the brighter golden G8V wide binary partner TYC 903-367-1 sparkling in the distant upper-left sky (5,243 AU away).">Artist's Concept</button>
+      <button class="tab active" data-src="./assets/fig1_rnaas_summary.png" data-cap="Four-panel summary: (a) clean pre-step TESS S23 &amp; S50 transits (matched-filter LC SNR = 79.5), (b) 27 raw Gaia DR4 RVS epochs (3.9σ orbital detection and 6.2σ free-jitter rejection of the sky-invariant z → −z nodal flip), (c) astrometry-only vs RV-only vs joint dynamical mass plus detrended a0_h3, (d) mass–radius vs exact Marley+2021 Sonora Bobcat [M/H]=0 tracks.">4-Panel Summary</button>
+      <button class="tab" data-src="./assets/fig2_tess_s23_s50_joint_transit.png" data-cap="Corner-sky (x≤1, y≤1), fixed-pedestal (c₀=0) Moffat PSF deblending anchored to TICv8.2 (FR = 0.2120), strictly excluding S23 post-focus-step cadences (t ≥ 1936.14). Residuals are flat (1.64 ppt S50, 2.18 ppt S23) and WCS diff-image centroids sit 0.7″±1.8″ (S50) and 1.8″±2.8″ (S23) on target (&gt;15σ off TYC 903-367-1).">TESS Transits</button>
+      <button class="tab" data-src="./assets/fig3_gaia_rv_and_robustness.png" data-cap="Left: 27 raw Gaia DR4 EPOCH_RVS velocities crossing downward right through TESS primary transit. Right: full 27-point leave-one-out jackknife proving K₁ and the 6.2σ free-jitter Ω-flip rejection (LOO 5.9–6.6σ) are not driven by any single epoch (outlier_status=8 sits at z = −0.06 with zero impact).">Gaia RVs &amp; LOO</button>
+      <button class="tab" data-src="./assets/fig4_posterior_and_mass_radius.png" data-cap="Left: (e, ω₁) posterior vs Gaia DR4 NSS and combined astro+RVS solution. Middle: Astrometry-only (51.5 M_Jup) vs independent RV-only (48.5 M_Jup, 99.4% &lt; 80) vs joint (50.6 M_Jup) + detrended a0_h3 (46.4 M_Jup). Right: Marley+2021 Sonora Bobcat cooling tracks (note: y-axis unit is equatorial R_Jup = 71,492 km; transit measures sky-projected radius).">Mass &amp; Cooling</button>
+      <button class="tab" data-src="./assets/fig5_archival_vetting_and_baseline.png" data-cap="68-year archival sky imaging (1954 POSS1 Red 4.0″ East PM shift, 1989 DSS2 Red, 2012 Pan-STARRS1 i; SDSS DR16 empty 1″–23.2″ down to r = 22.0) + 6-year RV residual baseline (27 Gaia RVS + 2 LAMOST DR7 K7 spectra; Gaia DR3 RUWE 1.30 collapses to DR4 2-body GOF −0.20).">68-Yr Plates &amp; RVs</button>
+      <button class="tab" data-src="./assets/fig1_sed_and_hrd.png" data-cap="9-band dereddened SED (Gaia + 2MASS + AllWISE at A_V = 0.085; PS1 excluded due to bright saturation; zero mid-IR excess; dashed curve is a simple reference blackbody) and co-eval Gaia DR4 CMD for wide binary WDS 13563+1148 (5,243 AU).">9-Band SED &amp; CMD</button>
+      <button class="tab" data-src="./assets/tic339573920_real_sky_portrait.png" data-cap="Archival DSS2 Red (2′×2′) and Pan-STARRS1 g+i (60″×60″) field images of the wide binary system (d = 115.13 pc). The brown dwarf's 0.0027″ orbit is unresolved inside TIC 339573920's PSF.">DSS2 &amp; PS1 Field</button>
     </div>
     <div class="fig-stage">
       <img id="figImg" src="./assets/fig1_rnaas_summary.png" alt="Diagnostic figure">
-      <div class="fig-cap" id="figCap">Four-panel summary: (a) clean pre-step TESS S23 &amp; S50 transits (combined SNR = 79.5), (b) 27 raw Gaia DR4 RVS epochs breaking the sky-invariant z → −z nodal flip at 6.2σ free jitter / 11.2σ zero jitter, (c) astrometry-only vs RV-only vs joint dynamical mass, (d) mass–radius vs exact Marley+2021 Sonora Bobcat [M/H]=0 tracks.</div>
+      <div class="fig-cap" id="figCap">Four-panel summary: (a) clean pre-step TESS S23 &amp; S50 transits (matched-filter LC SNR = 79.5), (b) 27 raw Gaia DR4 RVS epochs (3.9σ orbital detection and 6.2σ free-jitter rejection of the sky-invariant z → −z nodal flip), (c) astrometry-only vs RV-only vs joint dynamical mass plus detrended a0_h3, (d) mass–radius vs exact Marley+2021 Sonora Bobcat [M/H]=0 tracks.</div>
     </div>
   </div>
 
-  <h2>Why It Survived Adversarial Vetting</h2>
+  <h2>Evidence Summary &amp; Explicit Caveats</h2>
   <ul>
-    <li><strong>Two real, on-target TESS transits (10 orbits apart):</strong> QLP Sector 50 recovers S50 (SNR 36.2), while TESS-SPOC Sector 23 masked <code>BTJD 1935.224–1936.141</code> right across the S23 transit before a +3.3% spacecraft focus jump at <code>BTJD 1936.14</code>. Both dips are blatant in raw un-detrended pixels (S23 ranks #1 blindly across the entire sector), match in depth to 470 ppm (<code>2.72%</code> vs <code>2.67%</code>), and localize on-target (&gt;15σ off <code>TYC 903-367-1</code>).</li>
-    <li><strong>Three independent dynamical mass checks below 80 M_Jup:</strong> Gaia astrometry alone gives <code>51.5 ± 3.6 M_Jup</code>, 27 raw Gaia DR4 RVS epochs alone give <code>48.5 ± 10.9 M_Jup</code> (<code>99.4% &lt; 80</code>), and the joint fit gives <code>50.6 (+4.5/−3.9) M_Jup</code> (<code>100% &lt; 80</code>; detrended <code>a0_h3</code> gives <code>46.4 ± 3.9 M_Jup</code>).</li>
-    <li><strong>Six+ public archives checked:</strong> Two archival <strong>LAMOST DR7</strong> ground spectra (<code>2014-03-26</code> SNR_i=99; <code>2018-01-05</code> SNR_i=59) independently confirm a <strong>K7 dwarf</strong> (<code>log g = 4.78 ± 0.07</code>). Fitting the single 74.16 d orbit collapses Gaia DR3 <code>RUWE = 1.300</code> to DR4 <code>astrometric_gof_al = −0.202</code> (<code>ipd_frac_multi_peak = 0</code>), with no 5-yr RV drift (<code>−0.51 ± 0.37 km/s/yr</code>). SDSS DR16 &amp; Pan-STARRS1 rule out any source between 1″ and 23.2″ down to <code>r = 22.0</code> (&lt;0.02% flux). Non-circular unassociated BEB chance-coincidence probability is <strong><code>FPP_BEB &lt; 10⁻⁸</code></strong>.</li>
-    <li><strong>Co-eval wide-binary age benchmark:</strong> Physically bound (<code>WDS 13563+1148</code> / El-Badry+2021, 5,243 AU) to constant-RV G8V star <code>TYC 903-367-1</code> (<code>TIC 339573918</code>), whose <code>13.5–14.0 d</code> starspot period in Gaia DR4, 9 ASAS-SN seasons, and TESS S50+S23 implies a co-eval age of <code>~1.0–2.0 Gyr</code> (thin-disk UVW + quiet GALEX NUV; caveat: 27.1 d double-dip harmonic would give ~3.5–4.5 Gyr).</li>
+    <li><strong>Two real, on-target TESS transits (10 orbits apart; aliases broken by Gaia DR4):</strong> QLP Sector 50 recovers S50 (SNR 36.2, diluted by <code>TYC 903-367-1</code>), while TESS-SPOC Sector 23 masked <code>BTJD 1935.224–1936.141</code> right across the S23 transit before a +3.3% spacecraft focus jump at <code>BTJD 1936.14</code>. Both dips are blatant in raw pixels (S23 ranks #1 blindly across the sector), match in depth (<code>2.72%</code> vs <code>2.67%</code>), and localize on-target (&gt;15σ off <code>TYC 903-367-1</code>). TESS's two 25–26 d sectors alone do not rule out <code>P/2 = 37.08 d</code> or <code>P/3 = 24.72 d</code>, but Gaia DR4 astrometry (<code>74.02 ± 0.14 d</code>) and RVS (<code>74.13 ± 0.17 d</code>) uniquely lock <code>P = 74.15635 d</code>.</li>
+    <li><strong>Three independent dynamical mass checks below 80 M_Jup (plus <code>gold_sample = False</code> disclosure):</strong> Gaia astrometry alone gives <code>51.5 ± 3.6 M_Jup</code>, 27 raw Gaia DR4 RVS epochs alone give <code>48.5 ± 10.9 M_Jup</code> (<code>3.9σ</code> orbital detection, <code>99.4% &lt; 80 M_Jup</code>), and the joint fit gives <code>50.6 (+4.5/−3.9) M_Jup</code> (<code>100% &lt; 80</code>). Gaia DR4 flags <code>strict_sample = True</code>, <code>gold_sample = False</code> due to a 2.1σ third-harmonic scan-angle correlation (<code>scanangle_ampl_h3 = 0.0405 ± 0.0196 mas</code>); Gaia's detrended <code>a0_h3</code> solution yields <code>46.4 ± 3.9 M_Jup</code>, fully consistent with the RV-only mass. Note also that eccentricity (<code>e = 0.144 +0.056/−0.051</code>) is &lt;3σ from circular (BIC favors circular by ΔBIC = +3.75) and awaits ground RVs.</li>
+    <li><strong>Why false positives (twin-star binary, white dwarf, unassociated BEB) are ruled out:</strong> A near-equal-mass stellar twin that cancels the Gaia photocenter is ruled out by the single-star K7V CMD locus, Gaia <code>p_dark = 0.995</code>, and the <code>K₁ = 3.18 km/s</code> RVS orbit; a compact white dwarf is ruled out by the <code>2.83%</code> flat-bottomed transit (<code>R₂ = 0.965 R_Jup</code>). Two archival <strong>LAMOST DR7</strong> spectra independently confirm a <strong>K7 dwarf</strong> (<code>log g = 4.78 ± 0.07</code>). SDSS DR16 &amp; Pan-STARRS1 show zero neighbors between 1″ and 23.2″ down to <code>r = 22.0</code>, making an unassociated background EB negligible (≪ 10⁻⁶ given sky density + Gaia period/phase lock). High-resolution <code>&lt;1″</code> speckle imaging is still required to exclude a faint bound M-dwarf tertiary that would bias observed <code>R₂</code> low.</li>
+    <li><strong>Weakly irradiated cooling-track benchmark in a wide binary:</strong> At <code>S = 1.27 S⊕</code> (zero-albedo irradiation temperature <code>T_eq,irr ≈ 295 K</code>), stellar insolation is negligible compared to internal contraction heat: Marley+2021 Sonora Bobcat tracks predict an internal effective temperature of <strong><code>T_eff ≈ 1,460 K</code> (1.0 Gyr) to <code>1,190 K</code> (2.0 Gyr)</strong> (<code>L_int / L_irr ≈ 270–600×</code>), placing this L/T transition brown dwarf in the clean, non-inflated regime. Physically bound wide partner <code>TYC 903-367-1</code> (G8V, <code>WDS 13563+1148</code>, 5,243 AU) shows a <code>13.5–14.0 d</code> rotation signal in Gaia DR4, ASAS-SN, and TESS implying <code>~1.0–2.0 Gyr</code> (caveat: a <code>27.1 d</code> double-dip harmonic would yield ~3.5–4.5 Gyr; Ca II H&amp;K / Li I spectroscopy of <code>TYC 903-367-1</code> will test this).</li>
   </ul>
 
-  <h2>Converged Posterior Parameters (48 Walkers × 44,000 Steps)</h2>
+  <h2>Joint Posterior Parameters (48 Walkers × 44,000 Steps)</h2>
   <table>
     <thead><tr><th>Parameter</th><th>Value</th><th>Parameter</th><th>Value</th></tr></thead>
     <tbody>
@@ -186,10 +179,11 @@
       <tr><td>Host SpT, <code>T_eff</code>, <code>[Fe/H]</code></td><td>K7V, <code>4230 ± 120 K</code>, <code>0.00 to +0.25</code></td><td>Duration <code>T₁₄</code>, <code>T₂₃</code></td><td><code>5.28 (+0.11/−0.10) h</code>, <code>3.67 (+0.12/−0.15) h</code></td></tr>
       <tr><td>Host <code>M₁</code>, <code>R₁</code> (<code>ρ=+0.85</code>)</td><td><code>0.641 ± 0.039 M☉</code>, <code>0.640 ± 0.034 R☉</code></td><td>Impact param <code>b</code>, inc <code>i</code></td><td><code>0.37 (+0.11/−0.19)</code>, <code>89.76 (+0.12/−0.07)°</code></td></tr>
       <tr><td>Eccentricity <code>e</code>, <code>ω₁</code></td><td><code>0.144 (+0.056/−0.051)</code>, <code>112.9° (+17.9/−12.3)</code></td><td><code>a</code>, <code>K₁</code></td><td><code>0.3051 ± 0.0062 AU</code>, <code>3.18 (+0.23/−0.20) km/s</code></td></tr>
-      <tr><td><strong>Companion Mass <code>M₂</code></strong></td><td><strong><code>50.6 (+4.5/−3.9) M_Jup</code></strong></td><td><strong>Companion Radius <code>R₂</code></strong></td><td><strong><code>0.965 ± 0.057</code> (stat) / <code>±0.065</code> (tot) <code>R_Jup</code></strong></td></tr>
-      <tr><td><strong>Equilibrium Temp <code>T_eq</code></strong></td><td><strong><code>295 ± 10 K</code></strong> (<code>S = 1.27 S⊕</code>)</td><td>MCMC Diagnostics</td><td><code>max Split-Rhat = 1.0074</code>, <code>min N/τ = 127.7</code></td></tr>
+      <tr><td><strong>Companion Mass <code>M₂</code></strong></td><td><strong><code>50.6 (+4.5/−3.9) M_Jup</code></strong> (<code>a0_h3</code>: <code>46.4</code>)</td><td><strong>Companion Radius <code>R₂</code></strong></td><td><strong><code>0.965 ± 0.057</code> (stat) / <code>±0.064</code> (tot) <code>R_Jup</code></strong>*</td></tr>
+      <tr><td><strong>Internal <code>T_eff</code> / Irradiation</strong></td><td><strong><code>~1,200–1,460 K</code></strong> (1–2 Gyr; <code>T_eq,irr ≈ 295 K</code>)</td><td>MCMC Diagnostics</td><td><code>max Split-Rhat = 1.0074</code>, <code>min N/τ = 127.7</code></td></tr>
     </tbody>
   </table>
+  <p style="font-size:0.82rem;color:var(--muted);margin-top:-0.7rem;">*Using standard unit <code>R_Jup ≡ R_eJ = 71,492 km</code>; transits measure the sky-projected disk radius.</p>
 
   <h2>Upcoming Geocentric UTC Full-Transit Windows (2027–2028)</h2>
   <table>
@@ -214,7 +208,7 @@ cd astronomy-discoveries/discoveries/tic-339573920b
 shasum -a 256 scripts/*.py results/*.json exofop_ctoi.csv</pre>
 
   <div class="cite-box">
-    <strong>Citation &amp; Provenance:</strong> If referencing this candidate, please credit <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>) and link <code>https://lskarada.github.io/astronomy-discoveries/tic-339573920b/</code> plus the GitHub repository commit. Built using public ESA Gaia DR4, NASA TESS, LAMOST DR7, SDSS, Pan-STARRS1, ZTF, ASAS-SN, 2MASS, AllWISE, GALEX, and POSS1/DSS2 archives with AI-assisted pipelines verified by a 4-role adversarial audit (pixels, orbits/RVs, stellar/age physics, live scoop checks).
+    <strong>Citation &amp; Provenance:</strong> Please cite <strong>Gaia Collaboration / Ségransan et al. (2026, arXiv:2612.06171)</strong> for the astrometric/RVS brown dwarf candidate <code>Gaia-BDASOI-00386</code>, and credit <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>) with <code>https://lskarada.github.io/astronomy-discoveries/tic-339573920b/</code> for the TESS transit detection and joint analysis. Built from public ESA Gaia DR4, NASA TESS, LAMOST DR7, SDSS, Pan-STARRS1, ZTF, ASAS-SN, 2MASS, AllWISE, GALEX, and POSS1/DSS2 archives with AI-assisted scripts verified against raw public data.
   </div>
 </div>
 
@@ -226,7 +220,7 @@ document.querySelectorAll('.tab').forEach(btn => {
     document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     img.src = btn.dataset.src;
-    cap.innerHTML = (btn.dataset.art === '1' ? '<span class="art-tag">ARTIST\'S CONCEPT — NOT A TELESCOPE PHOTO</span>' : '') + btn.dataset.cap;
+    cap.textContent = btn.dataset.cap;
   });
 });
 </script>
