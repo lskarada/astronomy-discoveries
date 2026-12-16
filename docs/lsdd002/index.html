@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LSDD002 — 2-Opposition Inner Classical Kuiper Belt Object (a = 38.79 AU) — Archival Note</title>
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --ink: #191d24;
+    --muted: #58606d;
+    --border: #e3ddd0;
+    --accent: #1e3a5f;
+    --warm: #9a4a12;
+    --ok-bg: #edf7f1;
+    --ok-ink: #175c38;
+    --warn-bg: #fdf5e6;
+    --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 860px; }
+
+  .status-box {
+    background: var(--ok-bg); border: 1px solid #bfe3cd; border-left: 4px solid #175c38;
+    border-radius: 6px; padding: 0.95rem 1.15rem; margin-bottom: 1.1rem; font-size: 0.92rem;
+  }
+  .status-box strong { color: var(--ok-ink); }
+  .caveat-box {
+    background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309;
+    border-radius: 6px; padding: 0.9rem 1.15rem; margin-bottom: 1.6rem; font-size: 0.91rem;
+  }
+  .caveat-box strong { color: var(--warn-ink); }
+
+  .metrics {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem;
+  }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem;
+  }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.06rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+
+  .viewer {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 1.15rem; margin-bottom: 2.2rem;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  .tab {
+    font-family: var(--mono); font-size: 0.76rem; padding: 0.38rem 0.72rem;
+    border: 1px solid var(--border); border-radius: 5px; background: var(--bg);
+    color: var(--ink); cursor: pointer;
+  }
+  .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.84em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  small { color: var(--muted); font-size: 0.75rem; }
+  pre {
+    background: #171b22; color: #e6edf3; padding: 0.95rem 1.1rem; border-radius: 7px;
+    overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; line-height: 1.5;
+  }
+  table {
+    width: 100%; border-collapse: collapse; background: var(--card);
+    border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+    font-size: 0.82rem; margin-bottom: 1.25rem;
+  }
+  th, td { text-align: left; padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.71rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+
+  .cite-box {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>lsdd002</code></div>
+
+  <div class="badges">
+    <span class="badge b-ok">2-Opposition Orbit Locked (3.553 yr)</span>
+    <span class="badge b-ok">MPC T14 Submitted · WAMO 18/18</span>
+    <span class="badge b-neutral">CFHT 3.6m MegaPrime (T14)</span>
+    <span class="badge b-neutral">TIER-0-NOVEL · ITF = 0</span>
+    <span class="badge b-warn">Pending MPC Archival Submitter Verification</span>
+  </div>
+
+  <h1>LSDD002 — 2-Opposition Inner Classical Kuiper Belt Object (a = 38.79 AU)</h1>
+  <p class="lede">
+    Independent blind archival discovery and 2nd-opposition precovery of a previously uncatalogued outer Solar System Kuiper Belt Object (<code>LSDD002</code>) in public CFHT 3.6m MegaPrime (<code>T14</code>) <code>gri.MP9605</code> images from CADC programs <code>21AD95</code> (PI R. E. Pike; 2021 discovery arc, 11 obs) and <code>17BC08</code> (PI J. J. Kavelaars; 2017–2018 precovery arc, 7 obs). Linked across <strong>18 independent exposures over 11 nights spanning 1,297.67 days (3.553 years)</strong>, permanently locking a low-eccentricity <strong>Inner Classical Kuiper Belt orbit</strong> (<strong><code>a = 38.7934 AU</code></strong>, <strong><code>q = 36.5368 AU</code></strong>, <strong><code>e = 0.0582</code></strong>, <strong><code>i = 6.454°</code></strong>, <code>P = 241.6 yr</code>, <code>H_r = 8.01</code>, <code>D ≈ 66–148 km</code>). Submitted live to the IAU Minor Planet Center under official CFHT code <code>T14</code> on 2026-12-16 (<code>2026-12-16T22:04:57.307_0000CQ9q</code>; <code>accepted: true</code>, <code>fault_events: []</code>, 18/18 observations confirmed in WAMO).
+  </p>
+
+  <div class="status-box">
+    <strong>Zero-Prior-Entry Verification &amp; Live MPC <code>T14</code> Status:</strong>
+    Cleared with <strong>zero matches</strong> across wide-cone 2-opposition joint N-body linkages against <code>MPC_Distant.txt</code>, live IAU <strong>MPC MPChecker</strong>, live <strong>JPL sb_ident</strong>, live <strong>IMCCE SkyBoT</strong>, all <strong>8,930,011 lines</strong> of the MPC Isolated Tracklet File (<code>mpc_itf.txt.gz</code>), and <code>arXiv:2610.19865</code> (Pike et al. Oct 2026 LiDO survey). On 2017-11-25, known body <code>2018 BW79</code> passed <code>25.5″</code> away and was adjudicated via JPL SBDB &amp; MPC <code>get-obs</code> as an unrelated Main-Belt Asteroid (<code>a = 3.11 AU</code>, joint <code>RMS = 1,979.8″</code>).
+    The combined 2-block, 18-observation ADES 2022 PSV packet passed W3C schema validation (<code>xmllint --schema ades_submit.xsd</code> exit <code>0</code>) and was submitted live under official CFHT code <strong><code>T14</code></strong> (<strong>Submission ID:</strong> <code>2026-12-16T22:04:57.307_0000CQ9q</code>; replacing earlier deleted generic-<code>568</code> batch <code>0000CQ2R</code>). Live MPC WAMO confirms all <strong>18/18 obsids</strong> in queue (<code>status = "W"</code>) pending one-time archival submitter verification under the MPC's Dec 11, 2026 policy.
+  </div>
+
+  <div class="caveat-box">
+    <strong>Calibrated Scientific Scope:</strong>
+    <code>LSDD002</code> is a permanently orbit-locked <strong><code>~66–148 km</code> Inner Classical Kuiper Belt minor planet</strong> (<code>a = 38.79 AU, q = 36.54 AU, e = 0.058, i = 6.45°</code>) — <strong>not</strong> a hydrostatic-equilibrium "dwarf planet" (typically <code>≳ 400–600 km</code>, <code>H_V ≲ 4.5</code>). Because it spans two well-separated oppositions (<code>2017–2018</code> and <code>2021</code>, <code>3.553 yr</code>), its full 6-element Keplerian orbit is tightly constrained (11-fold Leave-One-Night-Out median blind error <code>0.062″</code>, max <code>0.173″</code>).
+  </div>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="label">Locked Semi-Major Axis (a)</div>
+      <div class="val">38.7934 AU</div>
+      <div class="note">q = 36.5368 AU · Q = 41.0500 AU · P = 241.6 yr</div>
+    </div>
+    <div class="metric">
+      <div class="label">Eccentricity &amp; Inclination</div>
+      <div class="val">e = 0.0582 · i = 6.454°</div>
+      <div class="note">Low-e Inner Classical KBO (r_2021 = 39.585 AU)</div>
+    </div>
+    <div class="metric">
+      <div class="label">2-Opposition Arc</div>
+      <div class="val">18 obs · 11 nights</div>
+      <div class="note">1,297.67 d (3.553 yr) · 7 (2017–18) + 11 (2021)</div>
+    </div>
+    <div class="metric">
+      <div class="label">8-Planet N-Body Fit (T14)</div>
+      <div class="val">RMS 0.0794″</div>
+      <div class="note">max 0.1994″ · χ²/ν = 0.872 · 11-fold LONO med 0.062″</div>
+    </div>
+    <div class="metric">
+      <div class="label">PS1 DR2 AB Photometry</div>
+      <div class="val">W = 24.40 · H_r = 8.01</div>
+      <div class="note">2017–18 med 24.41 · 2021 med 24.28 · H_V ≈ 8.26</div>
+    </div>
+    <div class="metric">
+      <div class="label">Estimated Diameter</div>
+      <div class="val">~66 – 148 km</div>
+      <div class="note">Assuming geometric albedo p_V = 0.20 – 0.04</div>
+    </div>
+  </div>
+
+  <div class="viewer">
+    <div class="tabs" id="figTabs">
+      <button class="tab active" data-src="./assets/LSDD002_2017_2nd_opp_diff_grid.png" data-cap="All 7 independent 2017–2018 2nd-opposition CFHT 3.6m 300 s gri.MP9605 cutouts (program 17BC08, PI J. J. Kavelaars) recovering LSDD002 across 6 nights (2017-10-21 to 2018-01-14; DIFF = 6.8σ–18.4σ), permanently locking its 3.553-year orbit.">2017–2018 2nd-Opp Recovery (7/7)</button>
+      <button class="tab" data-src="./assets/LSDD002_GOLD_11exp_diff_grid.png" data-cap="All 11 independent 2021 CFHT 3.6m 320 s gri.MP9605 discovery cutouts for LSDD002 (program 21AD95, PI R. E. Pike), Gaia-registered 1,280–3,840 s off-epoch deep median stacks, and ON − OFF difference images (DIFF = 8.0σ–17.8σ).">2021 Discovery Cutouts (11/11)</button>
+      <button class="tab" data-src="./assets/fig_ddlc3_night1_motion.png" data-cap="Direct fixed-sky 2-hour Night-1 motion proof (2021-04-20 UT, CFHT 3.6m MegaPrime, Gaia-registered frames). LSDD002 (top) moves 1.66″ westward in 2.04 h from the blue dashed circle (T1) to the red solid circle (T2), while fixed stars cancel cleanly.">2-Hour Motion Proof</button>
+      <button class="tab" data-src="./assets/LSDD002_night1_blink.gif" data-cap="Animated fixed-sky Gaia-registered Night-1 blink GIF for LSDD002: 1.66″ westward motion in 2.04 h on 2021-04-20 UT. Blue dashed circle = Epoch 1; red solid circle = Epoch 2.">Animated Blink GIF</button>
+      <button class="tab" data-src="./assets/fig_ddlc3_orbits_and_residuals.png" data-cap="Six-panel discovery overview showing 2021 quadrature sky-plane loops, 8-planet N-body O−C residuals, outer Solar System ecliptic map beyond Neptune, and >1000σ distance-grid rejection of inner Solar System and Centaur orbits.">2021 Quadrature &amp; Distance Lock</button>
+    </div>
+    <div class="fig-stage">
+      <img id="figImg" src="./assets/LSDD002_2017_2nd_opp_diff_grid.png" alt="LSDD002 2017-2018 2nd-opposition CFHT 3.6m difference image recovery grid">
+      <div class="fig-cap" id="figCap">All 7 independent 2017–2018 2nd-opposition CFHT 3.6m 300 s gri.MP9605 cutouts (program 17BC08, PI J. J. Kavelaars) recovering LSDD002 across 6 nights (2017-10-21 to 2018-01-14; DIFF = 6.8σ–18.4σ), permanently locking its 3.553-year orbit.</div>
+    </div>
+  </div>
+
+  <h2>Independent Verification Summary</h2>
+  <ul>
+    <li><strong>Automated 2nd-Opposition LOV Precovery (<code>17BC08</code>):</strong> Propagating the 2021 discovery orbit backward along its 3σ Line of Variation identified 7 public <code>300 s gri.MP9605</code> CFHT exposures across 6 nights (<code>2017-10-21</code> – <code>2018-01-14</code>); all <strong>7/7</strong> yielded high-significance PSF detections (<code>DIFF = 6.8σ–18.4σ</code>, including <code>2236452</code> at <code>18.4σ</code>, <code>FWHM = 0.65″</code>, <code>O − C = 0.033″</code> after masking a bad vertical column 6 px West).</li>
+    <li><strong>11-Fold Leave-One-Night-Out (LONO) Jackknife:</strong> Dropping each of the 11 observing nights in turn and predicting its blind astrometric position from the remaining 10 nights yields a median blind error of <strong><code>0.062″</code></strong> and maximum error of <strong><code>0.173″</code></strong> (<code>passed = True</code>).</li>
+    <li><strong>Per-CCD 12-Term Quadratic Gaia DR3 Astrometry:</strong> All 18 exposures were reduced on wide CADC cutouts using 12-term quadratic Gaia DR3 plates (<code>13–50</code> Gaia stars/CCD, <code>0.013″–0.061″</code> plate RMS), removing CFHT MegaPrime optical distortion.</li>
+    <li><strong>Exact Shutter-Midpoint UTC Timing:</strong> All 18 <code>obsTime</code> stamps were computed directly from raw FITS <code>(SHUTOPEN + SHUTCLOS) / 2</code> headers (fixing CFHT's <code>−2.30 s</code> <code>MJD-OBS</code> pre-shutter offset).</li>
+    <li><strong>MPC ADES 2022 Schema &amp; Live <code>T14</code> WAMO Acceptance:</strong> Validated with <code>/usr/bin/xmllint --noout --schema ades_submit.xsd</code> (<code>exit = 0</code>) using official CFHT observatory code <code>T14</code>, non-deprecated enums (<code>astCat=Gaia3</code>, <code>photCat=PS1_DR2</code>, <code>band=W</code>), and accepted live by MPC (<code>2026-12-16T22:04:57.307_0000CQ9q</code>, <code>18/18</code> obsids in WAMO).</li>
+  </ul>
+
+  <h2>Complete 2-Opposition Astrometry &amp; Photometry Table (18 CFHT 3.6m Exposures, <code>T14</code>)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>CFHT ObsID (CCD)</th>
+        <th>Shutter Midpoint UTC</th>
+        <th>ICRS RA, Dec (Gaia DR3)</th>
+        <th>σ (1D)</th>
+        <th>W (PS1 DR2 AB)</th>
+        <th>DIFF SNR</th>
+        <th>FWHM · Gaia Plate</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><code>2214536</code> (ccd14)<br><small>17BC08 (2017–18)</small></td><td><code>2017-10-21T14:02:51.93Z</code></td><td><code>140.5835952°</code>, <code>+15.7518683°</code></td><td><code>0.082″</code></td><td><code>24.07 ± 0.08</code></td><td><code>13.0σ</code></td><td><code>0.99″</code> · <code>50G/0.061″</code></td><td><code>b</code></td></tr>
+      <tr><td><code>2214545</code> (ccd14)<br><small>17BC08 (2017–18)</small></td><td><code>2017-10-21T14:41:49.26Z</code></td><td><code>140.5838585°</code>, <code>+15.7517333°</code></td><td><code>0.081″</code></td><td><code>24.56 ± 0.09</code></td><td><code>11.6σ</code></td><td><code>0.85″</code> · <code>40G/0.042″</code></td><td><code>I</code></td></tr>
+      <tr><td><code>2228798</code> (ccd14)<br><small>17BC08 (2017–18)</small></td><td><code>2017-11-17T15:19:16.85Z</code></td><td><code>140.7566218°</code>, <code>+15.7146020°</code></td><td><code>0.079″</code></td><td><code>24.41 ± 0.07</code></td><td><code>15.2σ</code></td><td><code>0.85″</code> · <code>45G/0.026″</code></td><td><code>I</code></td></tr>
+      <tr><td><code>2229047</code> (ccd14)<br><small>17BC08 (2017–18)</small></td><td><code>2017-11-21T12:35:33.41Z</code></td><td><code>140.7560832°</code>, <code>+15.7172151°</code></td><td><code>0.082″</code></td><td><code>24.45 ± 0.09</code></td><td><code>11.8σ</code></td><td><code>0.90″</code> · <code>43G/0.043″</code></td><td><code>b</code></td></tr>
+      <tr><td><code>2229819</code> (ccd14)<br><small>17BC08 (2017–18)</small></td><td><code>2017-11-25T14:55:19.15Z</code></td><td><code>140.7484235°</code>, <code>+15.7221148°</code></td><td><code>0.052″</code></td><td><code>24.38 ± 0.08</code></td><td><code>13.1σ</code></td><td><code>0.83″</code> · <code>39G/0.025″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2236452</code> (ccd14)<br><small>17BC08 (2017–18)</small></td><td><code>2017-12-23T14:46:26.59Z</code></td><td><code>140.5149227°</code>, <code>+15.8118413°</code></td><td><code>0.057″</code></td><td><code>24.41 ± 0.06</code></td><td><code>18.4σ</code></td><td><code>0.65″</code> · <code>42G/0.026″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2240050</code> (ccd13)<br><small>17BC08 (2017–18)</small></td><td><code>2018-01-14T15:52:39.76Z</code></td><td><code>140.1470425°</code>, <code>+15.9381768°</code></td><td><code>0.098″</code></td><td><code>24.64 ± 0.16</code></td><td><code>6.8σ</code></td><td><code>1.00″</code> · <code>38G/0.057″</code></td><td><code>b</code></td></tr>
+      <tr><td><code>2605752</code> (ccd12)<br><small>21AD95 (2021)</small></td><td><code>2021-04-20T06:05:49.31Z</code></td><td><code>142.9694416°</code>, <code>+15.5929097°</code></td><td><code>0.051″</code></td><td><code>24.30 ± 0.10</code></td><td><code>11.2σ</code></td><td><code>0.65″</code> · <code>31G/0.016″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2605761</code> (ccd04)<br><small>21AD95 (2021)</small></td><td><code>2021-04-20T07:55:55.46Z</code></td><td><code>142.9691000°</code>, <code>+15.5930421°</code></td><td><code>0.060″</code></td><td><code>24.57 ± 0.14</code></td><td><code>8.1σ</code></td><td><code>0.75″</code> · <code>13G/0.022″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2605763</code> (ccd12)<br><small>21AD95 (2021)</small></td><td><code>2021-04-20T08:08:05.78Z</code></td><td><code>142.9689920°</code>, <code>+15.5930598°</code></td><td><code>0.052″</code></td><td><code>24.17 ± 0.10</code></td><td><code>11.4σ</code></td><td><code>0.68″</code> · <code>37G/0.034″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2608464</code> (ccd03)<br><small>21AD95 (2021)</small></td><td><code>2021-05-05T05:40:01.05Z</code></td><td><code>142.9403632°</code>, <code>+15.6031471°</code></td><td><code>0.051″</code></td><td><code>24.15 ± 0.11</code></td><td><code>9.6σ</code></td><td><code>0.53″</code> · <code>21G/0.021″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2608465</code> (ccd21)<br><small>21AD95 (2021)</small></td><td><code>2021-05-05T05:46:05.63Z</code></td><td><code>142.9403623°</code>, <code>+15.6031459°</code></td><td><code>0.053″</code></td><td><code>23.93 ± 0.14</code></td><td><code>8.0σ</code></td><td><code>0.53″</code> · <code>21G/0.013″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2608811</code> (ccd03)<br><small>21AD95 (2021)</small></td><td><code>2021-05-09T06:01:56.23Z</code></td><td><code>142.9482066°</code>, <code>+15.6008323°</code></td><td><code>0.048″</code></td><td><code>24.18 ± 0.07</code></td><td><code>17.8σ</code></td><td><code>0.66″</code> · <code>19G/0.024″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2608812</code> (ccd21)<br><small>21AD95 (2021)</small></td><td><code>2021-05-09T06:08:00.67Z</code></td><td><code>142.9482180°</code>, <code>+15.6008195°</code></td><td><code>0.048″</code></td><td><code>24.19 ± 0.07</code></td><td><code>16.4σ</code></td><td><code>0.62″</code> · <code>18G/0.019″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2608938</code> (ccd03)<br><small>21AD95 (2021)</small></td><td><code>2021-05-10T06:01:18.67Z</code></td><td><code>142.9511798°</code>, <code>+15.5998986°</code></td><td><code>0.086″</code></td><td><code>24.41 ± 0.11</code></td><td><code>10.1σ</code></td><td><code>1.02″</code> · <code>32G/0.024″</code></td><td><code>Ib</code></td></tr>
+      <tr><td><code>2608939</code> (ccd21)<br><small>21AD95 (2021)</small></td><td><code>2021-05-10T06:07:23.12Z</code></td><td><code>142.9512143°</code>, <code>+15.5999075°</code></td><td><code>0.086″</code></td><td><code>24.62 ± 0.12</code></td><td><code>8.9σ</code></td><td><code>0.89″</code> · <code>22G/0.017″</code></td><td><code>I</code></td></tr>
+      <tr><td><code>2609093</code> (ccd03)<br><small>21AD95 (2021)</small></td><td><code>2021-05-11T06:02:10.71Z</code></td><td><code>142.9545721°</code>, <code>+15.5988555°</code></td><td><code>0.052″</code></td><td><code>24.47 ± 0.10</code></td><td><code>11.3σ</code></td><td><code>0.68″</code> · <code>22G/0.025″</code></td><td><code>—</code></td></tr>
+      <tr><td><code>2609094</code> (ccd21)<br><small>21AD95 (2021)</small></td><td><code>2021-05-11T06:08:15.08Z</code></td><td><code>142.9545897°</code>, <code>+15.5988472°</code></td><td><code>0.051″</code></td><td><code>24.28 ± 0.09</code></td><td><code>13.3σ</code></td><td><code>0.72″</code> · <code>19G/0.020″</code></td><td><code>E</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Verification Artifacts &amp; Reproduction</h2>
+  <ul>
+    <li><strong>Live MPC <code>T14</code> ADES 2022 PSV Packet (18 obs):</strong> <a href="./assets/LSDD002_T14_2OPP_18obs_MPC_ADES2022.psv"><code>LSDD002_T14_2OPP_18obs_MPC_ADES2022.psv</code></a> (Live MPC Submission ID: <code>2026-12-16T22:04:57.307_0000CQ9q</code>)</li>
+    <li><strong>Full Source Code &amp; JSON Artifacts:</strong> <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/lsdd002"><code>github.com/lskarada/astronomy-discoveries/discoveries/lsdd002</code></a></li>
+    <li><strong>SHA-256 Artifact Manifest:</strong> <a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a></li>
+  </ul>
+  <pre># Clone and verify exact SHA-256 hashes of every script, ADES PSV, figure, and audit JSON
+git clone https://github.com/lskarada/astronomy-discoveries.git
+cd astronomy-discoveries/discoveries/lsdd002
+shasum -a 256 results/* figures/* spec.json gate0_scoop.json</pre>
+
+  <div class="cite-box">
+    <strong>Data Provenance &amp; Credit:</strong> Based on observations obtained with MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, at the Canada-France-Hawaii Telescope (CFHT; Observatory Code <code>T14</code>) accessed via the Canadian Astronomy Data Centre (CADC), public programs <strong><code>21AD95</code> (PI R. E. Pike; QSO observers C. Cunningham, L. Wells; released 2022-08-30)</strong> and <strong><code>17BC08</code> (PI J. J. Kavelaars; QSO Team)</strong>, calibrated against <strong>ESA Gaia DR3</strong> and <strong>Pan-STARRS1 DR2</strong>. Independent archival discovery, 2nd-opposition LOV precovery, astrometric/photometric reduction, difference imaging, and MPC ADES 2022 submission by <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>; independent personal project, no institutional affiliation claimed).
+  </div>
+</div>
+
+<script>
+const img = document.getElementById('figImg');
+const cap = document.getElementById('figCap');
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    img.src = btn.dataset.src;
+    cap.textContent = btn.dataset.cap;
+  });
+});
+</script>
+</body>
+</html>

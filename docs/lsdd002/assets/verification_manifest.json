@@ -1,0 +1,127 @@
+{
+  "slug": "lsdd002",
+  "generated_utc": "2026-12-16T22:13:33.976379+00:00",
+  "author": "Lance Skarada <lance.skarada@gmail.com>",
+  "files": [
+    {
+      "path": "figures/LSDD002_2017_2nd_opp_diff_grid.png",
+      "bytes": 310790,
+      "sha256": "721884c4e357c3501debfa5ff25a02066473127a0ef6eb098e66dbaaf9fa3b27"
+    },
+    {
+      "path": "figures/LSDD002_GOLD_11exp_diff_grid.png",
+      "bytes": 527535,
+      "sha256": "873a82b8029c3d566dfae4a9445089efffd4e53d3ce48997a411fa1971d46850"
+    },
+    {
+      "path": "figures/LSDD002_night1_blink.gif",
+      "bytes": 88241,
+      "sha256": "e74fdcf9be9629872ae3a37fb2bc4dd1ca5ce69b5de325394b9fceb94b757735"
+    },
+    {
+      "path": "figures/fig_ddlc3_night1_motion.png",
+      "bytes": 251157,
+      "sha256": "42448183e85fca6253e36317f7dabeb95c5039c102afe023f7d70bb3f14c69b9"
+    },
+    {
+      "path": "figures/fig_ddlc3_orbits_and_residuals.png",
+      "bytes": 478769,
+      "sha256": "cca69f348e85db4bd6bc5c948d41adf9bca641e1e9c2425d2c7c230d646583fc"
+    },
+    {
+      "path": "gate0_scoop.json",
+      "bytes": 1028,
+      "sha256": "0ec99a9825baed242dd8b01cd88b9f4504e8c19cacb8e9737a294a2105769c9d"
+    },
+    {
+      "path": "results/LSDD002_2OPP_GOLD_summary.json",
+      "bytes": 73148,
+      "sha256": "d6a152b9f55de008d8056f932b1061389a39872c2dfc1129c354da4477b41f37"
+    },
+    {
+      "path": "results/LSDD002_GOLD_summary.json",
+      "bytes": 9457,
+      "sha256": "6cbc7d263eb3c46ca480dfd4b26da480d56200d3899ff68f28017d318f4897fa"
+    },
+    {
+      "path": "results/LSDD002_T14_2OPP_18obs_MPC_ADES2022.psv",
+      "bytes": 5596,
+      "sha256": "592a05fac0ef122fe75761232433ecdd35c23d1d128beec6c52af6b536152a26"
+    },
+    {
+      "path": "results/mpc_submission_receipts.json",
+      "bytes": 22130,
+      "sha256": "4d6e7fb78959593ae7870c6ab6800719ccc7b3108e63b6b9cac4bcc6ebed85e8"
+    },
+    {
+      "path": "scripts/fix_ddlc3_referee_items.py",
+      "bytes": 30853,
+      "sha256": "7c4d56e0cf388438de2ec8955ba7426815180dd8ffcf3ba3becab24ed0882950"
+    },
+    {
+      "path": "scripts/make_ddlc3_pub_figures.py",
+      "bytes": 19193,
+      "sha256": "f7c6843b4428d9a2268ceb0f2893a5ab037438c8dc8c8469e8d3e4618bf459fc"
+    },
+    {
+      "path": "scripts/solar_system/__init__.py",
+      "bytes": 306,
+      "sha256": "c5ef647cba144aee6f1118a2a89bf57b8427594894e56c361ce40043911de98e"
+    },
+    {
+      "path": "scripts/solar_system/cfht_gold_vetter.py",
+      "bytes": 35647,
+      "sha256": "fcb208edfcbc2ab9fc8f2f1c6f0f00d98e4cf0e9bbac7f612ca4b6251e7d066b"
+    },
+    {
+      "path": "scripts/solar_system/cfht_selfcal.py",
+      "bytes": 14547,
+      "sha256": "4216df67cd66409b991da919b62b4f82ca679b4b6111b14b87157ac50bb29b07"
+    },
+    {
+      "path": "scripts/solar_system/check_itf.py",
+      "bytes": 7115,
+      "sha256": "f1756190136b45502f910cc5072af0c448c9844e41537466b7cdc1f64c2a9dfc"
+    },
+    {
+      "path": "scripts/solar_system/hostile_vetter.py",
+      "bytes": 17030,
+      "sha256": "24bada4a068ed51d076b7feaf8e07525bb94012f7adc00b712c5b960727c0b94"
+    },
+    {
+      "path": "scripts/solar_system/known_tnos.py",
+      "bytes": 5814,
+      "sha256": "6cff6e427312ea39fb5031086ff60e5dc57309079dcd1274db2ec712d92daa42"
+    },
+    {
+      "path": "scripts/solar_system/mpc_scoop.py",
+      "bytes": 30777,
+      "sha256": "84fe11e5d7d545f8e2515b7796e0946abe08682a27408e3fe8bc6a57f466caf0"
+    },
+    {
+      "path": "scripts/solar_system/orbit_math.py",
+      "bytes": 27501,
+      "sha256": "089562d930283de0faffa5aae2388f7e8899e557afa5a85d42b4a4acae1a9e2f"
+    },
+    {
+      "path": "scripts/solar_system/precovery_lov.py",
+      "bytes": 26452,
+      "sha256": "8c7f605a3a4bd5d10fbdef1402df1d33b79348e14ec47aeec2a6b1ef78f60115"
+    },
+    {
+      "path": "scripts/solar_system/precovery_sarc.py",
+      "bytes": 14381,
+      "sha256": "11f0e543d26575d7d2758f0014405a737dc692393c123219b9cd3fd48ad6c039"
+    },
+    {
+      "path": "scripts/verify_ddlc3_c002_pixels.py",
+      "bytes": 24746,
+      "sha256": "907023ca3697c2b3db608733427f05303e6b4a2daf9646b65aacaa39a77b2aae"
+    },
+    {
+      "path": "spec.json",
+      "bytes": 2372,
+      "sha256": "1e30bca0522fca91c8757369d3fe423628f8ed2eb14d43dd897101e68cf064ff"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "trkSub": "LSDD003",
+  "verdict": "TIER-0-NOVEL",
+  "checked_utc": "2026-12-15T06:54:00Z",
+  "checks": {
+    "mpc_distant_wide_cone_2opp_joint_nbody": {
+      "tested_objects": 87,
+      "matches": 0
+    },
+    "mpc_mpchecker_live": {
+      "radius_arcmin": 30.0,
+      "vlim": 30.0,
+      "matches": 0
+    },
+    "jpl_sb_ident_live": {
+      "sbdb_bodies": 13225,
+      "matches": 0
+    },
+    "imcce_skybot_live": {
+      "radius_arcmin": 30.0,
+      "matches": 0
+    },
+    "mpc_itf_full_file": {
+      "lines_scanned": 8930011,
+      "overlap_2021_matches": 0,
+      "tno_linkage_1995_2026_matches": 0
+    },
+    "literature_lido_arxiv_2610_19865": {
+      "program_21AD95_in_lido": false,
+      "matches": 0
+    },
+    "positive_controls_in_same_frames": [
+      "(33001)",
+      "(535989)"
+    ]
+  },
+  "hostile_referee_verdict": "PASS \u2014 LIVE MPC T14 SUBMITTED & WAMO 14/14 VERIFIED",
+  "xmllint_ades_submit_xsd_exit": 0
+}

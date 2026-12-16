@@ -1,0 +1,84 @@
+{
+  "slug": "lsdd002",
+  "trkSub": "LSDD002",
+  "discovery_type": "trans_neptunian_object_2opp",
+  "claim_scope": "TIER_0_NOVEL_2OPP_INNER_CLASSICAL_KBO_MPC_T14_SUBMITTED",
+  "mpc_submission": {
+    "observatory_code": "T14",
+    "live_submission_id": "2026-12-16T22:04:57.307_0000CQ9q",
+    "test_submission_id": "2026-12-16T22:04:52.926_000014BM",
+    "endpoint": "https://minorplanetcenter.net/submit_psv",
+    "obj_type": "tno",
+    "status_api_accepted": true,
+    "status_api_fault_events": [],
+    "wamo_confirmed_obs": 18,
+    "ades_xsd_xmllint_exit": 0,
+    "supersedes_deleted_568_submission": "2026-12-16T07:49:43.012_0000CQ2R",
+    "archival_verification_status": "Pending MPC Helpdesk submitter verification (Dec 11, 2026 policy)"
+  },
+  "archive_provenance": {
+    "observatory_code": "T14",
+    "observatory_name": "Canada-France-Hawaii Telescope, Maunakea",
+    "telescope": "CFHT 3.6m MegaPrime",
+    "programs": [
+      {
+        "program_id": "17BC08",
+        "pi": "J. J. Kavelaars",
+        "qso_observers": [
+          "QSO Team"
+        ],
+        "n_obs": 7,
+        "dates": "2017-10-21 to 2018-01-14"
+      },
+      {
+        "program_id": "21AD95",
+        "pi": "R. E. Pike",
+        "qso_observers": [
+          "C. Cunningham",
+          "L. Wells"
+        ],
+        "public_release_date": "2022-08-30",
+        "n_obs": 11,
+        "dates": "2021-04-20 to 2021-05-11"
+      }
+    ],
+    "filter": "gri.MP9605",
+    "ades_band": "W",
+    "astrometry_catalog": "Gaia3",
+    "photometry_catalog": "PS1_DR2"
+  },
+  "orbit_summary_2opp_8planet_T14": {
+    "n_obs": 18,
+    "n_nights": 11,
+    "n_oppositions": 2,
+    "arc_days": 1297.67,
+    "arc_years": 3.553,
+    "a_au": 38.7934,
+    "q_au": 36.5368,
+    "Q_au": 41.05,
+    "e": 0.05817,
+    "i_deg": 6.4541,
+    "period_yr": 241.62,
+    "r_2021_au": 39.585,
+    "rms_total_arcsec": 0.0794,
+    "max_resid_arcsec": 0.1994,
+    "rchi2": 0.872,
+    "lono_11fold_median_arcsec": 0.062,
+    "lono_11fold_max_arcsec": 0.173,
+    "H_r": 8.01,
+    "H_V_approx": 8.26,
+    "diameter_km_p20_p04": [
+      66.1,
+      147.9
+    ]
+  },
+  "locked_acceptance_gates": {
+    "min_oppositions": 2,
+    "min_nights": 11,
+    "max_nbody_rms_arcsec": 0.1,
+    "lono_jackknife_passed": true,
+    "ades_xsd_exit_code": 0,
+    "deprecated_obscode_blocked": true,
+    "zero_mpc_jpl_skybot_itf_matches": true
+  }
+}

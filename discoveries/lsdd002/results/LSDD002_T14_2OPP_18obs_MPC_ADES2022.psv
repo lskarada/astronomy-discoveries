@@ -1,0 +1,75 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name L. Skarada
+! institution Independent
+# observers
+! name J. J. Kavelaars
+# measurers
+! name L. Skarada
+# telescope
+! name CFHT 3.6m MegaPrime
+! design Reflector
+! aperture 3.58
+! detector CCD
+! fRatio 3.8
+# software
+! astrometry Custom Gaia DR3 per-CCD PSF/difference-image astrometry
+! photometry Custom PS1_DR2 aperture-corrected AB photometry
+# comment
+! line Archival discovery of LSDD002 (2017-2018 opp) from public CADC CFHT MegaPrime 17BC08 (PI J. J.
+! line Kavelaars).
+! line CFHT QSO observers: QSO Team.
+! line Resubmitted under official CFHT observatory code T14 (replacing deleted 568 batch 0000CQ2R).
+! line Links with 2021 block below: 18 obs, 11 nights, 1297.67 d (3.553 yr), N-body RMS = 0.0794".
+! line Filter gri.MP9605 reported as band W (PS1_DR2 AB); exact FITS (SHUTOPEN + SHUTCLOS)/2 UTC
+! line midpoints.
+permID |provID    |trkSub  |mode|stn|obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat|mag  |rmsMag|band|photCat|photAp|logSNR|notes|remarks
+       |          |LSDD002 | CCD|T14|2017-10-21T14:02:51.93Z |140.5835952|+15.7518683| 0.082| 0.082|Gaia3 |24.07|  0.08|   W|PS1_DR2|  0.65|  1.11|b    |CFHT 2214536 DIFF=13.0s FWHM=0.99"
+       |          |LSDD002 | CCD|T14|2017-10-21T14:41:49.26Z |140.5838585|+15.7517333| 0.081| 0.081|Gaia3 |24.56|  0.09|   W|PS1_DR2|  0.65|  1.07|I    |CFHT 2214545 DIFF=11.6s FWHM=0.85"
+       |          |LSDD002 | CCD|T14|2017-11-17T15:19:16.85Z |140.7566218|+15.7146020| 0.079| 0.079|Gaia3 |24.41|  0.07|   W|PS1_DR2|  0.65|  1.18|I    |CFHT 2228798 DIFF=15.2s FWHM=0.85"
+       |          |LSDD002 | CCD|T14|2017-11-21T12:35:33.41Z |140.7560832|+15.7172151| 0.082| 0.082|Gaia3 |24.45|  0.09|   W|PS1_DR2|  0.65|  1.07|b    |CFHT 2229047 DIFF=11.8s FWHM=0.90"
+       |          |LSDD002 | CCD|T14|2017-11-25T14:55:19.15Z |140.7484235|+15.7221148| 0.052| 0.052|Gaia3 |24.38|  0.08|   W|PS1_DR2|  0.65|  1.12|     |CFHT 2229819 DIFF=13.1s FWHM=0.83"
+       |          |LSDD002 | CCD|T14|2017-12-23T14:46:26.59Z |140.5149227|+15.8118413| 0.057| 0.057|Gaia3 |24.41|  0.06|   W|PS1_DR2|  0.65|  1.27|     |CFHT 2236452 DIFF=18.4s FWHM=0.65" (bad col 6px W masked)
+       |          |LSDD002 | CCD|T14|2018-01-14T15:52:39.76Z |140.1470425|+15.9381768| 0.098| 0.098|Gaia3 |24.64|  0.16|   W|PS1_DR2|  0.65|  0.83|b    |CFHT 2240050 DIFF=6.8s FWHM=1.00"
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name L. Skarada
+! institution Independent
+# observers
+! name R. E. Pike
+# measurers
+! name L. Skarada
+# telescope
+! name CFHT 3.6m MegaPrime
+! design Reflector
+! aperture 3.58
+! detector CCD
+! fRatio 3.8
+# software
+! astrometry Custom Gaia DR3 per-CCD PSF/difference-image astrometry
+! photometry Custom PS1_DR2 aperture-corrected AB photometry
+# comment
+! line Archival discovery of LSDD002 (2021 opposition) from public CADC CFHT MegaPrime 21AD95 (PI R. E.
+! line Pike).
+! line CFHT QSO observers: C. Cunningham, L. Wells. Released 2022-08-30.
+! line Resubmitted under official CFHT observatory code T14 (replacing deleted 568 batch 0000CQ2R).
+! line Filter gri.MP9605 reported as band W (PS1_DR2 AB); exact FITS (SHUTOPEN + SHUTCLOS)/2 UTC
+! line midpoints.
+! line All detections verified on Gaia-registered deep off-epoch difference stacks.
+permID |provID    |trkSub  |mode|stn|obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat|mag  |rmsMag|band|photCat|photAp|logSNR|notes|remarks
+       |          |LSDD002 | CCD|T14|2021-04-20T06:05:49.31Z |142.9694416|+15.5929097| 0.051| 0.051|Gaia3 |24.30|  0.10|   W|PS1_DR2|  0.65|  1.05|     |CFHT 2605752 DIFF=11.2s FWHM=0.65"
+       |          |LSDD002 | CCD|T14|2021-04-20T07:55:55.46Z |142.9691000|+15.5930421| 0.060| 0.060|Gaia3 |24.57|  0.14|   W|PS1_DR2|  0.65|  0.91|     |CFHT 2605761 DIFF=8.1s FWHM=0.75"
+       |          |LSDD002 | CCD|T14|2021-04-20T08:08:05.78Z |142.9689920|+15.5930598| 0.052| 0.052|Gaia3 |24.17|  0.10|   W|PS1_DR2|  0.65|  1.06|     |CFHT 2605763 DIFF=11.4s FWHM=0.68"
+       |          |LSDD002 | CCD|T14|2021-05-05T05:40:01.05Z |142.9403632|+15.6031471| 0.051| 0.051|Gaia3 |24.15|  0.11|   W|PS1_DR2|  0.65|  0.98|     |CFHT 2608464 DIFF=9.6s FWHM=0.53"
+       |          |LSDD002 | CCD|T14|2021-05-05T05:46:05.63Z |142.9403623|+15.6031459| 0.053| 0.053|Gaia3 |23.93|  0.14|   W|PS1_DR2|  0.65|  0.90|     |CFHT 2608465 DIFF=8.0s FWHM=0.53"
+       |          |LSDD002 | CCD|T14|2021-05-09T06:01:56.23Z |142.9482066|+15.6008323| 0.048| 0.048|Gaia3 |24.18|  0.07|   W|PS1_DR2|  0.65|  1.25|     |CFHT 2608811 DIFF=17.8s FWHM=0.66"
+       |          |LSDD002 | CCD|T14|2021-05-09T06:08:00.67Z |142.9482180|+15.6008195| 0.048| 0.048|Gaia3 |24.19|  0.07|   W|PS1_DR2|  0.65|  1.21|     |CFHT 2608812 DIFF=16.4s FWHM=0.62"
+       |          |LSDD002 | CCD|T14|2021-05-10T06:01:18.67Z |142.9511798|+15.5998986| 0.086| 0.086|Gaia3 |24.41|  0.11|   W|PS1_DR2|  0.65|  1.00|Ib   |CFHT 2608938 DIFF=10.1s FWHM=1.02"
+       |          |LSDD002 | CCD|T14|2021-05-10T06:07:23.12Z |142.9512143|+15.5999075| 0.086| 0.086|Gaia3 |24.62|  0.12|   W|PS1_DR2|  0.65|  0.95|I    |CFHT 2608939 DIFF=8.9s FWHM=0.89"
+       |          |LSDD002 | CCD|T14|2021-05-11T06:02:10.71Z |142.9545721|+15.5988555| 0.052| 0.052|Gaia3 |24.47|  0.10|   W|PS1_DR2|  0.65|  1.05|     |CFHT 2609093 DIFF=11.3s FWHM=0.68"
+       |          |LSDD002 | CCD|T14|2021-05-11T06:08:15.08Z |142.9545897|+15.5988472| 0.051| 0.051|Gaia3 |24.28|  0.09|   W|PS1_DR2|  0.65|  1.12|E    |CFHT 2609094 DIFF=13.3s FWHM=0.72"

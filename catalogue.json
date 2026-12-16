@@ -1,12 +1,32 @@
 [
   {
+    "slug": "lsdd002",
+    "name": "LSDD002",
+    "alt_id": "CFHT T14 (17BC08 + 21AD95) \u00b7 MPC Sub 0000CQ9q",
+    "category": "tno",
+    "category_label": "2-Opposition Inner Classical Kuiper Belt Object (a = 38.79 AU, e = 0.058, i = 6.45\u00b0)",
+    "status": "TIER-0-NOVEL \u00b7 2-opp locked (3.553 yr) \u00b7 Submitted to MPC T14 (WAMO 18/18; pending verification)",
+    "key_evidence": "18 CFHT 3.6m obs across 11 nights & 2 oppositions (2017\u20132018 + 2021; 1,297.67 d), 8-planet N-body RMS 0.0794\u2033 (\u03c7\u00b2/\u03bd = 0.87), 11-fold LONO median 0.062\u2033, H_r = 8.01 (D \u2248 66\u2013148 km), 0 MPC/JPL/SkyBoT/ITF hits",
+    "date": "2026-12-16"
+  },
+  {
+    "slug": "lsdd003",
+    "name": "LSDD003",
+    "alt_id": "CFHT T14 (21AD95) \u00b7 MPC Sub 0000CQ9x",
+    "category": "tno",
+    "category_label": "High-Inclination Kuiper Belt Object (r = 36.39 AU, i = 23.60\u00b0)",
+    "status": "TIER-0-NOVEL \u00b7 Submitted to MPC T14 (WAMO 14/14; pending verification)",
+    "key_evidence": "14 CFHT 3.6m detections across 5 nights (21.01 d), 1.57\u20131.77\u2033 Night-1 motion, 8-planet N-body RMS 0.055\u2033 (\u03c7\u00b2/\u03bd = 0.53), H_r = 8.04 (D \u2248 65\u2013146 km), 0 MPC/JPL/SkyBoT/ITF hits",
+    "date": "2026-12-16"
+  },
+  {
     "slug": "tic-175605295",
     "name": "TIC 175605295",
     "alt_id": "Gaia DR4 5538434274654186880",
     "category": "hierarchical-multiple",
     "category_label": "Compact 559 d Multiple (Candidate 2+2 Quadruple)",
-    "status": "Archival 559 d hierarchical multiple · Candidate (2+2) quadruple (H1 −5.0σ + S109–S110 null)",
-    "key_evidence": "Dynamical link of Gaia DR4's unlinked 5.5 d EB + 558.8 d orbit via 7-sector TESS ETVs (RMS 2.62 → 0.65 min), 3-body apsidal precession, S88 24.7% extra eclipse (~13–14σ off NB w/ 1″ floor), and Merle+2017 UVES SB3",
+    "status": "Archival 559 d hierarchical multiple \u00b7 Candidate (2+2) quadruple (H1 \u22125.0\u03c3 + S109\u2013S110 null)",
+    "key_evidence": "Dynamical link of Gaia DR4's unlinked 5.5 d EB + 558.8 d orbit via 7-sector TESS ETVs (RMS 2.62 \u2192 0.65 min), 3-body apsidal precession, S88 24.7% extra eclipse (~13\u201314\u03c3 off NB w/ 1\u2033 floor), and Merle+2017 UVES SB3",
     "date": "2026-12-14"
   },
   {
@@ -15,8 +35,8 @@
     "alt_id": "Gaia-BDASOI-00386",
     "category": "brown-dwarf",
     "category_label": "Transiting Brown Dwarf Candidate",
-    "status": "Archival transit candidate (needs <1″ speckle + ground RVs)",
-    "key_evidence": "First TESS S23+S50 transits (SNR 79.5) of Gaia DR4 BDASOI-00386 (Ségransan+2026); 27 Gaia RVS (3.9σ det, 6.2σ Ω-flip), 2 LAMOST K7 spectra, SDSS/PS1/POSS1",
+    "status": "Archival transit candidate (needs <1\u2033 speckle + ground RVs)",
+    "key_evidence": "First TESS S23+S50 transits (SNR 79.5) of Gaia DR4 BDASOI-00386 (S\u00e9gransan+2026); 27 Gaia RVS (3.9\u03c3 det, 6.2\u03c3 \u03a9-flip), 2 LAMOST K7 spectra, SDSS/PS1/POSS1",
     "date": "2026-12-13"
   }
 ]

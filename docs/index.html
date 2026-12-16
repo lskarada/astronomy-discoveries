@@ -91,7 +91,7 @@
     <div class="eyebrow">Independent Archival Research Log</div>
     <h1>Archival Astronomy — Lance Skarada</h1>
     <p class="sub">
-      Open, reproducible archival notes and scripts analyzing public ESA Gaia DR4, NASA TESS, ESO VLT/UVES, LAMOST, SkyMapper, ZTF, SDSS, and Pan-STARRS1 data for unflagged transits, hierarchical multi-star architectures, and outer Solar System bodies.
+      Open, reproducible archival notes and scripts analyzing public CFHT/CADC, NOIRLab DECam, ESA Gaia DR4, NASA TESS, ESO VLT/UVES, LAMOST, SkyMapper, ZTF, SDSS, and Pan-STARRS1 data for unflagged transits, hierarchical multi-star architectures, and outer Solar System bodies.
     </p>
     <div class="links">
       <a href="https://github.com/lskarada/astronomy-discoveries">GitHub (lskarada/astronomy-discoveries)</a>
@@ -100,10 +100,59 @@
   </header>
 
   <div class="filters" role="group" aria-label="Filter entries by type">
-    <button class="pill active" data-filter="all">All (2)</button>
+    <button class="pill active" data-filter="all">All (4)</button>
+    <button class="pill" data-filter="tno">Trans-Neptunian Objects (2)</button>
     <button class="pill" data-filter="hierarchical-multiple">Hierarchical Multiples (1)</button>
     <button class="pill" data-filter="brown-dwarf">Transiting Brown Dwarfs (1)</button>
   </div>
+
+  <section class="featured" data-cat="tno">
+    <div>
+      <div class="badges">
+        <span class="badge b-ok">2-Opp Orbit Locked (3.553 yr)</span>
+        <span class="badge b-ok">MPC T14 · WAMO 18/18</span>
+        <span class="badge b-neutral">TIER-0-NOVEL</span>
+      </div>
+      <h2><a href="./lsdd002/">LSDD002 — 2-Opposition Inner Classical KBO (a = 38.79 AU)</a></h2>
+      <p>
+        Blind archival discovery and 2nd-opposition precovery of a previously uncatalogued <code>~66–148 km</code> Inner Classical Kuiper Belt Object tracked across <strong>18 independent CFHT 3.6m (<code>T14</code>) exposures over 11 nights spanning 3.553 years (<code>2017–2018</code> + <code>2021</code>)</strong>, with zero prior entries in MPC, JPL, SkyBoT, or the <code>8.93M</code>-line ITF.
+      </p>
+      <div class="kv">
+        <div><span>Locked 2-Opp Orbit</span>a = 38.79 AU · q = 36.54 AU · e = 0.058</div>
+        <div><span>Inclination / Period</span>i = 6.45° · P = 241.6 yr (1,298 d arc)</div>
+        <div><span>8-Planet N-Body Fit</span>RMS 0.079″ · χ²/ν = 0.87 · LONO 0.062″</div>
+        <div><span>MPC T14 Submission</span>0000CQ9q (WAMO 18/18, 0 faults)</div>
+      </div>
+      <a class="cta" href="./lsdd002/">Open Archival Note →</a>
+    </div>
+    <div>
+      <a href="./lsdd002/"><img src="./lsdd002/assets/LSDD002_2017_2nd_opp_diff_grid.png" alt="LSDD002 2017-2018 2nd-opposition CFHT 3.6m recovery difference grid"></a>
+    </div>
+  </section>
+
+  <section class="featured" data-cat="tno">
+    <div>
+      <div class="badges">
+        <span class="badge b-ok">MPC T14 · WAMO 14/14</span>
+        <span class="badge b-neutral">CFHT 3.6m (T14) · 21AD95</span>
+        <span class="badge b-neutral">TIER-0-NOVEL</span>
+      </div>
+      <h2><a href="./lsdd003/">LSDD003 — High-Inclination Kuiper Belt Object (r = 36.39 AU)</a></h2>
+      <p>
+        Blind archival discovery of a previously uncatalogued <code>~65–146 km</code> Trans-Neptunian Object in public 2021 CFHT 3.6m MegaPrime (<code>T14</code>) data (PI R. E. Pike, released 2022-08-30). Verified across <strong>14 exposures over 5 nights (21.01 d)</strong> with unmistakable 2-hour Night-1 motion walking away from a stationary star+galaxy pair, 12-term Gaia DR3 plates (<code>0.007″–0.032″</code>), and zero MPC/JPL/SkyBoT/ITF entries.
+      </p>
+      <div class="kv">
+        <div><span>Distance / Inclination</span>36.39 ± 0.3 AU · i = 23.60°</div>
+        <div><span>8-Planet N-Body Fit</span>RMS 0.055″ · χ²/ν = 0.53 (14 obs)</div>
+        <div><span>Photometry / Size</span>W = 23.93 · H_r = 8.04 (~65–146 km)</div>
+        <div><span>MPC T14 Submission</span>0000CQ9x (WAMO 14/14, 0 faults)</div>
+      </div>
+      <a class="cta" href="./lsdd003/">Open Archival Note →</a>
+    </div>
+    <div>
+      <a href="./lsdd003/"><img src="./lsdd003/assets/fig_ddlc3_night1_motion.png" alt="LSDD003 and LSDD002 Night-1 fixed-sky 2-hour motion proof"></a>
+    </div>
+  </section>
 
   <section class="featured" data-cat="hierarchical-multiple">
     <div>
@@ -165,6 +214,20 @@
       </tr>
     </thead>
     <tbody>
+      <tr data-cat="tno">
+        <td><a href="./lsdd002/">LSDD002</a><br><code>CFHT T14 · Sub 0000CQ9q</code></td>
+        <td>2-Opp Inner Classical KBO<br>(a = 38.79 AU, e = 0.058, i = 6.45°)</td>
+        <td>TIER-0-NOVEL · 3.553-yr orbit locked<br>MPC T14 WAMO 18/18 (pending verification)</td>
+        <td>18 CFHT 3.6m obs (11 nights, 2017–2018 + 2021; 1,297.67 d), N-body RMS 0.0794″ (χ²/ν = 0.87), 11-fold LONO med 0.062″, H_r = 8.01 (~66–148 km), 0 MPC/JPL/SkyBoT/ITF hits</td>
+        <td>2026-12-16</td>
+      </tr>
+      <tr data-cat="tno">
+        <td><a href="./lsdd003/">LSDD003</a><br><code>CFHT T14 · Sub 0000CQ9x</code></td>
+        <td>High-Inclination Kuiper Belt Object<br>(r = 36.39 AU, i = 23.60°)</td>
+        <td>TIER-0-NOVEL · MPC T14 submitted<br>WAMO 14/14 (pending verification)</td>
+        <td>14 CFHT 3.6m obs (5 nights, 21.01 d), 1.57–1.77″ Night-1 motion, N-body RMS 0.055″ (χ²/ν = 0.53), H_r = 8.04 (~65–146 km), 0 MPC/JPL/SkyBoT/ITF hits</td>
+        <td>2026-12-16</td>
+      </tr>
       <tr data-cat="hierarchical-multiple">
         <td><a href="./tic-175605295/">TIC 175605295</a><br><code>Gaia DR4 5538434274654186880</code></td>
         <td>Compact 559 d Multiple<br>(Candidate 2+2 Quadruple)</td>

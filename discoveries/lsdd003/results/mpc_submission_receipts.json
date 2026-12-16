@@ -1,0 +1,486 @@
+{
+  "submitted_utc": "2026-12-16T22:07:37Z",
+  "submitter": "L. Skarada",
+  "ac2_email": "lance.skarada@gmail.com",
+  "endpoint": "https://minorplanetcenter.net/submit_psv",
+  "obscode": "T14",
+  "obj_type": "tno",
+  "submissions": [
+    {
+      "trkSub": "LSDD002",
+      "candidate_id": "CFHT_DDLC3_2021_SOUTH_C002",
+      "ack": "CFHT T14 archival 2-opp TNO discovery LSDD002 (2017-2018 & 2021)",
+      "n_obs": 18,
+      "n_nights": 11,
+      "n_oppositions": 2,
+      "arc_days": 1297.67,
+      "a_au": 38.7934,
+      "q_au": 36.5369,
+      "e": 0.05817,
+      "i_deg": 6.454,
+      "psv_path": "/Users/lskarada/Lance/Research/Personal/astronomy/results/solar_system/cfht_deep_hunt/CFHT_DDLC3_2021_SOUTH_C002/LSDD002_T14_2OPP_18obs_MPC_ADES2022.psv",
+      "test_submission_id": "2026-12-16T22:04:52.926_000014BM",
+      "obscode": "T14",
+      "live_submission_id": "2026-12-16T22:04:57.307_0000CQ9q",
+      "mpc_response": "[CFHT T14 archival 2-opp TNO discovery LSDD002 (2017-2018 & 2021)].  Submission ID is 2026-12-16T22:04:57.307_0000CQ9q",
+      "live_status": {
+        "accepted": true,
+        "pipeline_entry_time": null,
+        "fault_events": []
+      },
+      "wamo_snapshot": {
+        "found": [
+          {
+            "LSDD002 T14": [
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000001",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000001) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000002",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000002) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000003",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000003) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000004",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000004) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000005",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000005) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000006",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000006) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q010000007",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q010000007) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_01",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000001",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000001) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000002",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000002) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000003",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000003) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000004",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000004) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000005",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000005) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000006",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000006) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000007",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000007) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000008",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000008) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q020000009",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q020000009) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q02000000A",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q02000000A) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKgD4x0000CQ9q02000000B",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD002 T14' (LxkKgD4x0000CQ9q02000000B) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:04:57.307_0000CQ9q_02",
+                "submission_id": "2026-12-16T22:04:57.307_0000CQ9q"
+              }
+            ]
+          }
+        ],
+        "malformed": [],
+        "not_found": []
+      }
+    },
+    {
+      "trkSub": "LSDD003",
+      "candidate_id": "CFHT_DDLC3_2021_SOUTH_C003",
+      "ack": "CFHT T14 archival TNO discovery LSDD003 (2021-04-20 to 05-11)",
+      "n_obs": 14,
+      "n_nights": 5,
+      "n_oppositions": 1,
+      "arc_days": 21.01,
+      "r_au": 36.392,
+      "i_deg": 23.597,
+      "psv_path": "/Users/lskarada/Lance/Research/Personal/astronomy/results/solar_system/cfht_deep_hunt/CFHT_DDLC3_2021_SOUTH_C003/LSDD003_T14_MPC_ADES2022.psv",
+      "test_submission_id": "2026-12-16T22:04:55.172_000014BN",
+      "obscode": "T14",
+      "live_submission_id": "2026-12-16T22:06:24.490_0000CQ9x",
+      "mpc_response": "[CFHT T14 archival TNO discovery LSDD003 (2021-04-20 to 05-11)].  Submission ID is 2026-12-16T22:06:24.490_0000CQ9x",
+      "live_status": {
+        "accepted": true,
+        "pipeline_entry_time": "2026-12-16T22:07:00.901121+00:00",
+        "fault_events": []
+      },
+      "wamo_snapshot": {
+        "found": [
+          {
+            "LSDD003 T14": [
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000001",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000001) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000002",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000002) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000003",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000003) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000004",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000004) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000005",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000005) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000006",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000006) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000007",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000007) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000008",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000008) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x010000009",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x010000009) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x01000000A",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x01000000A) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x01000000B",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x01000000B) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x01000000C",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x01000000C) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x01000000D",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x01000000D) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              },
+              {
+                "iau_desig": "hidden",
+                "input_type": "trkSub",
+                "obs80": "hidden",
+                "obsid": "LxkKhc7u0000CQ9x01000000E",
+                "obssubid": null,
+                "ref": "hidden",
+                "status": "W",
+                "status_decoded": "The trkSub 'LSDD003 T14' (LxkKhc7u0000CQ9x01000000E) is in the 'whatcode' processing queue.",
+                "submission_block_id": "2026-12-16T22:06:24.490_0000CQ9x_01",
+                "submission_id": "2026-12-16T22:06:24.490_0000CQ9x"
+              }
+            ]
+          }
+        ],
+        "malformed": [],
+        "not_found": []
+      }
+    }
+  ],
+  "superseded_deleted_568_submissions": [
+    {
+      "trkSub": "LSDD002",
+      "candidate_id": "CFHT_DDLC3_2021_SOUTH_C002",
+      "n_obs": 11,
+      "n_nights": 5,
+      "arc_days": 21.002,
+      "r_au": 39.6,
+      "i_deg": 6.46,
+      "psv_path": "/Users/lskarada/Lance/Research/Personal/astronomy/results/solar_system/cfht_deep_hunt/CFHT_DDLC3_2021_SOUTH_C002/LSDD002_568_MPC_ADES2022.psv",
+      "test_submission_id": "2026-12-16T06:17:43.887_0000141y",
+      "live_submission_id": "2026-12-16T07:49:43.012_0000CQ2R",
+      "mpc_response": "[CFHT 568 archival TNO discovery LSDD002 (2021-04-20 to 05-11)].  Submission ID is 2026-12-16T07:49:43.012_0000CQ2R"
+    },
+    {
+      "trkSub": "LSDD003",
+      "candidate_id": "CFHT_DDLC3_2021_SOUTH_C003",
+      "n_obs": 14,
+      "n_nights": 5,
+      "arc_days": 21.01,
+      "r_au": 36.39,
+      "i_deg": 23.6,
+      "psv_path": "/Users/lskarada/Lance/Research/Personal/astronomy/results/solar_system/cfht_deep_hunt/CFHT_DDLC3_2021_SOUTH_C003/LSDD003_568_MPC_ADES2022.psv",
+      "test_submission_id": "2026-12-16T06:35:33.092_00001424",
+      "live_submission_id": "2026-12-16T07:50:11.476_0000CQ2T",
+      "mpc_response": "[CFHT 568 archival TNO discovery LSDD003 (2021-04-20 to 05-11)].  Submission ID is 2026-12-16T07:50:11.476_0000CQ2T"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "lsdd003",
+  "trkSub": "LSDD003",
+  "discovery_type": "trans_neptunian_object",
+  "claim_scope": "TIER_0_NOVEL_ARCHIVAL_KBO_MPC_T14_SUBMITTED",
+  "mpc_submission": {
+    "observatory_code": "T14",
+    "live_submission_id": "2026-12-16T22:06:24.490_0000CQ9x",
+    "test_submission_id": "2026-12-16T22:04:55.172_000014BN",
+    "endpoint": "https://minorplanetcenter.net/submit_psv",
+    "obj_type": "tno",
+    "status_api_accepted": true,
+    "status_api_fault_events": [],
+    "wamo_confirmed_obs": 14,
+    "ades_xsd_xmllint_exit": 0,
+    "supersedes_deleted_568_submission": "2026-12-16T07:50:11.476_0000CQ2T",
+    "archival_verification_status": "Pending MPC Helpdesk submitter verification (Dec 11, 2026 policy)"
+  },
+  "archive_provenance": {
+    "observatory_code": "T14",
+    "observatory_name": "Canada-France-Hawaii Telescope, Maunakea",
+    "telescope": "CFHT 3.6m MegaPrime",
+    "program_id": "21AD95",
+    "pi": "R. E. Pike",
+    "qso_observers": [
+      "C. Cunningham",
+      "L. Wells"
+    ],
+    "public_release_date": "2022-08-30",
+    "filter": "gri.MP9605",
+    "ades_band": "W",
+    "astrometry_catalog": "Gaia3",
+    "photometry_catalog": "PS1_DR2"
+  },
+  "orbit_summary_bound_vr0": {
+    "n_obs": 14,
+    "n_nights": 5,
+    "arc_days": 21.01,
+    "r_au": 36.392,
+    "i_deg": 23.597,
+    "rms_total_arcsec": 0.0551,
+    "max_resid_arcsec": 0.117,
+    "rchi2": 0.532,
+    "H_r": 8.04,
+    "H_V_approx": 8.29,
+    "diameter_km_p20_p04": [
+      65.3,
+      146.0
+    ]
+  },
+  "locked_acceptance_gates": {
+    "min_nights": 5,
+    "min_obs_per_night": 2,
+    "max_nbody_rms_arcsec": 0.1,
+    "min_diff_snr": 7.5,
+    "max_shutter_timing_err_sec": 0.02,
+    "ades_xsd_exit_code": 0,
+    "deprecated_obscode_blocked": true,
+    "zero_mpc_jpl_skybot_itf_matches": true
+  }
+}

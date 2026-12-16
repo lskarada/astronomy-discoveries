@@ -1,0 +1,42 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name L. Skarada
+! institution Independent
+# observers
+! name R. E. Pike
+# measurers
+! name L. Skarada
+# telescope
+! name CFHT 3.6m MegaPrime
+! design Reflector
+! aperture 3.58
+! detector CCD
+! fRatio 3.8
+# software
+! astrometry Custom Gaia DR3 per-CCD PSF/difference-image astrometry
+! photometry Custom PS1_DR2 aperture-corrected AB photometry
+# comment
+! line Archival discovery from public CADC CFHT MegaPrime 21AD95 (PI R. E. Pike; released 2022-08-30).
+! line CFHT QSO observers: C. Cunningham, L. Wells.
+! line Resubmitted under official CFHT observatory code T14 (replacing deleted 568 batch 0000CQ2T).
+! line Filter gri.MP9605 reported as band W (PS1_DR2 AB); exact FITS (SHUTOPEN + SHUTCLOS)/2 UTC
+! line midpoints.
+! line Every detection verified on Gaia-registered deep off-epoch difference stacks.
+permID |provID    |trkSub  |mode|stn|obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat|mag  |rmsMag|band|photCat|photAp|logSNR|notes|remarks
+       |          |LSDD003 | CCD|T14|2021-04-20T05:53:35.46Z |142.5454853|+15.4271482| 0.050| 0.050|Gaia3 |24.07|  0.08|   W|PS1_DR2|  0.65|  1.15|     |CFHT 2605750 DIFF=14.1s FWHM=0.70"
+       |          |LSDD003 | CCD|T14|2021-04-20T05:59:44.83Z |142.5454789|+15.4271478| 0.048| 0.048|Gaia3 |23.84|  0.07|   W|PS1_DR2|  0.65|  1.21|     |CFHT 2605751 DIFF=16.4s FWHM=0.70"
+       |          |LSDD003 | CCD|T14|2021-04-20T06:05:49.31Z |142.5454512|+15.4271675| 0.048| 0.048|Gaia3 |24.07|  0.07|   W|PS1_DR2|  0.65|  1.19|     |CFHT 2605752 DIFF=15.3s FWHM=0.63"
+       |          |LSDD003 | CCD|T14|2021-04-20T07:55:55.46Z |142.5450870|+15.4274289| 0.050| 0.050|Gaia3 |23.98|  0.08|   W|PS1_DR2|  0.65|  1.16|     |CFHT 2605761 DIFF=14.5s FWHM=0.76"
+       |          |LSDD003 | CCD|T14|2021-04-20T08:02:00.04Z |142.5450883|+15.4274243| 0.049| 0.049|Gaia3 |23.83|  0.08|   W|PS1_DR2|  0.65|  1.17|     |CFHT 2605762 DIFF=14.7s FWHM=0.65"
+       |          |LSDD003 | CCD|T14|2021-04-20T08:08:05.78Z |142.5450607|+15.4274346| 0.049| 0.049|Gaia3 |23.94|  0.08|   W|PS1_DR2|  0.65|  1.16|     |CFHT 2605763 DIFF=14.5s FWHM=0.67"
+       |          |LSDD003 | CCD|T14|2021-05-05T05:40:01.05Z |142.5285945|+15.4593453| 0.077| 0.077|Gaia3 |23.83|  0.09|   W|PS1_DR2|  0.65|  1.11|I    |CFHT 2608464 DIFF=13.0s FWHM=0.48"
+       |          |LSDD003 | CCD|T14|2021-05-05T05:46:05.63Z |142.5286202|+15.4593378| 0.079| 0.079|Gaia3 |23.95|  0.12|   W|PS1_DR2|  0.65|  0.96|I    |CFHT 2608465 DIFF=9.1s FWHM=0.56"
+       |          |LSDD003 | CCD|T14|2021-05-09T06:01:56.23Z |142.5410745|+15.4624346| 0.046| 0.046|Gaia3 |23.92|  0.05|   W|PS1_DR2|  0.65|  1.43|     |CFHT 2608811 DIFF=27.0s FWHM=0.62"
+       |          |LSDD003 | CCD|T14|2021-05-09T06:08:00.67Z |142.5410960|+15.4624347| 0.046| 0.046|Gaia3 |23.89|  0.04|   W|PS1_DR2|  0.65|  1.44|     |CFHT 2608812 DIFF=27.3s FWHM=0.64"
+       |          |LSDD003 | CCD|T14|2021-05-10T06:01:18.67Z |142.5453425|+15.4628359| 0.079| 0.079|Gaia3 |23.87|  0.07|   W|PS1_DR2|  0.65|  1.26|b    |CFHT 2608938 DIFF=18.1s FWHM=1.04"
+       |          |LSDD003 | CCD|T14|2021-05-10T06:07:23.12Z |142.5453037|+15.4628379| 0.049| 0.049|Gaia3 |24.03|  0.06|   W|PS1_DR2|  0.65|  1.28|     |CFHT 2608939 DIFF=19.0s FWHM=0.87"
+       |          |LSDD003 | CCD|T14|2021-05-11T06:02:10.71Z |142.5500014|+15.4630951| 0.047| 0.047|Gaia3 |23.94|  0.06|   W|PS1_DR2|  0.65|  1.33|     |CFHT 2609093 DIFF=21.4s FWHM=0.69"
+       |          |LSDD003 | CCD|T14|2021-05-11T06:08:15.08Z |142.5500122|+15.4631035| 0.047| 0.047|Gaia3 |23.87|  0.05|   W|PS1_DR2|  0.65|  1.39|     |CFHT 2609094 DIFF=24.3s FWHM=0.75"
