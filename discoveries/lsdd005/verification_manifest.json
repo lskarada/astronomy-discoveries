@@ -1,0 +1,122 @@
+{
+  "slug": "lsdd005",
+  "generated_utc": "2026-12-17T08:31:08.907196+00:00",
+  "author": "Lance Skarada <lance.skarada@gmail.com>",
+  "files": [
+    {
+      "path": "figures/LSDD005_6night_mosaic.png",
+      "bytes": 296466,
+      "sha256": "29f29d43ff7104f4223ae90674f998ee2eb7758f8870b2fb1fc39c41ac5ad3d8"
+    },
+    {
+      "path": "figures/LSDD005_GOLD_40exp_diff_grid.png",
+      "bytes": 1743800,
+      "sha256": "33754bc61c3d8ca6c2107704866cc15f2d21cd6a6694f2acce62d5657e27ea64"
+    },
+    {
+      "path": "figures/LSDD005_on_vs_off_blink.gif",
+      "bytes": 40722,
+      "sha256": "1075c236dc14154d7c999679f4083e7293735405452318a629e17f70efc227c4"
+    },
+    {
+      "path": "figures/fig_09bt04_orbits_and_residuals.png",
+      "bytes": 374984,
+      "sha256": "c52a25f00e60c7460822e6f1d4eadaa2148c3fb1f8267e3166aee6bd5315fd91"
+    },
+    {
+      "path": "gate0_scoop.json",
+      "bytes": 725,
+      "sha256": "69ead2c024d72db3811dc30017f762151b0b816f69cf1ac0ca20eee6f074c646"
+    },
+    {
+      "path": "results/LSDD005_GOLD_summary.json",
+      "bytes": 40600,
+      "sha256": "c645870c334aba1f5f35bd080d395b9dface25bd31152bd953bac3d5750eac8c"
+    },
+    {
+      "path": "results/LSDD005_T14_MPC_ADES2022.psv",
+      "bytes": 8514,
+      "sha256": "f502d6955b026a95dd06fa324353d607a94322b9fd991fac5be7cd6f86c9a8e4"
+    },
+    {
+      "path": "results/LSDD005_final_itf_check.json",
+      "bytes": 188,
+      "sha256": "58172e2f3dd10449737a517d4ba8e5ccfb5a614d2ecfeb1013f2aa9a704dfbe2"
+    },
+    {
+      "path": "results/final_icrs_scoop_audit.json",
+      "bytes": 13151,
+      "sha256": "08d56166874581993008de239afd430799929e9fbd5d9bcd5bf3bdfcdafbff7d"
+    },
+    {
+      "path": "results/mpc_submission_receipts.json",
+      "bytes": 115165,
+      "sha256": "644030dc00d080a78c0eeff824458ba983709459ec12233cc4e62ed7c5ae8bc9"
+    },
+    {
+      "path": "scripts/apply_referee_fixes_09bt04.py",
+      "bytes": 10441,
+      "sha256": "355b4983f30a01551c6eb6c747602c338fe5ff5dccf69e2f5bcca452060801df"
+    },
+    {
+      "path": "scripts/make_09bt04_pub_figures.py",
+      "bytes": 13076,
+      "sha256": "aaf30b38451396bef60e779e40f8af187c86530de5b88065714db100c4a9fa1d"
+    },
+    {
+      "path": "scripts/refit_09bt04_offline.py",
+      "bytes": 7113,
+      "sha256": "fa320a54b9a9a7e26a3dd9250dba9195b69980fe4ddbeb28e11574e6b318d673"
+    },
+    {
+      "path": "scripts/solar_system/__init__.py",
+      "bytes": 306,
+      "sha256": "c5ef647cba144aee6f1118a2a89bf57b8427594894e56c361ce40043911de98e"
+    },
+    {
+      "path": "scripts/solar_system/cfht_gold_vetter.py",
+      "bytes": 47333,
+      "sha256": "f0698487fd317120fc1d2674e1c1bc47b28454162ac1ad9e5fe4af733c937f19"
+    },
+    {
+      "path": "scripts/solar_system/cfht_selfcal.py",
+      "bytes": 14802,
+      "sha256": "25b7d8a7b639369ad68386cdbd5f5f928236660d4c85f650ceafc1714490592c"
+    },
+    {
+      "path": "scripts/solar_system/check_itf.py",
+      "bytes": 7759,
+      "sha256": "530671e0769e513f80044a7424e279305f070c8c00c6d1db345c3379a796662e"
+    },
+    {
+      "path": "scripts/solar_system/hostile_vetter.py",
+      "bytes": 17030,
+      "sha256": "24bada4a068ed51d076b7feaf8e07525bb94012f7adc00b712c5b960727c0b94"
+    },
+    {
+      "path": "scripts/solar_system/known_tnos.py",
+      "bytes": 5814,
+      "sha256": "6cff6e427312ea39fb5031086ff60e5dc57309079dcd1274db2ec712d92daa42"
+    },
+    {
+      "path": "scripts/solar_system/mpc_scoop.py",
+      "bytes": 30837,
+      "sha256": "6092bf1668b7811167b756668a436ce0e0244c1ec979db01e49d6888094c2646"
+    },
+    {
+      "path": "scripts/solar_system/orbit_math.py",
+      "bytes": 27501,
+      "sha256": "089562d930283de0faffa5aae2388f7e8899e557afa5a85d42b4a4acae1a9e2f"
+    },
+    {
+      "path": "scripts/solar_system/precovery_lov.py",
+      "bytes": 26452,
+      "sha256": "8c7f605a3a4bd5d10fbdef1402df1d33b79348e14ec47aeec2a6b1ef78f60115"
+    },
+    {
+      "path": "spec.json",
+      "bytes": 1572,
+      "sha256": "1b427fdf4882963e39d18899b62b8e2afcad68545091b481c04fd1729a3f0540"
+    }
+  ]
+}

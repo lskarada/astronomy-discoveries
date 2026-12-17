@@ -1,0 +1,31 @@
+{
+  "trkSub": "LSDD006",
+  "verdict": "TIER-0-NOVEL",
+  "checks": {
+    "mpc_mpchecker_live": {
+      "epochs": 3,
+      "radius_arcmin": 6.0,
+      "matches": 0
+    },
+    "imcce_skybot_live": {
+      "epochs": 3,
+      "matches": 0
+    },
+    "mpc_distant_local": {
+      "catalog_objects": 9558,
+      "radius_arcmin": 15.0,
+      "matches": 0
+    },
+    "mpc_itf_full_file": {
+      "lines_scanned": 8930011,
+      "discovery_overlaps": 0,
+      "orbit_matches": 0
+    },
+    "literature_09BT04": {
+      "purpose": "GRB 091208B afterglow follow-up",
+      "prior_tno_search": false
+    }
+  },
+  "hostile_referee_verdict": "PASS \u2014 LIVE MPC T14 SUBMITTED & WAMO 40/40 VERIFIED",
+  "xmllint_ades_submit_xsd_exit": 0
+}

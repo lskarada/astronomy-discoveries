@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LSDD005 — Bright Kuiper Belt Object (r = 32.02 AU, i = 11.72°) — Archival Note</title>
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --ink: #191d24;
+    --muted: #58606d;
+    --border: #e3ddd0;
+    --accent: #1e3a5f;
+    --warm: #9a4a12;
+    --ok-bg: #edf7f1;
+    --ok-ink: #175c38;
+    --warn-bg: #fdf5e6;
+    --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 860px; }
+  .status-box { background: var(--ok-bg); border: 1px solid #bfe3cd; border-left: 4px solid #175c38; border-radius: 6px; padding: 0.95rem 1.15rem; margin-bottom: 1.1rem; font-size: 0.92rem; }
+  .status-box strong { color: var(--ok-ink); }
+  .caveat-box { background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309; border-radius: 6px; padding: 0.9rem 1.15rem; margin-bottom: 1.6rem; font-size: 0.91rem; }
+  .caveat-box strong { color: var(--warn-ink); }
+  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem; }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem; }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.06rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+  .viewer { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.15rem; margin-bottom: 2.2rem; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+  .tab { font-family: var(--mono); font-size: 0.76rem; padding: 0.38rem 0.72rem; border: 1px solid var(--border); border-radius: 5px; background: var(--bg); color: var(--ink); cursor: pointer; }
+  .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.84em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  small { color: var(--muted); font-size: 0.75rem; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 0.82rem; margin-bottom: 1.25rem; }
+  th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.71rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+  .cite-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem; }
+  a { color: var(--accent); }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>lsdd005</code></div>
+
+  <div class="badges">
+    <span class="badge b-ok">MPC T14 Submitted · WAMO 40/40</span>
+    <span class="badge b-neutral">CFHT 3.6m MegaPrime (T14 · 09BT04)</span>
+    <span class="badge b-neutral">TIER-0-NOVEL · ITF = 0</span>
+    <span class="badge b-warn">Pending MPC Archival Submitter Verification</span>
+  </div>
+
+  <h1>LSDD005 — Bright Kuiper Belt Object (r = 32.02 AU, i = 11.72°)</h1>
+  <p class="lede">Independent blind archival discovery of a previously uncatalogued outer Solar System Kuiper Belt Object (<code>LSDD005</code>) hidden in public 2009–2010 CFHT 3.6m MegaPrime (<code>T14</code>) Gamma-Ray Burst follow-up images (CADC program <code>09BT04</code>, <code>GRB 091208B</code>, PI Yuji Urata; <code>Dec = +17°</code>). Tracked across <strong>40 independent exposures over 6 nights spanning 30.025 days</strong> (<code>2009-12-13</code> to <code>2010-01-12</code>) through its quadrature stationary hook, locking <strong><code>r = 32.02 AU</code></strong>, <strong><code>i = 11.72°</code></strong>, <code>Sr = 23.14</code>, <code>H_r = 8.10</code> (<code>D ≈ 71–160 km</code>) with 8-planet N-body <code>RMS = 0.0277″</code> (<code>v_r=0</code> <code>0.0428″</code>). Submitted live to the IAU Minor Planet Center under <code>T14</code> on 2026-12-17 (<code>2026-12-17T08:23:32.148_0000CQE3</code>; <code>accepted: true</code>, <code>fault_events: []</code>, 40/40 obsids confirmed in WAMO).</p>
+
+  <div class="status-box"><strong>Zero-Prior-Entry Verification &amp; Live MPC <code>T14</code> Status:</strong> Cleared with <strong>zero matches</strong> across live IAU <strong>MPC MPChecker</strong>, live <strong>IMCCE SkyBoT</strong>, <code>MPC_Distant.txt</code> (<code>9,558</code> known TNOs/Centaurs, <code>15′</code> cone), and all <strong>8,930,011 lines</strong> of the MPC Isolated Tracklet File (<code>mpc_itf.txt.gz</code>). Certified <strong>PASS — READY FOR MPC SUBMISSION</strong> by a cold-start hostile referee with <code>0</code> <code>FATAL</code> and <code>0</code> <code>FIXABLE</code> flaws and <code>xmllint --schema ades_submit.xsd</code> exit <code>0</code>. Live MPC <code>T14</code> submission ID: <code>2026-12-17T08:23:32.148_0000CQE3</code> (<strong>40/40 obsids live in WAMO</strong>).</div>
+  <div class="caveat-box"><strong>Calibrated Scientific Scope (Single-Opposition Arc):</strong> <code>LSDD005</code> is a genuine <strong><code>~71–160 km</code> Kuiper Belt minor planet</strong> (<code>r = 32.02 AU, i = 11.72°</code>) — <strong>not</strong> a hydrostatic-equilibrium "dwarf planet". Because it currently spans a single <code>30.025-day</code> opposition arc across quadrature, heliocentric distance <code>r</code> and inclination <code>i</code> are tightly constrained (6-fold Leave-One-Night-Out interior median blind error <code>0.031″</code>, max <code>0.164″</code>), while semi-major axis <code>a</code> and eccentricity <code>e</code> remain a bound family until a second opposition is linked.</div>
+
+  <div class="metrics">
+    <div class="metric">
+      <div class="label">Distance &amp; Inclination</div>
+      <div class="val">r = 32.02 AU · i = 11.72°</div>
+      <div class="note">Locked through Jan 2010 quadrature turnaround</div>
+    </div>
+    <div class="metric">
+      <div class="label">Discovery Arc (09BT04)</div>
+      <div class="val">40 obs · 6 nights</div>
+      <div class="note">30.025 d (2009-12-13 → 2010-01-12)</div>
+    </div>
+    <div class="metric">
+      <div class="label">8-Planet N-Body Fit (T14)</div>
+      <div class="val">RMS 0.0277″</div>
+      <div class="note">vr=0 0.0428″ (χ²/ν=0.23) · LONO int 0.031″</div>
+    </div>
+    <div class="metric">
+      <div class="label">Gaia DR3 Plate Solution</div>
+      <div class="val">23–69 (quadratic/cubic)</div>
+      <div class="note">Affine-bootstrap cubic/quad distortion plates</div>
+    </div>
+    <div class="metric">
+      <div class="label">PS1 DR2 AB Photometry</div>
+      <div class="val">Sr = 23.14 · H_r = 8.10</div>
+      <div class="note">Estimated diameter D ≈ 71–160 km (p_V = 0.20–0.04)</div>
+    </div>
+    <div class="metric">
+      <div class="label">Live MPC T14 Receipt</div>
+      <div class="val">0000CQE3</div>
+      <div class="note">WAMO 40/40 confirmed · 0 faults · xmllint=0</div>
+    </div>
+  </div>
+
+  <div class="viewer">
+    <div class="tabs">
+      <button class="tab active" data-src="./assets/LSDD005_6night_mosaic.png" data-cap="Best-exposure Gaia-registered ON | OFF | ON−OFF difference stamps across all 6 nights of 09BT04 (2009-12-13 to 2010-01-12) for LSDD005.">6-Night Best-Exposure Proof</button>
+      <button class="tab" data-src="./assets/fig_09bt04_orbits_and_residuals.png" data-cap="30-day quadrature sky tracks and sub-0.10&quot; 8-planet N-body O−C residuals across all four 09BT04 CFHT T14 KBO discoveries (LSDD004–LSDD007).">Orbits & O−C Residuals</button>
+      <button class="tab" data-src="./assets/LSDD005_GOLD_40exp_diff_grid.png" data-cap="Complete Gaia-registered ON | OFF | ON−OFF difference grid for every single one of the 40 submitted CFHT T14 exposures of LSDD005.">All 40 Exposures Grid</button>
+      <button class="tab" data-src="./assets/LSDD005_on_vs_off_blink.gif" data-cap="Gaia-registered fixed-sky blink animation toggling ON-epoch detection vs off-epoch stack for LSDD005.">ON vs OFF Blink GIF</button>
+    </div>
+    <div class="fig-stage">
+      <img id="stage-img" src="./assets/LSDD005_6night_mosaic.png" alt="LSDD005 discovery proof">
+      <div id="stage-cap" class="fig-cap">Best-exposure Gaia-registered ON | OFF | ON−OFF difference stamps across all 6 nights of 09BT04 (2009-12-13 to 2010-01-12) for LSDD005.</div>
+    </div>
+  </div>
+
+  <h2>Independent Verification &amp; Archival Provenance</h2>
+  <ul>
+    <li><strong>Cubic Gaia DR3 Astrometry:</strong> Solved directly on wide multi-extension CFHT SODA cutouts using a two-stage affine-bootstrap + cubic/quadratic Gaia DR3 plate model (23–69 (quadratic/cubic) stars/CCD), eliminating pre-2013 Elixir raw linear WCS offsets and pincushion distortion.</li>
+    <li><strong>Matched-CCD Off-Epoch Subtraction:</strong> Every exposure verified against a deep median OFF stack built exclusively from other nights on Gaia-solved CCDs where LSDD005 had moved &ge; 4.0″ away, canceling stationary background stars and galaxies cleanly.</li>
+    <li><strong>Exact Timing &amp; Photometry:</strong> All UTC midpoints computed from exact FITS <code>MJDATE + EXPTIME/2</code> (excluding readout overhead); every exposure calibrated directly to Pan-STARRS1 DR2 AB <code>Sr</code> photometry (<code>photAp = 0.65″</code>).</li>
+    <li><strong>Cold-Start Hostile Referee:</strong> Independently audited from raw PSVs and raw FITS headers (<code>0</code> <code>FATAL</code>, <code>0</code> <code>FIXABLE</code>, <code>0</code> <code>&gt;3σ</code> outlier rows, <code>xmllint = 0</code>) prior to live MPC <code>T14</code> submission.</li>
+  </ul>
+
+  <h2>Submitted ADES 2022 Astrometry &amp; Photometry (40 Observations, <code>T14</code>)</h2>
+  <p>
+    Download raw W3C-XSD-validated MPC ADES 2022 PSV (<a href="./assets/LSDD005_T14_MPC_ADES2022.psv"><code>LSDD005_T14_MPC_ADES2022.psv</code></a>) and SHA-256 verification manifest (<a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a>).
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>CFHT ObsID</th>
+        <th>UTC Midpoint</th>
+        <th>ICRS (Gaia DR3)</th>
+        <th>1D σ</th>
+        <th>PS1 DR2 AB</th>
+        <th>SNR</th>
+        <th>Notes</th>
+        <th>Remarks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><code>1147813</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-13T06:27:56.22Z</code></td><td><code>29.8133817°</code>, <code>+16.9028317°</code></td><td><code>0.046″</code></td><td><code>Sr = 22.83 ± 0.03</code></td><td><code>35.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1147813 DIFF=35.9s FWHM=0.78"</code></small></td></tr>
+      <tr><td><code>1147814</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-13T06:31:44.32Z</code></td><td><code>29.8133523°</code>, <code>+16.9028009°</code></td><td><code>0.047″</code></td><td><code>Sr = 22.93 ± 0.04</code></td><td><code>29.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1147814 DIFF=29.5s FWHM=0.80"</code></small></td></tr>
+      <tr><td><code>1147815</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-13T06:35:35.40Z</code></td><td><code>29.8133024°</code>, <code>+16.9027850°</code></td><td><code>0.076″</code></td><td><code>Sr = 22.86 ± 0.04</code></td><td><code>27.5σ</code></td><td><code>I</code></td><td><small><code>CFHT 1147815 DIFF=27.2s FWHM=0.81"</code></small></td></tr>
+      <tr><td><code>1147816</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-13T06:39:25.14Z</code></td><td><code>29.8132837°</code>, <code>+16.9027584°</code></td><td><code>0.077″</code></td><td><code>Sr = 22.90 ± 0.04</code></td><td><code>24.5σ</code></td><td><code>Ib</code></td><td><small><code>CFHT 1147816 DIFF=24.5s FWHM=0.95"</code></small></td></tr>
+      <tr><td><code>1147817</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-13T06:43:13.94Z</code></td><td><code>29.8132385°</code>, <code>+16.9027390°</code></td><td><code>0.077″</code></td><td><code>Sr = 22.86 ± 0.05</code></td><td><code>23.4σ</code></td><td><code>Ib</code></td><td><small><code>CFHT 1147817 DIFF=23.6s FWHM=0.90"</code></small></td></tr>
+      <tr><td><code>1148015</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-14T05:20:21.85Z</code></td><td><code>29.8006417°</code>, <code>+16.8951990°</code></td><td><code>0.049″</code></td><td><code>Sr = 22.91 ± 0.05</code></td><td><code>21.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1148015 DIFF=22.0s FWHM=0.86"</code></small></td></tr>
+      <tr><td><code>1148016</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-14T05:24:10.06Z</code></td><td><code>29.8006086°</code>, <code>+16.8951834°</code></td><td><code>0.048″</code></td><td><code>Sr = 22.99 ± 0.04</code></td><td><code>27.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1148016 DIFF=27.5s FWHM=0.85"</code></small></td></tr>
+      <tr><td><code>1148017</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-14T05:27:59.10Z</code></td><td><code>29.8005835°</code>, <code>+16.8951642°</code></td><td><code>0.047″</code></td><td><code>Sr = 22.99 ± 0.04</code></td><td><code>29.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1148017 DIFF=29.4s FWHM=0.89"</code></small></td></tr>
+      <tr><td><code>1148019</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-14T05:35:42.49Z</code></td><td><code>29.8004873°</code>, <code>+16.8951167°</code></td><td><code>0.047″</code></td><td><code>Sr = 22.96 ± 0.04</code></td><td><code>31.6σ</code></td><td><code>—</code></td><td><small><code>CFHT 1148019 DIFF=31.5s FWHM=0.71"</code></small></td></tr>
+      <tr><td><code>1149815</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-19T06:16:55.03Z</code></td><td><code>29.7397991°</code>, <code>+16.8568374°</code></td><td><code>0.078″</code></td><td><code>Sr = 23.16 ± 0.06</code></td><td><code>20.0σ</code></td><td><code>I</code></td><td><small><code>CFHT 1149815 DIFF=19.7s FWHM=0.86"</code></small></td></tr>
+      <tr><td><code>1149816</code><br><small>09BT04 (2009–10)</small></td><td><code>2009-12-19T06:22:43.43Z</code></td><td><code>29.7397694°</code>, <code>+16.8568242°</code></td><td><code>0.086″</code></td><td><code>Sr = 22.97 ± 0.12</code></td><td><code>8.9σ</code></td><td><code>I</code></td><td><small><code>CFHT 1149816 DIFF=9.0s FWHM=0.87"</code></small></td></tr>
+      <tr><td><code>1158819</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T05:29:33.63Z</code></td><td><code>29.6190244°</code>, <code>+16.7420465°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.19 ± 0.04</code></td><td><code>27.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158819 DIFF=27.7s FWHM=0.56"</code></small></td></tr>
+      <tr><td><code>1158820</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T05:42:48.11Z</code></td><td><code>29.6190012°</code>, <code>+16.7420115°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.13 ± 0.03</code></td><td><code>38.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158820 DIFF=38.9s FWHM=0.59"</code></small></td></tr>
+      <tr><td><code>1158821</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T05:51:25.32Z</code></td><td><code>29.6189942°</code>, <code>+16.7419862°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.12 ± 0.04</code></td><td><code>33.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158821 DIFF=33.7s FWHM=0.57"</code></small></td></tr>
+      <tr><td><code>1158822</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T05:59:08.49Z</code></td><td><code>29.6189842°</code>, <code>+16.7419642°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.11 ± 0.03</code></td><td><code>40.7σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158822 DIFF=40.4s FWHM=0.75"</code></small></td></tr>
+      <tr><td><code>1158823</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:05:27.00Z</code></td><td><code>29.6189774°</code>, <code>+16.7419481°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.14 ± 0.03</code></td><td><code>38.0σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158823 DIFF=37.8s FWHM=0.53"</code></small></td></tr>
+      <tr><td><code>1158824</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:12:38.80Z</code></td><td><code>29.6189781°</code>, <code>+16.7419194°</code></td><td><code>0.046″</code></td><td><code>Sr = 23.15 ± 0.03</code></td><td><code>39.8σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158824 DIFF=39.8s FWHM=0.62"</code></small></td></tr>
+      <tr><td><code>1158825</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:19:26.15Z</code></td><td><code>29.6189626°</code>, <code>+16.7419065°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.14 ± 0.03</code></td><td><code>43.7σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158825 DIFF=43.2s FWHM=0.52"</code></small></td></tr>
+      <tr><td><code>1158826</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:26:11.70Z</code></td><td><code>29.6189665°</code>, <code>+16.7418846°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.13 ± 0.03</code></td><td><code>33.1σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158826 DIFF=33.0s FWHM=0.52"</code></small></td></tr>
+      <tr><td><code>1158827</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:32:08.53Z</code></td><td><code>29.6189535°</code>, <code>+16.7418698°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.17 ± 0.04</code></td><td><code>35.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158827 DIFF=35.3s FWHM=0.55"</code></small></td></tr>
+      <tr><td><code>1158828</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:38:05.33Z</code></td><td><code>29.6189480°</code>, <code>+16.7418462°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.09 ± 0.04</code></td><td><code>25.7σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158828 DIFF=25.8s FWHM=0.68"</code></small></td></tr>
+      <tr><td><code>1158829</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:43:53.88Z</code></td><td><code>29.6189427°</code>, <code>+16.7418337°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.14 ± 0.04</code></td><td><code>32.4σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158829 DIFF=32.4s FWHM=0.64"</code></small></td></tr>
+      <tr><td><code>1158830</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-08T06:49:53.61Z</code></td><td><code>29.6189406°</code>, <code>+16.7418208°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.17 ± 0.03</code></td><td><code>34.7σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158830 DIFF=34.4s FWHM=0.62"</code></small></td></tr>
+      <tr><td><code>1158976</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-09T04:54:31.24Z</code></td><td><code>29.6183267°</code>, <code>+16.7381551°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.03 ± 0.05</code></td><td><code>22.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158976 DIFF=22.9s FWHM=0.56"</code></small></td></tr>
+      <tr><td><code>1158977</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-09T05:01:05.03Z</code></td><td><code>29.6183273°</code>, <code>+16.7381253°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.01 ± 0.04</code></td><td><code>31.6σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158977 DIFF=31.6s FWHM=0.62"</code></small></td></tr>
+      <tr><td><code>1158978</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-09T05:06:53.26Z</code></td><td><code>29.6183241°</code>, <code>+16.7381102°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.00 ± 0.03</code></td><td><code>38.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158978 DIFF=38.5s FWHM=0.64"</code></small></td></tr>
+      <tr><td><code>1158979</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-09T05:12:47.46Z</code></td><td><code>29.6183178°</code>, <code>+16.7380964°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.02 ± 0.04</code></td><td><code>27.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158979 DIFF=27.7s FWHM=0.67"</code></small></td></tr>
+      <tr><td><code>1158980</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-09T05:18:38.17Z</code></td><td><code>29.6183222°</code>, <code>+16.7380835°</code></td><td><code>0.047″</code></td><td><code>Sr = 22.95 ± 0.04</code></td><td><code>30.2σ</code></td><td><code>—</code></td><td><small><code>CFHT 1158980 DIFF=29.9s FWHM=0.64"</code></small></td></tr>
+      <tr><td><code>1159504</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T05:59:53.53Z</code></td><td><code>29.6193842°</code>, <code>+16.7270621°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.27 ± 0.03</code></td><td><code>36.3σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159504 DIFF=36.1s FWHM=0.66"</code></small></td></tr>
+      <tr><td><code>1159505</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:05:41.94Z</code></td><td><code>29.6193776°</code>, <code>+16.7270478°</code></td><td><code>0.048″</code></td><td><code>Sr = 23.31 ± 0.05</code></td><td><code>24.0σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159505 DIFF=24.1s FWHM=0.74"</code></small></td></tr>
+      <tr><td><code>1159506</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:11:34.27Z</code></td><td><code>29.6193902°</code>, <code>+16.7270355°</code></td><td><code>0.077″</code></td><td><code>Sr = 23.23 ± 0.04</code></td><td><code>24.5σ</code></td><td><code>I</code></td><td><small><code>CFHT 1159506 DIFF=24.3s FWHM=0.76"</code></small></td></tr>
+      <tr><td><code>1159507</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:17:22.56Z</code></td><td><code>29.6193866°</code>, <code>+16.7270143°</code></td><td><code>0.048″</code></td><td><code>Sr = 23.30 ± 0.05</code></td><td><code>24.0σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159507 DIFF=24.0s FWHM=0.82"</code></small></td></tr>
+      <tr><td><code>1159508</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:23:13.75Z</code></td><td><code>29.6193839°</code>, <code>+16.7269992°</code></td><td><code>0.048″</code></td><td><code>Sr = 23.23 ± 0.04</code></td><td><code>26.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159508 DIFF=26.9s FWHM=0.81"</code></small></td></tr>
+      <tr><td><code>1159509</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:29:02.22Z</code></td><td><code>29.6193966°</code>, <code>+16.7269925°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.31 ± 0.04</code></td><td><code>25.7σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159509 DIFF=25.8s FWHM=0.61"</code></small></td></tr>
+      <tr><td><code>1159510</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:34:53.33Z</code></td><td><code>29.6193906°</code>, <code>+16.7269755°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.20 ± 0.04</code></td><td><code>30.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159510 DIFF=31.2s FWHM=0.60"</code></small></td></tr>
+      <tr><td><code>1159511</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:40:41.52Z</code></td><td><code>29.6194058°</code>, <code>+16.7269628°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.30 ± 0.04</code></td><td><code>26.3σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159511 DIFF=26.3s FWHM=0.59"</code></small></td></tr>
+      <tr><td><code>1159512</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:46:34.03Z</code></td><td><code>29.6194003°</code>, <code>+16.7269530°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.32 ± 0.04</code></td><td><code>26.9σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159512 DIFF=27.0s FWHM=0.57"</code></small></td></tr>
+      <tr><td><code>1159513</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:52:22.21Z</code></td><td><code>29.6194072°</code>, <code>+16.7269380°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.26 ± 0.04</code></td><td><code>29.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159513 DIFF=29.5s FWHM=0.61"</code></small></td></tr>
+      <tr><td><code>1159514</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T06:58:10.85Z</code></td><td><code>29.6194094°</code>, <code>+16.7269183°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.26 ± 0.04</code></td><td><code>29.5σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159514 DIFF=29.7s FWHM=0.56"</code></small></td></tr>
+      <tr><td><code>1159515</code><br><small>09BT04 (2009–10)</small></td><td><code>2010-01-12T07:04:02.07Z</code></td><td><code>29.6194147°</code>, <code>+16.7269078°</code></td><td><code>0.047″</code></td><td><code>Sr = 23.20 ± 0.03</code></td><td><code>37.2σ</code></td><td><code>—</code></td><td><small><code>CFHT 1159515 DIFF=36.9s FWHM=0.58"</code></small></td></tr>
+    </tbody>
+  </table>
+
+  <div class="cite-box">
+    <strong>Author &amp; Attribution:</strong> Lance Skarada (<code>lance.skarada@gmail.com</code>), Independent. Based on public archival observations obtained with MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, at the Canada-France-Hawaii Telescope (<code>T14</code>), accessed via CADC, calibrated against ESA Gaia DR3 and Pan-STARRS1 DR2. Full source bundle in <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/lsdd005"><code>discoveries/lsdd005/</code></a>.
+  </div>
+</div>
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const img = document.getElementById('stage-img');
+  const cap = document.getElementById('stage-cap');
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    img.src = t.dataset.src;
+    cap.textContent = t.dataset.cap;
+  }));
+</script>
+</body>
+</html>

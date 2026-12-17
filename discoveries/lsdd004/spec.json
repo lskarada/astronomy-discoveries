@@ -1,0 +1,49 @@
+{
+  "slug": "lsdd004",
+  "trkSub": "LSDD004",
+  "discovery_type": "trans_neptunian_object",
+  "claim_scope": "TIER_0_NOVEL_ARCHIVAL_KBO_MPC_T14_SUBMITTED",
+  "mpc_submission": {
+    "observatory_code": "T14",
+    "live_submission_id": "2026-12-17T08:22:16.820_0000CQE2",
+    "test_submission_id": "2026-12-17T08:22:07.522_000014Fu",
+    "endpoint": "https://minorplanetcenter.net/submit_psv",
+    "obj_type": "tno",
+    "status_api_accepted": true,
+    "status_api_fault_events": [],
+    "wamo_confirmed_obs": 34,
+    "ades_xsd_xmllint_exit": 0,
+    "archival_verification_status": "Pending MPC Helpdesk archival submitter verification (Dec 11, 2026 policy)"
+  },
+  "archive_provenance": {
+    "observatory_code": "T14",
+    "observatory_name": "Canada-France-Hawaii Telescope, Maunakea",
+    "telescope": "CFHT 3.6m MegaPrime",
+    "program_id": "09BT04",
+    "pi": "Yuji Urata",
+    "field_context": "GRB 091208B optical afterglow follow-up (Dec +17 deg, Rubin-blind northern ecliptic)",
+    "filter": "r.MP9601",
+    "ades_band": "Sr",
+    "astrometry_catalog": "Gaia3",
+    "photometry_catalog": "PS1_DR2",
+    "timestamp_method": "Exact FITS MJDATE + EXPTIME/2 UTC midpoints"
+  },
+  "orbit_summary_1opp": {
+    "n_obs": 34,
+    "n_nights": 6,
+    "arc_days": 30.025,
+    "r_au": 31.26,
+    "i_deg": 23.64,
+    "rms_6dof_arcsec": 0.0373,
+    "rms_vr0_arcsec": 0.0405,
+    "rchi2_vr0": 0.295,
+    "lono_interior_median_arcsec": 0.04,
+    "lono_max_arcsec": 0.062,
+    "median_Sr_mag": 23.61,
+    "H_r": 8.7,
+    "diameter_km_p20_p04": [
+      54,
+      121
+    ]
+  }
+}

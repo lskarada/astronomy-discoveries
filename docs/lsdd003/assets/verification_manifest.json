@@ -1,6 +1,6 @@
 {
   "slug": "lsdd003",
-  "generated_utc": "2026-12-16T22:13:33.988057+00:00",
+  "generated_utc": "2026-12-17T08:31:08.883230+00:00",
   "author": "Lance Skarada <lance.skarada@gmail.com>",
   "files": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "path": "results/mpc_submission_receipts.json",
-      "bytes": 22130,
-      "sha256": "4d6e7fb78959593ae7870c6ab6800719ccc7b3108e63b6b9cac4bcc6ebed85e8"
+      "bytes": 115165,
+      "sha256": "644030dc00d080a78c0eeff824458ba983709459ec12233cc4e62ed7c5ae8bc9"
     },
     {
       "path": "scripts/fix_ddlc3_referee_items.py",

@@ -1,0 +1,9 @@
+{
+  "available": true,
+  "n_itf_lines_scanned": 8930011,
+  "n_discovery_overlaps": 0,
+  "n_orbit_matches": 0,
+  "discovery_overlaps": [],
+  "orbit_matches": [],
+  "zero_prior_itf": true
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "lsdd007",
+  "trkSub": "LSDD007",
+  "discovery_type": "trans_neptunian_object",
+  "claim_scope": "TIER_0_NOVEL_2OPP_ARCHIVAL_KBO_MPC_T14_SUBMITTED",
+  "mpc_submission": {
+    "observatory_code": "T14",
+    "live_submission_id": "2026-12-17T08:25:25.880_0000CQED",
+    "test_submission_id": "2026-12-17T08:22:14.375_000014Fx",
+    "endpoint": "https://minorplanetcenter.net/submit_psv",
+    "obj_type": "tno",
+    "status_api_accepted": true,
+    "status_api_fault_events": [],
+    "wamo_confirmed_obs": 41,
+    "ades_xsd_xmllint_exit": 0,
+    "archival_verification_status": "Pending MPC Helpdesk archival submitter verification (Dec 11, 2026 policy)"
+  },
+  "archive_provenance": {
+    "observatory_code": "T14",
+    "observatory_name": "Canada-France-Hawaii Telescope, Maunakea",
+    "telescope": "CFHT 3.6m MegaPrime",
+    "block1_discovery_program": "09BT04 (PI Yuji Urata; GRB 091208B field; 37 obs across 6 nights, 2009-12-13 to 2010-01-12)",
+    "block2_recovery_program": "14BC29 (PI Mike Alexandersen; OSSOS field ll44_00; 4 obs across 2 nights, 2014-08-26 to 08-27)",
+    "filter": "r.MP9601",
+    "ades_band": "Sr",
+    "astrometry_catalog": "Gaia3",
+    "photometry_catalog": "PS1_DR2",
+    "timestamp_method": "Exact FITS MJDATE + EXPTIME/2 UTC midpoints"
+  },
+  "orbit_summary_2opp_locked": {
+    "n_obs": 41,
+    "n_nights": 8,
+    "n_oppositions": 2,
+    "arc_days": 1718.246,
+    "arc_years": 4.7043,
+    "a_au": 53.43378,
+    "q_au": 37.62505,
+    "Q_au": 69.24251,
+    "e": 0.29586,
+    "i_deg": 14.4457,
+    "period_yr": 390.59,
+    "rms_total_arcsec": 0.0732,
+    "max_resid_arcsec": 0.2033,
+    "rchi2": 0.682,
+    "lono_8fold_median_arcsec": 0.0563,
+    "lono_8fold_max_arcsec": 0.1077,
+    "H_r": 7.68,
+    "diameter_km_p20_p04": [
+      86.6,
+      193.6
+    ]
+  }
+}

@@ -1,13 +1,53 @@
 [
   {
+    "slug": "lsdd007",
+    "name": "LSDD007",
+    "alt_id": "CFHT T14 (09BT04 + 14BC29) \u00b7 MPC Sub 0000CQED",
+    "category": "tno",
+    "category_label": "2-Opposition Outer/Detached Kuiper Belt Object (a = 53.43 AU, q = 37.63 AU, e = 0.296, i = 14.45\u00b0)",
+    "status": "TIER-0-NOVEL \u00b7 2-opp locked (4.704 yr) \u00b7 Submitted to MPC T14 (WAMO 41/41; pending verification)",
+    "key_evidence": "41 CFHT 3.6m obs across 8 nights & 2 oppositions (2009\u20132010 + 2014; 1,718.25 d), 8-planet N-body RMS 0.0732\u2033 (\u03c7\u00b2/\u03bd = 0.68), 8-fold LONO med 0.056\u2033, H_r = 7.68 (D \u2248 87\u2013194 km), 0 MPC/SkyBoT/ITF hits",
+    "date": "2026-12-17"
+  },
+  {
     "slug": "lsdd002",
     "name": "LSDD002",
     "alt_id": "CFHT T14 (17BC08 + 21AD95) \u00b7 MPC Sub 0000CQ9q",
     "category": "tno",
     "category_label": "2-Opposition Inner Classical Kuiper Belt Object (a = 38.79 AU, e = 0.058, i = 6.45\u00b0)",
     "status": "TIER-0-NOVEL \u00b7 2-opp locked (3.553 yr) \u00b7 Submitted to MPC T14 (WAMO 18/18; pending verification)",
-    "key_evidence": "18 CFHT 3.6m obs across 11 nights & 2 oppositions (2017\u20132018 + 2021; 1,297.67 d), 8-planet N-body RMS 0.0794\u2033 (\u03c7\u00b2/\u03bd = 0.87), 11-fold LONO median 0.062\u2033, H_r = 8.01 (D \u2248 66\u2013148 km), 0 MPC/JPL/SkyBoT/ITF hits",
+    "key_evidence": "18 CFHT 3.6m obs across 11 nights & 2 oppositions (2017\u20132018 + 2021; 1,297.67 d), 8-planet N-body RMS 0.0794\u2033 (\u03c7\u00b2/\u03bd = 0.87), 11-fold LONO med 0.062\u2033, H_r = 8.01 (D \u2248 66\u2013148 km), 0 MPC/JPL/SkyBoT/ITF hits",
     "date": "2026-12-16"
+  },
+  {
+    "slug": "lsdd005",
+    "name": "LSDD005",
+    "alt_id": "CFHT T14 (09BT04) \u00b7 MPC Sub 0000CQE3",
+    "category": "tno",
+    "category_label": "Bright Kuiper Belt Object (r = 32.02 AU, i = 11.72\u00b0, Sr = 23.14)",
+    "status": "TIER-0-NOVEL \u00b7 Submitted to MPC T14 (WAMO 40/40; pending verification)",
+    "key_evidence": "40 CFHT 3.6m obs across 6 nights (30.025 d), cubic Gaia DR3 plates, 8-planet N-body RMS 0.0277\u2033 (vr=0 0.0428\u2033), LONO int 0.031\u2033, H_r = 8.10 (D \u2248 71\u2013160 km), 0 MPC/SkyBoT/ITF hits",
+    "date": "2026-12-17"
+  },
+  {
+    "slug": "lsdd004",
+    "name": "LSDD004",
+    "alt_id": "CFHT T14 (09BT04) \u00b7 MPC Sub 0000CQE2",
+    "category": "tno",
+    "category_label": "High-Inclination Kuiper Belt Object (r = 31.26 AU, i = 23.64\u00b0)",
+    "status": "TIER-0-NOVEL \u00b7 Submitted to MPC T14 (WAMO 34/34; pending verification)",
+    "key_evidence": "34 CFHT 3.6m obs across 6 nights (30.025 d), cubic Gaia DR3 plates, 8-planet N-body RMS 0.0373\u2033 (vr=0 0.0405\u2033), LONO int 0.040\u2033, H_r = 8.70 (D \u2248 54\u2013121 km), 0 MPC/SkyBoT/ITF hits",
+    "date": "2026-12-17"
+  },
+  {
+    "slug": "lsdd006",
+    "name": "LSDD006",
+    "alt_id": "CFHT T14 (09BT04) \u00b7 MPC Sub 0000CQE4",
+    "category": "tno",
+    "category_label": "Inclined Kuiper Belt Object (r = 35.84 AU, i = 18.65\u00b0)",
+    "status": "TIER-0-NOVEL \u00b7 Submitted to MPC T14 (WAMO 40/40; pending verification)",
+    "key_evidence": "40 CFHT 3.6m obs across 6 nights (30.025 d), cubic/quad Gaia DR3 plates, 8-planet N-body RMS 0.1049\u2033 (\u03c7\u00b2/\u03bd = 0.73), LONO int 0.073\u2033, H_r = 8.84 (D \u2248 51\u2013113 km), 0 MPC/SkyBoT/ITF hits",
+    "date": "2026-12-17"
   },
   {
     "slug": "lsdd003",
@@ -16,7 +56,7 @@
     "category": "tno",
     "category_label": "High-Inclination Kuiper Belt Object (r = 36.39 AU, i = 23.60\u00b0)",
     "status": "TIER-0-NOVEL \u00b7 Submitted to MPC T14 (WAMO 14/14; pending verification)",
-    "key_evidence": "14 CFHT 3.6m detections across 5 nights (21.01 d), 1.57\u20131.77\u2033 Night-1 motion, 8-planet N-body RMS 0.055\u2033 (\u03c7\u00b2/\u03bd = 0.53), H_r = 8.04 (D \u2248 65\u2013146 km), 0 MPC/JPL/SkyBoT/ITF hits",
+    "key_evidence": "14 CFHT 3.6m obs across 5 nights (21.01 d), 1.57\u20131.77\u2033 Night-1 motion, 8-planet N-body RMS 0.055\u2033 (\u03c7\u00b2/\u03bd = 0.53), H_r = 8.04 (D \u2248 65\u2013146 km), 0 MPC/JPL/SkyBoT/ITF hits",
     "date": "2026-12-16"
   },
   {

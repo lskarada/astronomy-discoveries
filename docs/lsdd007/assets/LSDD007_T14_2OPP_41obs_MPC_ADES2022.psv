@@ -1,0 +1,95 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name L. Skarada
+! institution Independent
+# observers
+! name Yuji Urata
+# measurers
+! name L. Skarada
+# telescope
+! name CFHT 3.6m MegaPrime
+! design Reflector
+! aperture 3.58
+! detector CCD
+! fRatio 3.8
+# software
+! astrometry Custom Gaia DR3 per-CCD PSF/difference-image astrometry
+! photometry Custom PS1_DR2 aperture-corrected AB photometry
+# comment
+! line Archival discovery from public CADC CFHT MegaPrime 09BT04 (PI Yuji Urata; public release).
+! line CFHT QSO observers: QSO Team.
+! line CFHT filters: r.MP9601; calibrated to Pan-STARRS1 DR2 AB.
+! line All obsTime midpoints computed from exact FITS MJDATE + EXPTIME/2 UTC timestamps.
+! line Every detection verified on Gaia-registered deep off-epoch difference stacks.
+permID |provID    |trkSub  |mode|stn|obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat|mag  |rmsMag|band|photCat|photAp|logSNR|notes|remarks
+       |          |LSDD007 | CCD|T14|2009-12-13T06:27:56.22Z | 29.7280616|+16.9071879| 0.055| 0.055|Gaia3 |24.48|  0.13|  Sr|PS1_DR2|  0.65|  0.93|     |CFHT 1147813 DIFF=8.4s FWHM=0.63"
+       |          |LSDD007 | CCD|T14|2009-12-13T06:31:44.32Z | 29.7280215|+16.9071897| 0.054| 0.054|Gaia3 |24.29|  0.11|  Sr|PS1_DR2|  0.65|  1.00|     |CFHT 1147814 DIFF=9.9s FWHM=0.68"
+       |          |LSDD007 | CCD|T14|2009-12-13T06:35:35.40Z | 29.7279572|+16.9071799| 0.057| 0.057|Gaia3 |24.20|  0.12|  Sr|PS1_DR2|  0.65|  0.94|     |CFHT 1147815 DIFF=8.7s FWHM=0.68"
+       |          |LSDD007 | CCD|T14|2009-12-13T06:39:25.14Z | 29.7279810|+16.9071672| 0.079| 0.079|Gaia3 |24.61|  0.20|  Sr|PS1_DR2|  0.65|  0.74|     |CFHT 1147816 DIFF=5.5s FWHM=0.82"
+       |          |LSDD007 | CCD|T14|2009-12-13T06:43:13.94Z | 29.7279086|+16.9071431| 0.077| 0.077|Gaia3 |24.50|  0.20|  Sr|PS1_DR2|  0.65|  0.75|     |CFHT 1147817 DIFF=5.6s FWHM=0.81"
+       |          |LSDD007 | CCD|T14|2009-12-14T05:20:21.85Z | 29.7179191|+16.9031109| 0.063| 0.063|Gaia3 |24.20|  0.13|  Sr|PS1_DR2|  0.65|  0.92|     |CFHT 1148015 DIFF=8.2s FWHM=0.85"
+       |          |LSDD007 | CCD|T14|2009-12-14T05:24:10.06Z | 29.7178894|+16.9030928| 0.070| 0.070|Gaia3 |24.68|  0.17|  Sr|PS1_DR2|  0.65|  0.82|     |CFHT 1148016 DIFF=6.6s FWHM=0.82"
+       |          |LSDD007 | CCD|T14|2009-12-14T05:27:59.10Z | 29.7178718|+16.9031042| 0.082| 0.082|Gaia3 |24.87|  0.22|  Sr|PS1_DR2|  0.65|  0.69|     |CFHT 1148017 DIFF=4.8s FWHM=0.77"
+       |          |LSDD007 | CCD|T14|2009-12-14T05:31:47.97Z | 29.7178199|+16.9030754| 0.069| 0.069|Gaia3 |24.54|  0.18|  Sr|PS1_DR2|  0.65|  0.78|     |CFHT 1148018 DIFF=6.0s FWHM=0.73"
+       |          |LSDD007 | CCD|T14|2009-12-14T05:35:42.49Z | 29.7177641|+16.9030261| 0.057| 0.057|Gaia3 |24.51|  0.13|  Sr|PS1_DR2|  0.65|  0.91|     |CFHT 1148019 DIFF=8.2s FWHM=0.66"
+       |          |LSDD007 | CCD|T14|2009-12-19T06:16:55.03Z | 29.6685763|+16.8826109| 0.062| 0.062|Gaia3 |24.50|  0.14|  Sr|PS1_DR2|  0.65|  0.89|     |CFHT 1149815 DIFF=7.8s FWHM=0.78"
+       |          |LSDD007 | CCD|T14|2010-01-08T05:29:33.63Z | 29.5524926|+16.8256140| 0.054| 0.054|Gaia3 |24.46|  0.13|  Sr|PS1_DR2|  0.65|  0.92|     |CFHT 1158819 DIFF=8.3s FWHM=0.56"
+       |          |LSDD007 | CCD|T14|2010-01-08T05:42:48.11Z | 29.5524870|+16.8255873| 0.052| 0.052|Gaia3 |24.36|  0.11|  Sr|PS1_DR2|  0.65|  1.00|     |CFHT 1158820 DIFF=9.9s FWHM=0.60"
+       |          |LSDD007 | CCD|T14|2010-01-08T05:51:25.32Z | 29.5524567|+16.8255895| 0.053| 0.053|Gaia3 |24.55|  0.13|  Sr|PS1_DR2|  0.65|  0.93|     |CFHT 1158821 DIFF=8.5s FWHM=0.55"
+       |          |LSDD007 | CCD|T14|2010-01-08T05:59:08.49Z | 29.5524195|+16.8255731| 0.056| 0.056|Gaia3 |24.52|  0.11|  Sr|PS1_DR2|  0.65|  1.00|     |CFHT 1158822 DIFF=9.9s FWHM=0.75"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:05:27.00Z | 29.5524273|+16.8255680| 0.051| 0.051|Gaia3 |24.46|  0.10|  Sr|PS1_DR2|  0.65|  1.03|     |CFHT 1158823 DIFF=10.8s FWHM=0.57"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:12:38.80Z | 29.5524059|+16.8255598| 0.055| 0.055|Gaia3 |24.55|  0.14|  Sr|PS1_DR2|  0.65|  0.90|     |CFHT 1158824 DIFF=8.0s FWHM=0.58"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:19:26.15Z | 29.5523962|+16.8255424| 0.051| 0.051|Gaia3 |24.38|  0.11|  Sr|PS1_DR2|  0.65|  1.01|     |CFHT 1158825 DIFF=10.3s FWHM=0.53"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:26:11.70Z | 29.5523903|+16.8255479| 0.053| 0.053|Gaia3 |24.59|  0.12|  Sr|PS1_DR2|  0.65|  0.96|     |CFHT 1158826 DIFF=9.2s FWHM=0.58"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:32:08.53Z | 29.5523882|+16.8255362| 0.051| 0.051|Gaia3 |24.43|  0.11|  Sr|PS1_DR2|  0.65|  1.00|     |CFHT 1158827 DIFF=10.0s FWHM=0.55"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:38:05.33Z | 29.5523873|+16.8255199| 0.052| 0.052|Gaia3 |24.46|  0.11|  Sr|PS1_DR2|  0.65|  0.99|     |CFHT 1158828 DIFF=9.7s FWHM=0.59"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:43:53.88Z | 29.5523515|+16.8255197| 0.055| 0.055|Gaia3 |24.69|  0.14|  Sr|PS1_DR2|  0.65|  0.91|     |CFHT 1158829 DIFF=8.1s FWHM=0.59"
+       |          |LSDD007 | CCD|T14|2010-01-08T06:49:53.61Z | 29.5523674|+16.8255035| 0.052| 0.052|Gaia3 |24.41|  0.11|  Sr|PS1_DR2|  0.65|  1.00|     |CFHT 1158830 DIFF=9.9s FWHM=0.58"
+       |          |LSDD007 | CCD|T14|2010-01-09T05:06:53.26Z | 29.5502498|+16.8239172| 0.058| 0.058|Gaia3 |24.34|  0.16|  Sr|PS1_DR2|  0.65|  0.83|     |CFHT 1158978 DIFF=6.7s FWHM=0.57"
+       |          |LSDD007 | CCD|T14|2010-01-09T05:12:47.46Z | 29.5502422|+16.8239197| 0.053| 0.053|Gaia3 |24.27|  0.11|  Sr|PS1_DR2|  0.65|  0.99|     |CFHT 1158979 DIFF=9.8s FWHM=0.63"
+       |          |LSDD007 | CCD|T14|2010-01-09T05:18:38.17Z | 29.5502347|+16.8239327| 0.056| 0.056|Gaia3 |24.50|  0.13|  Sr|PS1_DR2|  0.65|  0.92|     |CFHT 1158980 DIFF=8.3s FWHM=0.62"
+       |          |LSDD007 | CCD|T14|2010-01-12T05:59:53.53Z | 29.5454966|+16.8194091| 0.056| 0.056|Gaia3 |24.65|  0.12|  Sr|PS1_DR2|  0.65|  0.94|     |CFHT 1159504 DIFF=8.8s FWHM=0.68"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:05:41.94Z | 29.5455071|+16.8193614| 0.082| 0.082|Gaia3 |24.49|  0.11|  Sr|PS1_DR2|  0.65|  1.00|I    |CFHT 1159505 DIFF=9.9s FWHM=0.74"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:11:34.27Z | 29.5454521|+16.8194233| 0.060| 0.060|Gaia3 |24.48|  0.13|  Sr|PS1_DR2|  0.65|  0.92|     |CFHT 1159506 DIFF=8.3s FWHM=0.76"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:23:13.75Z | 29.5454830|+16.8194236| 0.083| 0.083|Gaia3 |24.26|  0.11|  Sr|PS1_DR2|  0.65|  1.01|I    |CFHT 1159508 DIFF=10.2s FWHM=0.81"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:29:02.22Z | 29.5454587|+16.8193786| 0.083| 0.083|Gaia3 |24.63|  0.13|  Sr|PS1_DR2|  0.65|  0.92|I    |CFHT 1159509 DIFF=8.3s FWHM=0.67"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:34:53.33Z | 29.5454745|+16.8193866| 0.052| 0.052|Gaia3 |24.28|  0.11|  Sr|PS1_DR2|  0.65|  0.99|     |CFHT 1159510 DIFF=9.8s FWHM=0.57"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:40:41.52Z | 29.5454522|+16.8193866| 0.051| 0.051|Gaia3 |24.43|  0.10|  Sr|PS1_DR2|  0.65|  1.03|     |CFHT 1159511 DIFF=10.7s FWHM=0.60"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:46:34.03Z | 29.5454292|+16.8193585| 0.081| 0.081|Gaia3 |24.86|  0.12|  Sr|PS1_DR2|  0.65|  0.94|I    |CFHT 1159512 DIFF=8.8s FWHM=0.59"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:52:22.21Z | 29.5454430|+16.8193604| 0.080| 0.080|Gaia3 |24.58|  0.11|  Sr|PS1_DR2|  0.65|  0.98|I    |CFHT 1159513 DIFF=9.6s FWHM=0.60"
+       |          |LSDD007 | CCD|T14|2010-01-12T06:58:10.85Z | 29.5454260|+16.8193528| 0.081| 0.081|Gaia3 |24.37|  0.14|  Sr|PS1_DR2|  0.65|  0.91|I    |CFHT 1159514 DIFF=8.1s FWHM=0.59"
+       |          |LSDD007 | CCD|T14|2010-01-12T07:04:02.07Z | 29.5454334|+16.8193644| 0.078| 0.078|Gaia3 |24.19|  0.09|  Sr|PS1_DR2|  0.65|  1.07|I    |CFHT 1159515 DIFF=11.7s FWHM=0.60"
+
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name L. Skarada
+! institution Independent
+# observers
+! name Mike Alexandersen
+# measurers
+! name L. Skarada
+# telescope
+! name CFHT 3.6m MegaPrime
+! design Reflector
+! aperture 3.58
+! detector CCD
+! fRatio 3.8
+# software
+! astrometry Custom Gaia DR3 per-CCD PSF/difference-image astrometry
+! photometry Custom PS1_DR2 aperture-corrected AB photometry
+# comment
+! line 2nd-opposition recovery from public CADC CFHT MegaPrime 14BC29 (PI Mike Alexandersen).
+! line CFHT QSO observers: QSO Team; target field ll44_00.
+! line CFHT filter: r.MP9601; calibrated to Pan-STARRS1 DR2 AB.
+! line All obsTime midpoints computed from exact FITS MJDATE + EXPTIME/2 UTC timestamps.
+! line Linked to 2009-2010 09BT04 discovery (41 obs, 8 nights, 4.704 yr, RMS 0.073").
+permID |provID    |trkSub  |mode|stn|obsTime                 |ra         |dec        |rmsRA |rmsDec|astCat|mag  |rmsMag|band|photCat|photAp|logSNR|notes|remarks
+       |          |LSDD007 | CCD|T14|2014-08-26T11:34:11.79Z | 36.3593786|+20.4244819| 0.068| 0.068|Gaia3 |24.57|  0.19|  Sr|PS1_DR2|  0.65|  0.75|     |CFHT 1735986 ON=5.6s DIFF=3.5s FWHM=0.67"
+       |          |LSDD007 | CCD|T14|2014-08-26T12:20:46.86Z | 36.3591797|+20.4245205| 0.054| 0.054|Gaia3 |24.50|  0.14|  Sr|PS1_DR2|  0.65|  0.89|     |CFHT 1735995 ON=7.8s DIFF=5.8s FWHM=0.55"
+       |          |LSDD007 | CCD|T14|2014-08-26T13:23:49.71Z | 36.3588992|+20.4245559| 0.051| 0.051|Gaia3 |24.41|  0.11|  Sr|PS1_DR2|  0.65|  1.01|     |CFHT 1736007 ON=10.3s DIFF=5.2s FWHM=0.56"
+       |          |LSDD007 | CCD|T14|2014-08-27T12:22:32.72Z | 36.3529066|+20.4252897| 0.051| 0.051|Gaia3 |24.28|  0.12|  Sr|PS1_DR2|  0.65|  0.96|     |CFHT 1736178 ON=9.1s DIFF=8.1s FWHM=0.52"

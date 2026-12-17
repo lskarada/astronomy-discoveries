@@ -1,0 +1,294 @@
+{
+  "mpc": {
+    "timestamp_utc": "2026-12-17T02:23:12.589031+00:00",
+    "match_radius_arcsec": 45.0,
+    "checked_epochs": 3,
+    "services_verified": {
+      "skybot": true,
+      "jpl_sb_ident": false,
+      "mpc_mpchecker": true
+    },
+    "close_hits": [],
+    "verdict": "TIER-0-NOVEL",
+    "credit_tier": "TIER-0",
+    "note": "Also verify against MPC Isolated Tracklets File (ITF) upon ADES submission before final NEW TNO claim.",
+    "epoch_details": [
+      {
+        "http_status": 200,
+        "service": "IMCCE_SkyBoT",
+        "mjd_utc": 55208.2944684824,
+        "n_matches": 3,
+        "matches": [
+          {
+            "object": "226753 2004 RA46",
+            "class": "MB>Middle",
+            "vmag": "21.3",
+            "sep_arcsec": 198.916,
+            "raw_line": "226753 | 2004 RA46 | 01 58 1.9176 | +16 46 38.352 | MB>Middle | 21.3 | 0.173 | 198.916 | 28.9357 | 8.906 | 2.08420351047 | 2.47489556759"
+          },
+          {
+            "object": "315910 2008 RH64",
+            "class": "Trojan",
+            "vmag": "21.5",
+            "sep_arcsec": 307.418,
+            "raw_line": "315910 | 2008 RH64 | 01 57 51.0331 | +16 47 15.337 | Trojan | 21.5 | 0.141 | 307.418 | 7.2468 | 2.650 | 4.58944230765 | 4.88023315884"
+          },
+          {
+            "object": "638742 2016 DH3",
+            "class": "MB>Middle",
+            "vmag": "22.2",
+            "sep_arcsec": 318.923,
+            "raw_line": "638742 | 2016 DH3 | 01 58 31.9752 | +16 47 28.880 | MB>Middle | 22.2 | 1.098 | 318.923 | 19.8890 | 3.130 | 2.56186986307 | 2.92250870604"
+          }
+        ]
+      },
+      {
+        "service": "JPL_sb_ident",
+        "error": "HTTPSConnectionPool(host='ssd-api.jpl.nasa.gov', port=443): Max retries exceeded with url: /sb_ident.api?mpc-code=T14&obs-time=2010-01-12_07%3A04%3A02&fov-ra-center=01-58-10.90&fov-dec-center=%2B16-49-09.7&fov-ra-hwidth=0.0800&fov-dec-hwidth=0.0800&vmag-lim=26.5&two-pass=true&req-elem=false (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ssd-api.jpl.nasa.gov', port=443): Read timed out. (read timeout=45.0)\"))"
+      },
+      {
+        "http_status": 200,
+        "service": "MPC_MPChecker",
+        "mjd_utc": 55208.2944684824,
+        "obs_code": "T14",
+        "ra_deg": 29.545435576871157,
+        "dec_deg": 16.819366708022617,
+        "radius_arcmin": 6.0,
+        "n_matches": 3,
+        "matches": [
+          {
+            "object": "(226753) 2004 RA46",
+            "ra_str": "01 58 01.5",
+            "dec_str": "+16 46 37",
+            "vmag": "21.4",
+            "offset_arcmin": "2.2W   2.5S",
+            "sep_arcsec": 199.80990966416056,
+            "raw_line": "(226753) 2004 RA46       01 58 01.5 +16 46 37  21.4   2.2W   2.5S    28+     8+   15o  None needed at this time."
+          },
+          {
+            "object": "(315910) 2008 RH64",
+            "ra_str": "01 57 50.9",
+            "dec_str": "+16 47 15",
+            "vmag": "21.5",
+            "offset_arcmin": "4.8W   1.9S",
+            "sep_arcsec": 309.7418279793674,
+            "raw_line": "(315910) 2008 RH64       01 57 50.9 +16 47 15  21.5   4.8W   1.9S     6+     2+   15o  None needed at this time."
+          },
+          {
+            "object": "(638742) 2016 DH3",
+            "ra_str": "01 58 31.7",
+            "dec_str": "+16 47 28",
+            "vmag": "22.3",
+            "offset_arcmin": "5.0E   1.7S",
+            "sep_arcsec": 316.8659022362615,
+            "raw_line": "(638742) 2016 DH3        01 58 31.7 +16 47 28  22.3   5.0E   1.7S    19+     3+   15o  None needed at this time."
+          }
+        ]
+      },
+      {
+        "http_status": 200,
+        "service": "IMCCE_SkyBoT",
+        "mjd_utc": 55184.261748127035,
+        "n_matches": 3,
+        "matches": [
+          {
+            "object": "2020 UA50",
+            "class": "MB>Inner",
+            "vmag": "22.8",
+            "sep_arcsec": 111.991,
+            "raw_line": "- | 2020 UA50 | 01 58 35.0307 | +16 51 36.986 | MB>Inner | 22.8 | 0.853 | 111.991 | -2.9125 | -4.160 | 2.01151616314 | 2.70939830421"
+          },
+          {
+            "object": "667133 2011 BJ121",
+            "class": "MB>Outer",
+            "vmag": "20.8",
+            "sep_arcsec": 125.403,
+            "raw_line": "667133 | 2011 BJ121 | 01 58 43.3005 | +16 54 56.000 | MB>Outer | 20.8 | 0.314 | 125.403 | 4.2194 | -4.402 | 1.96300839441 | 2.66355813494"
+          },
+          {
+            "object": "535249 2014 YW54",
+            "class": "MB>Middle",
+            "vmag": "21.5",
+            "sep_arcsec": 286.373,
+            "raw_line": "535249 | 2014 YW54 | 01 58 20.6391 | +16 53 30.108 | MB>Middle | 21.5 | 0.237 | 286.373 | 0.4997 | -0.003 | 1.86466098220 | 2.56892681433"
+          }
+        ]
+      },
+      {
+        "service": "JPL_sb_ident",
+        "error": "HTTPSConnectionPool(host='ssd-api.jpl.nasa.gov', port=443): Max retries exceeded with url: /sb_ident.api?mpc-code=T14&obs-time=2009-12-19_06%3A16%3A55&fov-ra-center=01-58-40.46&fov-dec-center=%2B16-52-57.4&fov-ra-hwidth=0.0800&fov-dec-hwidth=0.0800&vmag-lim=26.5&two-pass=true&req-elem=false (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ssd-api.jpl.nasa.gov', port=443): Read timed out. (read timeout=45.0)\"))"
+      },
+      {
+        "http_status": 200,
+        "service": "MPC_MPChecker",
+        "mjd_utc": 55184.261748127035,
+        "obs_code": "T14",
+        "ra_deg": 29.668584524351445,
+        "dec_deg": 16.882613091327364,
+        "radius_arcmin": 6.0,
+        "n_matches": 4,
+        "matches": [
+          {
+            "object": "(846954) 2020 UA50",
+            "ra_str": "01 58 35.0",
+            "dec_str": "+16 51 37",
+            "vmag": "23.0",
+            "offset_arcmin": "1.3W   1.3S",
+            "sep_arcsec": 110.30865786510142,
+            "raw_line": "(846954) 2020 UA50       01 58 35.0 +16 51 37  23.0   1.3W   1.3S     3-     4-    8o  None needed at this time."
+          },
+          {
+            "object": "(667133) 2011 BJ121",
+            "ra_str": "01 58 43.3",
+            "dec_str": "+16 54 56",
+            "vmag": "20.9",
+            "offset_arcmin": "0.7E   2.0N",
+            "sep_arcsec": 127.13772060250254,
+            "raw_line": "(667133) 2011 BJ121      01 58 43.3 +16 54 56  20.9   0.7E   2.0N     3+     4-   16o  None needed at this time."
+          },
+          {
+            "object": "(535249) 2014 YW54",
+            "ra_str": "01 58 20.7",
+            "dec_str": "+16 53 30",
+            "vmag": "21.6",
+            "offset_arcmin": "4.7W   0.5N",
+            "sep_arcsec": 283.5912551543154,
+            "raw_line": "(535249) 2014 YW54       01 58 20.7 +16 53 30  21.6   4.7W   0.5N     0-     0+   15o  None needed at this time."
+          },
+          {
+            "object": "2013 TG260",
+            "ra_str": "01 58 36.2",
+            "dec_str": "+16 48 00",
+            "vmag": "23.4",
+            "offset_arcmin": "1.0W   5.0S",
+            "sep_arcsec": 305.9411708155671,
+            "raw_line": "2013 TG260      01 58 36.2 +16 48 00  23.4   1.0W   5.0S     7-     5+    4d  Leave for survey recovery."
+          }
+        ]
+      },
+      {
+        "http_status": 200,
+        "service": "IMCCE_SkyBoT",
+        "mjd_utc": 55204.27645068657,
+        "n_matches": 5,
+        "matches": [
+          {
+            "object": "134133 2005 AP13",
+            "class": "MB>Outer",
+            "vmag": "20.3",
+            "sep_arcsec": 108.14,
+            "raw_line": "134133 | 2005 AP13 | 01 58 5.7374 | +16 50 17.159 | MB>Outer | 20.3 | 0.090 | 108.140 | 20.6826 | 5.965 | 2.22285127647 | 2.66106973374"
+          },
+          {
+            "object": "2011 KY50",
+            "class": "Hungaria",
+            "vmag": "22.2",
+            "sep_arcsec": 126.318,
+            "raw_line": "- | 2011 KY50 | 01 58 5.1014 | +16 50 38.462 | Hungaria | 22.2 | 1.258 | 126.318 | 36.8574 | -13.441 | 1.53279891728 | 2.03112512000"
+          },
+          {
+            "object": "695941 2016 CY105",
+            "class": "MB>Outer",
+            "vmag": "22.0",
+            "sep_arcsec": 198.514,
+            "raw_line": "695941 | 2016 CY105 | 01 58 22.9636 | +16 51 42.809 | MB>Outer | 22.0 | 0.134 | 198.514 | 22.6395 | -1.350 | 2.26247986468 | 2.69914670231"
+          },
+          {
+            "object": "831631 2009 UR128",
+            "class": "MB>Middle",
+            "vmag": "21.5",
+            "sep_arcsec": 260.331,
+            "raw_line": "831631 | 2009 UR128 | 01 58 7.6805 | +16 45 21.136 | MB>Middle | 21.5 | 0.363 | 260.331 | 34.7812 | 1.008 | 1.72175324805 | 2.19978869275"
+          },
+          {
+            "object": "2025 FP15",
+            "class": "MB>Inner",
+            "vmag": "23.8",
+            "sep_arcsec": 265.312,
+            "raw_line": "- | 2025 FP15 | 01 58 27.6027 | +16 46 57.451 | MB>Inner | 23.8 | 13.351 | 265.312 | 16.1147 | 5.601 | 1.97383548878 | 2.43084746542"
+          }
+        ]
+      },
+      {
+        "service": "JPL_sb_ident",
+        "error": "HTTPSConnectionPool(host='ssd-api.jpl.nasa.gov', port=443): Max retries exceeded with url: /sb_ident.api?mpc-code=T14&obs-time=2010-01-08_06%3A38%3A05&fov-ra-center=01-58-12.57&fov-dec-center=%2B16-49-31.8&fov-ra-hwidth=0.0800&fov-dec-hwidth=0.0800&vmag-lim=26.5&two-pass=true&req-elem=false (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ssd-api.jpl.nasa.gov', port=443): Read timed out. (read timeout=45.0)\"))"
+      },
+      {
+        "http_status": 200,
+        "service": "MPC_MPChecker",
+        "mjd_utc": 55204.27645068657,
+        "obs_code": "T14",
+        "ra_deg": 29.552395008133153,
+        "dec_deg": 16.825500413572808,
+        "radius_arcmin": 6.0,
+        "n_matches": 6,
+        "matches": [
+          {
+            "object": "(134133) 2005 AP13",
+            "ra_str": "01 58 05.7",
+            "dec_str": "+16 50 17",
+            "vmag": "20.4",
+            "offset_arcmin": "1.6W   0.8N",
+            "sep_arcsec": 107.33126291998991,
+            "raw_line": "(134133) 2005 AP13       01 58 05.7 +16 50 17  20.4   1.6W   0.8N    19+     5+   18o  None needed at this time."
+          },
+          {
+            "object": "(855840) 2011 KY50",
+            "ra_str": "01 58 05.1",
+            "dec_str": "+16 50 37",
+            "vmag": "22.4",
+            "offset_arcmin": "1.8W   1.1N",
+            "sep_arcsec": 126.5701386583739,
+            "raw_line": "(855840) 2011 KY50       01 58 05.1 +16 50 37  22.4   1.8W   1.1N    35+    13-    9o  None needed at this time."
+          },
+          {
+            "object": "(695941) 2016 CY105",
+            "ra_str": "01 58 23.0",
+            "dec_str": "+16 51 42",
+            "vmag": "22.0",
+            "offset_arcmin": "2.5E   2.2N",
+            "sep_arcsec": 199.80990966416056,
+            "raw_line": "(695941) 2016 CY105      01 58 23.0 +16 51 42  22.0   2.5E   2.2N    21+     1-   14o  None needed at this time."
+          },
+          {
+            "object": "(831631) 2009 UR128",
+            "ra_str": "01 58 07.7",
+            "dec_str": "+16 45 21",
+            "vmag": "21.6",
+            "offset_arcmin": "1.2W   4.2S",
+            "sep_arcsec": 262.08395601409865,
+            "raw_line": "(831631) 2009 UR128      01 58 07.7 +16 45 21  21.6   1.2W   4.2S    33+     0+    9o  None needed at this time."
+          },
+          {
+            "object": "2025 FP15",
+            "ra_str": "01 58 27.6",
+            "dec_str": "+16 46 58",
+            "vmag": "24.0",
+            "offset_arcmin": "3.6E   2.6S",
+            "sep_arcsec": 266.4432397340942,
+            "raw_line": "2025 FP15       01 58 27.6 +16 46 58  24.0   3.6E   2.6S    15+     5+    3o  Desirable between 2026 Dec. 17-2027 Jan. 16.  ( 75.4,-09.6,25.1)"
+          },
+          {
+            "object": "2025 UV147",
+            "ra_str": "01 58 26.6",
+            "dec_str": "+16 46 04",
+            "vmag": "23.5",
+            "offset_arcmin": "3.3E   3.5S",
+            "sep_arcsec": 288.6243232993366,
+            "raw_line": "2025 UV147      01 58 26.6 +16 46 04  23.5   3.3E   3.5S    11+     5+    3o  Desirable between 2026 Dec. 17-2027 Jan. 16.  (160.8,+36.0,22.5)"
+          }
+        ]
+      }
+    ]
+  },
+  "itf": {
+    "available": true,
+    "n_itf_lines_scanned": 8930011,
+    "n_discovery_overlaps": 0,
+    "n_orbit_matches": 0,
+    "discovery_overlaps": [],
+    "orbit_matches": [],
+    "zero_prior_itf": true
+  },
+  "local_30m": []
+}
