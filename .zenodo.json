@@ -1,0 +1,28 @@
+{
+  "title": "Archival Astronomy Discoveries: Gaia DR4 Dust Occultations, Outer Solar System TNOs, and Stellar Multiples (Dec 2026 Release)",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Skarada, Lance"
+    }
+  ],
+  "description": "Open, reproducible archival verification dossiers, calibrated photometry, multi-telescope control checks, and analysis artifacts for eleven vetted archival discoveries mined from public ESA Gaia DR4, NASA NEOWISE-R, NOIRLab CTIO Blanco 4m DECam, CFHT/CADC MegaPrime, NASA TESS, SkyMapper DR4, Palomar ZTF, Pan-STARRS1, and ESO VLT/UVES datasets. This release highlights three newly vetted Gaia DR4 dust-occultation systems: (1) Gaia DR4 6847340813826419200 — an ongoing >=6.46-year (2,359 d, Apr 2019 through Sep 26, 2025), 3.37-mag optical dust dimming locked across Gaia DR4, SkyMapper DR4, ZTF, and 16 unsaturated CTIO 4m DECam epochs (still dimmed and varying at r = 16.98 -> 17.18 AB in Sep 2025) paired with a persistent +17.0% 4.6 um NEOWISE-R brightening (7.9 sigma above 5 matched controls) on an isolated high-latitude thick-disk/halo subgiant; (2) Gaia DR4 6066500366279445504 — a 229-day double-dipped optical occultation (deltaG_max = 3.69 mag single-pt, >=1.98 mag multi-pt across 8 scans) paired with a simultaneous transient 4.6 um NEOWISE-R hot-dust brightening (-0.531 mag, p = 1.3e-7) and 3.4 um dimming (+0.206 mag) that cleared completely in <198 d on a P_rot = 2.9341 d solar-type star (d = 1.29 +/- 0.05 kpc); and (3) Gaia DR4 509631855763639808 — an uncatalogued Herbig Ae UXor disk eclipser with a 259-day 2018-2019 double-dip and 2023 recurrence (delta_t ~ 5.1 yr). Also includes six outer Solar System trans-Neptunian objects submitted to the Minor Planet Center (LSDD002-LSDD007), hierarchical triple TIC 175605295, and transiting brown dwarf candidate TIC 339573920 b. Independent personal research project (no institutional affiliation).",
+  "keywords": [
+    "astronomy",
+    "Gaia DR4",
+    "NEOWISE-R",
+    "DECam",
+    "dust occultation",
+    "circumstellar dust",
+    "trans-Neptunian objects",
+    "archival data mining"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://lskarada.github.io/astronomy-discoveries/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
