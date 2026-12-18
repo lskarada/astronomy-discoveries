@@ -1,0 +1,44 @@
+{
+  "slug": "gaia-dr4-6066500366279445504",
+  "checked_utc": "2026-12-18T04:15:43.706544+00:00",
+  "verdict": "UNREPORTED_OCCULTATION_AND_W2_EXCESS_PRIOR_DR3_ROT_IMPORT",
+  "checks": {
+    "simbad_15as": {
+      "hits": 0
+    },
+    "tns_60as": {
+      "ok": true,
+      "status": 200,
+      "n": 0,
+      "rows": []
+    },
+    "tns_pos_ctrl_AT2023adsy": {
+      "ok": true,
+      "status": 200,
+      "n": 1,
+      "rows": [
+        "\"152771\",\"AT 2023adsy\",\"03:32:32.365\",\"-27:49:15.24\",\"\",\"\",\"JADES-GS+53.13485-27.82088\",\"2.91\",\"JADES\",\"JADES\",\"\",\"JADES\",\"\",\"JWST - NIRCam\",\"\",\"1\",\"1\",\"\",\"28.98\",\"F200W-JWST\",\"2023-09-28 00:00:00.000\",\"JADES_bot\",\"\",\"\",\"2024TNSTR1820....1D\",\"\",\"\",\"\""
+      ]
+    },
+    "esa_gaiadr4_science_alerts": {
+      "ok": true,
+      "total_rows": 10856,
+      "hits": 0,
+      "pos_ctrl_Gaia17bpp": "RECOVERED"
+    },
+    "esa_gaiadr3_science_alerts": {
+      "ok": true,
+      "hits": 0
+    },
+    "asassn_var": {
+      "hits": 0
+    },
+    "aavso_vsx": {
+      "oid": 5075886,
+      "prior_type": "ROT",
+      "prior_period_d": 2.90828,
+      "prior_range_g": "16.32-17.48",
+      "note": "Automated Gaia DR3 vari_rotation_modulation import that clipped the 2017 eclipse onset into outliers_time and missed both the 229-d occultation and the NEOWISE W2 excess."
+    }
+  }
+}

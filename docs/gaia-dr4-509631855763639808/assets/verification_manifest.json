@@ -1,0 +1,32 @@
+{
+  "slug": "gaia-dr4-509631855763639808",
+  "generated_utc": "2026-12-18T04:15:43.706544+00:00",
+  "author": "Lance Skarada <lance.skarada@gmail.com>",
+  "files": [
+    {
+      "path": "DISCOVERY.md",
+      "bytes": 2008,
+      "sha256": "38c4d9987dad08f7f89f4951d89750db4d6c432f7eea3de79abdfac0a4dc2071"
+    },
+    {
+      "path": "figures/certified_03_DR4_509631855763639808.png",
+      "bytes": 296942,
+      "sha256": "4370ea2bdf8e4e47b8876714ede92aed6fe9e540e0b6aed4d461a3b618fa2f00"
+    },
+    {
+      "path": "gate0_scoop.json",
+      "bytes": 623,
+      "sha256": "1c7ee906c503472393b1b0f2fedc8da3e5a1e5b1bddf6442570fc43d09af8ca6"
+    },
+    {
+      "path": "results/gaia_ztf_summary.json",
+      "bytes": 977,
+      "sha256": "9d21fa50376c4acb72b5748279bb7360a8fa9495a7d5b0987e1e979560dedfd9"
+    },
+    {
+      "path": "spec.json",
+      "bytes": 977,
+      "sha256": "9d21fa50376c4acb72b5748279bb7360a8fa9495a7d5b0987e1e979560dedfd9"
+    }
+  ]
+}

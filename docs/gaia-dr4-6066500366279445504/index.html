@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaia DR4 6066500366279445504 — 229-Day Dust Occultation &amp; 4.6 μm Hot-Dust Excess — Archival Note</title>
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --ink: #191d24;
+    --muted: #58606d;
+    --border: #e3ddd0;
+    --accent: #1e3a5f;
+    --warm: #9a4a12;
+    --ok-bg: #edf7f1;
+    --ok-ink: #175c38;
+    --warn-bg: #fdf5e6;
+    --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 860px; }
+  .status-box { background: var(--ok-bg); border: 1px solid #bfe3cd; border-left: 4px solid #175c38; border-radius: 6px; padding: 0.95rem 1.15rem; margin-bottom: 1.1rem; font-size: 0.92rem; }
+  .status-box strong { color: var(--ok-ink); }
+  .caveat-box { background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309; border-radius: 6px; padding: 0.9rem 1.15rem; margin-bottom: 1.6rem; font-size: 0.91rem; }
+  .caveat-box strong { color: var(--warn-ink); }
+  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem; }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem; }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.04rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+  .viewer { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.15rem; margin-bottom: 2.2rem; }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.84em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  pre { background: #171b22; color: #e6edf3; padding: 0.95rem 1.1rem; border-radius: 7px; overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 0.84rem; margin-bottom: 1.25rem; }
+  th, td { text-align: left; padding: 0.58rem 0.72rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+  .cite-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>gaia-dr4-6066500366279445504</code></div>
+
+  <div class="badges">
+    <span class="badge b-ok">Gaia DR4 + NASA NEOWISE-R</span>
+    <span class="badge b-neutral">d = 1.29 ± 0.05 kpc · P_rot = 2.934 d</span>
+    <span class="badge b-warn">VSX OID 5075886 Revision Pending</span>
+    <span class="badge b-neutral">Externally Unrefereed</span>
+  </div>
+
+  <h1>Gaia DR4 6066500366279445504 — 229-Day Dust Occultation &amp; Transient 4.6 μm Hot-Dust Excess</h1>
+  <p class="lede">Full-sky Gaia DR4 discovery of a <strong>229-day double-dipped optical dust occultation</strong> (<code>ΔG_max = 3.69 mag</code> single-pt; <code>≥ 1.98 mag</code> multi-pt across 8 scans) paired with a <strong>simultaneous transient 4.6 μm NEOWISE-R hot-dust brightening</strong> (<code>ΔW2 = −0.531 mag</code>, <code>p = 1.3×10⁻⁷</code>) on a bare-photosphere, rapidly rotating (<code>P_rot = 2.9341 d</code>) solar-type star at <code>d = 1.29 ± 0.05 kpc</code>. Both optical and mid-IR cleared completely in <code>&lt; 198 d</code>.</p>
+
+  <div class="status-box"><strong>Multi-Telescope Lock &amp; Fail-Closed Scoop Clearance:</strong> Confirmed across <strong>ESA Gaia DR4</strong> (<code>162</code> clean transits, <code>0</code> rejected), <strong>NASA NEOWISE-R</strong> (<code>285</code> gold frames / <code>22</code> visits, <code>353/353 moon=00</code>, <code>cc=0000</code>; anomalies exclusively during the 2017 eclipse), <strong>3 flat matched NEOWISE controls</strong> (<code>≤ 0.03 mag</code>), and <strong>SkyMapper DR4</strong> (<code>35</code> flat baseline epochs). Cleared with <code>0</code> hits in <code>TNS (60″)</code>, <code>ESA gaiadr4.science_alerts</code>, <code>SIMBAD</code>, and <code>ASAS-SN</code>.</div>
+  <div class="caveat-box"><strong>Physical Framing &amp; Caveats:</strong> Simultaneous <code>4.6 μm</code> thermal brightening (<code>T_dust ≈ 600–1100 K</code>, <code>r ≈ 0.05–0.10 AU</code>) and <code>&lt; 198 d</code> clearing point to an <strong>inner-system hot-dust infall or planetesimal-disruption event</strong> (not a cold outer ring/disk transit). Deepest optical point (<code>G = 20.10</code>) is a single transit without simultaneous BP/RP; multi-transit + reddening (<code>Δ(BP-RP) = +0.92 mag</code>) is confirmed at <code>ΔG = 1.98 mag</code>. Separating a <code>~10–50 Myr</code> young star from a synchronized <code>2.93 d</code> RS CVn close binary awaits an optical Li I / RV spectrum.</div>
+
+  <div class="metrics">
+    <div class="metric"><div class="label">Optical Dimming (2017)</div><div class="val">ΔG = 3.69m / 1.98m</div><div class="note">229.3 d · 8 scans · Δ(BP-RP) = +0.92m</div></div>
+    <div class="metric"><div class="label">NEOWISE W2 (4.6 μm)</div><div class="val">-0.531m (p = 1.3e-7)</div><div class="note">Jul 2017 coadd (-0.572m med) · &lt;198 d clear</div></div>
+    <div class="metric"><div class="label">NEOWISE W1 (3.4 μm)</div><div class="val">+0.206m (p = 9.4e-7)</div><div class="note">Jan 2017 dip + Jul 2017 17-hr evolution</div></div>
+    <div class="metric"><div class="label">Host Star (Gaia DR4)</div><div class="val">5643 K · 1.29 ± 0.05 kpc</div><div class="note">P_rot = 2.9341 d · RUWE = 0.990</div></div>
+    <div class="metric"><div class="label">Outer 12 μm Excess</div><div class="val">W2 − W3 = +1.46 (5.2σ)</div><div class="note">Quiescent W1 − W2 = -0.04 to -0.08</div></div>
+    <div class="metric"><div class="label">Controls &amp; Prior Art</div><div class="val">3 Controls ≤ 0.03m</div><div class="note">TNS=0 · ESA GSA=0 · VSX DR3 ROT only</div></div>
+  </div>
+
+  <div class="viewer">
+    <div class="fig-stage">
+      <img src="./assets/certified_01_DR4_6066500366279445504.png" alt="Gaia DR4 6066500366279445504 four-panel optical and NEOWISE-R verification figure">
+      <div class="fig-cap">Four-panel verification of <code>Gaia DR4 6066500366279445504</code>: (A) 2014–2021 Gaia DR4 + SkyMapper DR4 optical light curve; (B) zoom on the 229-day double-dipped 2017 occultation; (C) 10-year strict-gold NEOWISE-R W1/W2 linear-flux coadds vs 3 flat field controls; (D) optical color-magnitude dust reddening track.</div>
+    </div>
+  </div>
+
+  <h2>NEOWISE-R Mid-IR Verification (285 Strict-Gold Frames, 22 Visits)</h2>
+  <table>
+    <thead><tr><th>Visit Window (MJD)</th><th>Gold Frames</th><th>W1 (3.4 μm)</th><th>W2 (4.6 μm)</th><th>W1 − W2</th><th>Controls &amp; Significance</th></tr></thead>
+    <tbody>
+      <tr><td>2014–2016 (6 visits) + 2018–2024 (14 visits)</td><td><code>263</code></td><td><code>13.352</code></td><td><code>13.390</code></td><td><code>-0.038</code></td><td>Flat bare photosphere; cleared in &lt;198 d</td></tr>
+      <tr><td><strong>Feb 2, 2017 (<code>57785.7–57786.8</code>)</strong></td><td><code>10</code></td><td><strong><code>13.558 (+0.206)</code></strong></td><td><strong><code>13.099 (-0.291)</code></strong></td><td><strong><code>+0.459</code></strong></td><td>8.8 d post-min; W1 Welch <code>p = 9.4×10⁻⁷</code>; 3 controls ≤0.011m</td></tr>
+      <tr><td><strong>Jul 17, 2017 (<code>57951.3–57952.5</code>)</strong></td><td><code>12</code></td><td><strong><code>13.323 (13.03→13.91)</code></strong></td><td><strong><code>12.859 (-0.531)</code></strong></td><td><strong><code>+0.464</code></strong></td><td>11 hr post-2nd-min; W2 MW <code>p = 1.3×10⁻⁷</code>; 3 controls ≤0.031m</td></tr>
+    </tbody>
+  </table>
+  <h2>Artifact Kill-Gates &amp; Open Follow-Up</h2>
+  <ul>
+    <li><strong>Neighbor &amp; Field-Control Tests:</strong> Both Gaia neighbors within <code>5″</code> (<code>3.23″ G=18.56</code>, <code>166</code> DR4 transits, <code>MAD=0.014</code>; <code>3.70″ G=20.67</code>, <code>79</code> transits, <code>MAD=0.051</code>) are completely constant across 2014–2020. Three matched nearby NEOWISE controls (including <code>J131402.54-561726.1</code> at <code>32.8″</code>) remained flat to <code>≤ 0.031 mag</code> (<code>≤ 0.08 mag</code> on late-July <code>qf=5</code> frames).</li>
+    <li><strong>Prior-Art Audit:</strong> Fail-closed <code>TNS 60″ = 0</code> (<code>HTTP 200</code>), official ESA <code>gaiadr4.science_alerts</code> (<code>10,856</code> rows) &amp; <code>gaiadr3.science_alerts = 0</code> (<code>Gaia17bpp</code> positive control recovered), <code>SIMBAD = 0</code>, <code>ASAS-SN = 0</code>. Existing AAVSO VSX <code>OID 5075886</code> is an automated DR3 <code>ROT</code> import (<code>P = 2.908 d</code>) that clipped the dip onset into <code>outliers_time</code>.</li>
+    <li><strong>Recommended Follow-Up:</strong> A single optical spectrum (<code>R ≳ 5000</code>) for Li I <code>6708 Å</code>, Hα, and multi-epoch RVs to distinguish a <code>~10–50 Myr</code> solar-type host from a synchronized RS CVn close binary.</li>
+  </ul>
+
+  <h2>Verification Artifacts &amp; Reproduction</h2>
+  <ul>
+    <li><strong>Repository Folder:</strong> <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/gaia-dr4-6066500366279445504"><code>github.com/lskarada/astronomy-discoveries/discoveries/gaia-dr4-6066500366279445504</code></a></li>
+    <li><strong>Full Verification Note (Markdown):</strong> <a href="./assets/DISCOVERY.md"><code>DISCOVERY.md</code></a></li>
+    <li><strong>NEOWISE Linear-Flux &amp; Control JSON:</strong> <a href="./assets/neowise_and_controls.json"><code>neowise_and_controls.json</code></a></li>
+    <li><strong>Fail-Closed Scoop Audit JSON:</strong> <a href="./assets/gate0_scoop.json"><code>gate0_scoop.json</code></a></li>
+    <li><strong>SHA-256 Artifact Manifest:</strong> <a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a></li>
+  </ul>
+  <pre>git clone https://github.com/lskarada/astronomy-discoveries.git
+cd astronomy-discoveries/discoveries/gaia-dr4-6066500366279445504
+shasum -a 256 DISCOVERY.md spec.json gate0_scoop.json figures/* results/*</pre>
+
+  <div class="cite-box"><strong>Provenance:</strong> Independent archival analysis by <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>; no institutional affiliation) using public ESA Gaia DR4, NASA NEOWISE-R/AllWISE, and SkyMapper DR4 archives.</div>
+</div>
+</body>
+</html>

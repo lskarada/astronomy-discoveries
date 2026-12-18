@@ -1,0 +1,181 @@
+{
+  "target_lin_stats": {
+    "n_pre": 10,
+    "n_post": 11,
+    "pre_w2_flux": 149.92,
+    "post_w2_flux": 175.37,
+    "pct_w2_flux_change": 17.0,
+    "pre_w2_mag": 14.064,
+    "post_w2_mag": 13.891,
+    "delta_w2_mag": -0.173,
+    "visit_flux_t": 5.62,
+    "visit_flux_p": 5.074e-05,
+    "visit_mw_p": 0.0002873,
+    "frame_flux_t": 4.69,
+    "frame_flux_p": 5.76e-06,
+    "pct_w1_flux_change": 1.6
+  },
+  "zp_exact": {
+    "pre_w2": 14.16,
+    "post_w2": 13.987,
+    "delta_w2": -0.173
+  },
+  "w2_certification": {
+    "target_delta_w2_mag": -0.173,
+    "target_pct_flux_change": 17.0,
+    "target_visit_welch_p": 5.074e-05,
+    "target_frame_welch_p": 5.76e-06,
+    "controls_delta_w2_list": [
+      -0.049,
+      0.004,
+      -0.011,
+      -0.015,
+      -0.003
+    ],
+    "controls_mean_delta_w2": -0.015,
+    "controls_std_delta_w2": 0.02,
+    "w2_step_certified_real": true
+  },
+  "controls": [
+    {
+      "desig": "J201844.95-260805.4",
+      "ra": 304.6873181,
+      "dec": -26.1348416,
+      "sep_as": 139.6,
+      "w1": 14.036,
+      "w2": 14.131,
+      "stats": {
+        "n_pre": 10,
+        "n_post": 11,
+        "pre_w2_flux": 160.88,
+        "post_w2_flux": 168.35,
+        "pct_w2_flux_change": 4.6,
+        "pre_w2_mag": 13.985,
+        "post_w2_mag": 13.936,
+        "delta_w2_mag": -0.049,
+        "visit_flux_t": 1.74,
+        "visit_flux_p": 0.0976,
+        "visit_mw_p": 0.1489,
+        "frame_flux_t": 1.5,
+        "frame_flux_p": 0.1352,
+        "pct_w1_flux_change": 1.1
+      }
+    },
+    {
+      "desig": "J201915.55-260819.3",
+      "ra": 304.81483,
+      "dec": -26.1386945,
+      "sep_as": 280.3,
+      "w1": 14.131,
+      "w2": 14.122,
+      "stats": {
+        "n_pre": 10,
+        "n_post": 11,
+        "pre_w2_flux": 141.94,
+        "post_w2_flux": 141.51,
+        "pct_w2_flux_change": -0.3,
+        "pre_w2_mag": 14.123,
+        "post_w2_mag": 14.128,
+        "delta_w2_mag": 0.004,
+        "visit_flux_t": -0.08,
+        "visit_flux_p": 0.9391,
+        "visit_mw_p": 0.9159,
+        "frame_flux_t": -0.23,
+        "frame_flux_p": 0.8145,
+        "pct_w1_flux_change": -0.3
+      }
+    },
+    {
+      "desig": "J201910.66-260832.1",
+      "ra": 304.7944197,
+      "dec": -26.1422622,
+      "sep_as": 213.5,
+      "w1": 14.264,
+      "w2": 14.241,
+      "stats": {
+        "n_pre": 10,
+        "n_post": 11,
+        "pre_w2_flux": 144.4,
+        "post_w2_flux": 146.06,
+        "pct_w2_flux_change": 1.1,
+        "pre_w2_mag": 14.104,
+        "post_w2_mag": 14.093,
+        "delta_w2_mag": -0.011,
+        "visit_flux_t": 0.31,
+        "visit_flux_p": 0.7567,
+        "visit_mw_p": 0.5974,
+        "frame_flux_t": 1.06,
+        "frame_flux_p": 0.2892,
+        "pct_w1_flux_change": -2.5
+      }
+    },
+    {
+      "desig": "J201917.76-260725.2",
+      "ra": 304.824013,
+      "dec": -26.1236823,
+      "sep_as": 319.3,
+      "w1": 14.012,
+      "w2": 14.106,
+      "stats": {
+        "n_pre": 10,
+        "n_post": 11,
+        "pre_w2_flux": 162.16,
+        "post_w2_flux": 164.78,
+        "pct_w2_flux_change": 1.6,
+        "pre_w2_mag": 13.976,
+        "post_w2_mag": 13.961,
+        "delta_w2_mag": -0.015,
+        "visit_flux_t": 0.64,
+        "visit_flux_p": 0.5337,
+        "visit_mw_p": 0.4597,
+        "frame_flux_t": 0.95,
+        "frame_flux_p": 0.3459,
+        "pct_w1_flux_change": 0.3
+      }
+    },
+    {
+      "desig": "J201914.46-260730.6",
+      "ra": 304.8102757,
+      "dec": -26.1251827,
+      "sep_as": 275.0,
+      "w1": 14.034,
+      "w2": 14.059,
+      "stats": {
+        "n_pre": 10,
+        "n_post": 11,
+        "pre_w2_flux": 161.8,
+        "post_w2_flux": 162.08,
+        "pct_w2_flux_change": 0.2,
+        "pre_w2_mag": 13.981,
+        "post_w2_mag": 13.978,
+        "delta_w2_mag": -0.003,
+        "visit_flux_t": 0.05,
+        "visit_flux_p": 0.9609,
+        "visit_mw_p": 0.9719,
+        "frame_flux_t": 0.44,
+        "frame_flux_p": 0.6641,
+        "pct_w1_flux_change": -1.3
+      }
+    }
+  ],
+  "decam_inventory": {
+    "ok": true,
+    "n_total": 27,
+    "by_year": {
+      "2019": 6,
+      "2021": 5,
+      "2022": 2,
+      "2023": 6,
+      "2024": 4,
+      "2025": 2,
+      "2026": 2
+    },
+    "latest": [
+      "2024-09-09",
+      "2025-09-10",
+      "2025-09-26",
+      "2026-12-05",
+      "2026-12-05"
+    ]
+  }
+}

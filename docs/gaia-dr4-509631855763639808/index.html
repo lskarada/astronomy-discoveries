@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaia DR4 509631855763639808 — Uncatalogued Herbig Ae UXor Disk Eclipser — Archival Note</title>
+<style>
+  :root {
+    --bg: #faf8f3;
+    --card: #ffffff;
+    --ink: #191d24;
+    --muted: #58606d;
+    --border: #e3ddd0;
+    --accent: #1e3a5f;
+    --warm: #9a4a12;
+    --ok-bg: #edf7f1;
+    --ok-ink: #175c38;
+    --warn-bg: #fdf5e6;
+    --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 860px; }
+  .status-box { background: var(--ok-bg); border: 1px solid #bfe3cd; border-left: 4px solid #175c38; border-radius: 6px; padding: 0.95rem 1.15rem; margin-bottom: 1.1rem; font-size: 0.92rem; }
+  .status-box strong { color: var(--ok-ink); }
+  .caveat-box { background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309; border-radius: 6px; padding: 0.9rem 1.15rem; margin-bottom: 1.6rem; font-size: 0.91rem; }
+  .caveat-box strong { color: var(--warn-ink); }
+  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem; }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem; }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.04rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+  .viewer { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.15rem; margin-bottom: 2.2rem; }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.84em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  pre { background: #171b22; color: #e6edf3; padding: 0.95rem 1.1rem; border-radius: 7px; overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 0.84rem; margin-bottom: 1.25rem; }
+  th, td { text-align: left; padding: 0.58rem 0.72rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+  .cite-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>gaia-dr4-509631855763639808</code></div>
+
+  <div class="badges">
+    <span class="badge b-ok">Gaia DR4 + Palomar ZTF</span>
+    <span class="badge b-neutral">Herbig Ae UXor · d ≈ 3.9–4.3 kpc</span>
+    <span class="badge b-warn">AAVSO VSX Submission Pending</span>
+    <span class="badge b-neutral">Externally Unrefereed</span>
+  </div>
+
+  <h1>Gaia DR4 509631855763639808 — Uncatalogued Herbig Ae UXor Disk Eclipser</h1>
+  <p class="lede">Uncatalogued Galactic-plane (<code>l = 129.39°, b = −2.12°</code>) Herbig Ae UXor eclipser (<code>Teff = 7927 K</code>, <code>W1 − W2 = +0.69</code>, <code>W2 − W3 = +2.34</code>) locked across <strong>Gaia DR4</strong> and <strong>ZTF</strong> during a <code>259-day</code> 2018–2019 double-dip plus a clean 2023 recurrence (<code>Δt ≈ 5.1 yr</code>).</p>
+
+  <div class="status-box"><strong>Two-Telescope Lock &amp; Fail-Closed Scoop Clearance:</strong> Locked across <code>190</code> clean Gaia DR4 transits and <code>420</code> clean <code>catflags=0</code> ZTF <code>zg/zr/zi</code> epochs. Cleared with <code>0</code> hits across <code>SIMBAD</code>, <code>AAVSO VSX</code>, <code>ASAS-SN</code>, <code>wis-tns.org (60″, HTTP 200)</code>, and official ESA <code>gaiadr4.science_alerts</code>.</div>
+  <div class="caveat-box"><strong>Calibrated Scope:</strong> NEOWISE-R displays persistent <code>~0.3 mag</code> Class II Herbig Ae inner-disk red noise rather than a standalone transient mid-IR burst, and only two dipping episodes (2018–2019 and 2023) have been observed so far—testing strict <code>~5.1 yr</code> periodicity awaits the ~late 2028 window.</div>
+
+  <div class="metrics">
+    <div class="metric"><div class="label">2018–19 Eclipse</div><div class="val">259 d Double-Dip</div><div class="note">Gaia ΔG = 0.93m · ZTF Δzg = 1.13m</div></div>
+    <div class="metric"><div class="label">2023 Recurrence</div><div class="val">Δt ≈ 5.1 yr</div><div class="note">ZTF zg/zi dips 0.39–0.45m · Next ~late 2028</div></div>
+    <div class="metric"><div class="label">Host Star</div><div class="val">Herbig Ae (7927 K)</div><div class="note">d ≈ 3.9–4.3 kpc · b = -2.12° · RUWE 1.00</div></div>
+    <div class="metric"><div class="label">Class II Disk SED</div><div class="val">W1-W2=+0.69 · W2-W3=+2.34</div><div class="note">Gray/UXor reddening Δ(BP-RP) = +0.17m</div></div>
+    <div class="metric"><div class="label">Archive Coverage</div><div class="val">190 Gaia + 420 ZTF</div><div class="note">0 rejected Gaia · catflags=0 ZTF</div></div>
+    <div class="metric"><div class="label">Prior Art</div><div class="val">0 Hits Across 5 Archives</div><div class="note">SIMBAD=0 · VSX=0 · ASAS-SN=0 · TNS/GSA=0</div></div>
+  </div>
+
+  <div class="viewer">
+    <div class="fig-stage">
+      <img src="./assets/certified_03_DR4_509631855763639808.png" alt="Gaia DR4 509631855763639808 four-panel Gaia, ZTF, and NEOWISE verification figure">
+      <div class="fig-cap">Four-panel verification of <code>Gaia DR4 509631855763639808</code>: (A) 2014–2025 Gaia DR4 + ZTF optical light curve showing the 2018–19 double-dip and 2023 recurrence; (B) zoom on the 259-day double-dip; (C) 10-year NEOWISE-R persistent Herbig Ae disk variability; (D) gray/large-grain UXor color-magnitude track.</div>
+    </div>
+  </div>
+
+  <h2>Multi-Survey Observations &amp; Physical Classification</h2>
+  <ul>
+    <li><strong>2018–2019 259-Day Double-Dip:</strong> Locked simultaneously across <strong>Gaia DR4</strong> (<code>34</code> dimmed points across <code>7</code> scans, <code>G = 16.53 → 17.45</code>) and <strong>ZTF</strong> (<code>420</code> clean <code>catflags=0</code> <code>zg/zr/zi</code> epochs, reaching <code>Δzg = 1.13 mag</code> and <code>Δzr = 1.01 mag</code>).</li>
+    <li><strong>2023 Recurrence:</strong> Independent ZTF <code>zg</code> (<code>19</code> pts, <code>Δzg = 0.39 mag</code>) and <code>zi</code> (<code>3</code> pts, <code>Δzi = 0.45 mag</code>) monitoring reveals a clean second fading <code>~5.1 years</code> later, predicting a potential next dip window around late 2028.</li>
+    <li><strong>Host Class:</strong> <code>Teff = 7927 K</code>, <code>b = -2.12°</code>, Class II AllWISE colors (<code>W1 − W2 = +0.69</code>, <code>W2 − W3 = +2.34</code>), gray/large-grain color track (<code>Δ(BP-RP) = +0.17 mag</code>), and persistent <code>~0.3 mag</code> NEOWISE inner-disk variability establish a classic Herbig Ae UXor system.</li>
+  </ul>
+
+  <h2>Verification Artifacts &amp; Reproduction</h2>
+  <ul>
+    <li><strong>Repository Folder:</strong> <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/gaia-dr4-509631855763639808"><code>github.com/lskarada/astronomy-discoveries/discoveries/gaia-dr4-509631855763639808</code></a></li>
+    <li><strong>Full Verification Note (Markdown):</strong> <a href="./assets/DISCOVERY.md"><code>DISCOVERY.md</code></a></li>
+    <li><strong>Summary Metadata JSON:</strong> <a href="./assets/gaia_ztf_summary.json"><code>gaia_ztf_summary.json</code></a></li>
+    <li><strong>Fail-Closed Scoop Audit JSON:</strong> <a href="./assets/gate0_scoop.json"><code>gate0_scoop.json</code></a></li>
+    <li><strong>SHA-256 Artifact Manifest:</strong> <a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a></li>
+  </ul>
+  <pre>git clone https://github.com/lskarada/astronomy-discoveries.git
+cd astronomy-discoveries/discoveries/gaia-dr4-509631855763639808
+shasum -a 256 DISCOVERY.md spec.json gate0_scoop.json figures/* results/*</pre>
+
+  <div class="cite-box"><strong>Provenance:</strong> Independent archival analysis by <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>; no institutional affiliation) using public ESA Gaia DR4, Palomar ZTF, and NASA NEOWISE-R/AllWISE archives.</div>
+</div>
+</body>
+</html>

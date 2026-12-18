@@ -1,0 +1,32 @@
+{
+  "slug": "gaia-dr4-509631855763639808",
+  "checked_utc": "2026-12-18T04:15:43.706544+00:00",
+  "verdict": "UNCATALOGUED_HERBIG_AE_UXOR_FAIL_CLOSED_CLEAR",
+  "checks": {
+    "simbad_15as": {
+      "hits": 0
+    },
+    "aavso_vsx": {
+      "hits": 0
+    },
+    "asassn_var": {
+      "hits": 0
+    },
+    "tns_60as": {
+      "ok": true,
+      "status": 200,
+      "n": 0,
+      "rows": []
+    },
+    "esa_gaiadr4_science_alerts": {
+      "ok": true,
+      "total_rows": 10856,
+      "hits": 0,
+      "pos_ctrl_Gaia17bpp": "RECOVERED"
+    },
+    "esa_gaiadr3_science_alerts": {
+      "ok": true,
+      "hits": 0
+    }
+  }
+}

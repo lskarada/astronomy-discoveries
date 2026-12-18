@@ -1,0 +1,47 @@
+{
+  "slug": "gaia-dr4-6847340813826419200",
+  "discovery_type": "dust_occultation",
+  "claim_scope": "ARCHIVAL_VERIFIED_ONGOING_6_5YR_DIMMING_AND_PERSISTENT_W2_BRIGHTENING",
+  "target": {
+    "name": "Gaia DR4 6847340813826419200",
+    "gaia_source_id": 6847340813826419200,
+    "twomass_id": "2MASS 20185485-2608470",
+    "allwise_id": "WISEA J201854.84-260847.1",
+    "ps1_objid": "76623047285534621",
+    "ra_j2000_deg": 304.728553,
+    "dec_j2000_deg": -26.146392,
+    "ra_j2017_5_deg": 304.728528,
+    "dec_j2017_5_deg": -26.146431,
+    "gal_l_deg": 16.88,
+    "gal_b_deg": -29.9,
+    "distance_kpc": 4.3,
+    "v_tan_kms": 187,
+    "teff_k": 5022,
+    "ruwe": 0.933,
+    "nearest_gaia_neighbor_arcsec": 8.61
+  },
+  "event_summary": {
+    "onset_mjd": 58585.8,
+    "latest_public_dimmed_mjd": 60945.0595,
+    "latest_public_dimmed_date": "2025-09-26",
+    "observed_dimmed_span_days": 2359.3,
+    "observed_dimmed_span_yr": 6.46,
+    "delta_g_max": 3.37,
+    "decam_clean_epochs": 16,
+    "decam_2021_27hr_z_drop_mag": 0.894,
+    "decam_2022_oct_r": 19.005,
+    "decam_2023_jun_r": 17.871,
+    "decam_2024_feb_r": 17.69,
+    "decam_2025_sep10_r": 16.98,
+    "decam_2025_sep26_r": 17.184,
+    "neowise_w2_flux_step_pct": 17.0,
+    "neowise_delta_w2_mag": -0.173,
+    "neowise_visit_welch_p": 5.074e-05,
+    "neowise_frame_welch_p": 5.76e-06,
+    "five_controls_delta_w2_mean_sd": [
+      -0.015,
+      0.02
+    ],
+    "sigma_above_controls": 7.9
+  }
+}

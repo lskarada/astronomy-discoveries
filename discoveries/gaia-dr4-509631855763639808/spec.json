@@ -1,0 +1,35 @@
+{
+  "slug": "gaia-dr4-509631855763639808",
+  "discovery_type": "dust_occultation",
+  "claim_scope": "ARCHIVAL_UNCATALOGUED_HERBIG_AE_UXOR_ECLIPSER",
+  "target": {
+    "name": "Gaia DR4 509631855763639808",
+    "gaia_source_id": 509631855763639808,
+    "allwise_id": "WISEA J014330.94+600542.7",
+    "ra_j2000_deg": 25.878778,
+    "dec_j2000_deg": 60.09533,
+    "ra_j2017_5_deg": 25.878766,
+    "dec_j2017_5_deg": 60.09533,
+    "gal_l_deg": 129.39,
+    "gal_b_deg": -2.12,
+    "distance_kpc": 4.3,
+    "teff_k": 7927,
+    "ruwe": 0.996,
+    "allwise_w1_minus_w2": 0.694,
+    "allwise_w2_minus_w3": 2.336
+  },
+  "event_summary": {
+    "dip_2018_2019_mjd": [
+      58328.24,
+      58587.12
+    ],
+    "duration_days": 258.9,
+    "delta_g_max": 0.925,
+    "ztf_2018_19_max_dip_zg": 1.127,
+    "ztf_2018_19_max_dip_zr": 1.011,
+    "ztf_2023_recurrence_zg": 0.389,
+    "ztf_2023_recurrence_zi": 0.451,
+    "approx_recurrence_yr": 5.1,
+    "next_predicted_window": "~late 2028"
+  }
+}
