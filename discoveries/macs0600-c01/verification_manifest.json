@@ -1,0 +1,42 @@
+{
+  "slug": "macs0600-c01",
+  "generated_utc": "2026-12-24T07:56:52.315325+00:00",
+  "author": "Lance Skarada <lance.skarada@gmail.com>",
+  "files": [
+    {
+      "path": "DISCOVERY.md",
+      "bytes": 9327,
+      "sha256": "e239c8dbcaa688f14dbcd3574a006cf57e57a0b14d4126fbc816c8d78b858e72"
+    },
+    {
+      "path": "figures/macs0600_c01_discovery_plate.png",
+      "bytes": 1062941,
+      "sha256": "01af65bde5d6bcb9cb5142aa052f9f18c5bd79d732593fabec24f08aab26591d"
+    },
+    {
+      "path": "figures/p1_macs0600_c01_forensic_closure.png",
+      "bytes": 532023,
+      "sha256": "5ba721aa1535fdc70f7e82754563e382f4afe10bbf5f4a043ff47c96b6c20621"
+    },
+    {
+      "path": "gate0_scoop.json",
+      "bytes": 3454,
+      "sha256": "d049057a901cfb3d1685db49abf329165657bc66ac13539f99ec4d15f137ed94"
+    },
+    {
+      "path": "results/p1_macs0600_forensic_closure.json",
+      "bytes": 40237,
+      "sha256": "61894be1b2c2f7ab0dc189273db5865f32ff5ed303733c918cd11787192a5eb3"
+    },
+    {
+      "path": "results/tns_at_report_macs0600_c01_api_ready.json",
+      "bytes": 7714,
+      "sha256": "632fbac4de3dd77bc1f8ff375b0737942e40486d329f926203da31cce4c54d30"
+    },
+    {
+      "path": "spec.json",
+      "bytes": 1361,
+      "sha256": "738f4bfc283248971d7bce559db91713495d32fd54ea98928a77e1bbe390120c"
+    }
+  ]
+}

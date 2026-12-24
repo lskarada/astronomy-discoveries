@@ -1,0 +1,42 @@
+{
+  "slug": "macs0600-c01",
+  "name": "MACS0600-C01",
+  "discovery_type": "extragalactic_transient_candidate",
+  "claim_scope": "ARCHIVAL_CANDIDATE_LENSED_SUPERNOVA_JWST_NIRCAM",
+  "credit_tier": "TIER-0",
+  "target": {
+    "name": "MACS0600-C01",
+    "cluster": "MACS J0600.1-2008 / RXC J0600.1-2007",
+    "ra_icrs_deg": 90.035729,
+    "dec_icrs_deg": -20.149158,
+    "pos_err_arcsec": 0.03,
+    "cluster_radius_arcsec": 48.1,
+    "cluster_theta_e_arcsec": "49.7 +/- 5.0 (z_s = 2, Furtak et al. 2024)"
+  },
+  "jwst_programs": [
+    "GO 1567",
+    "GO 4573",
+    "GO 6796",
+    "GO 6882 (VENUS)"
+  ],
+  "jwst_pis": [
+    "S. Fujimoto",
+    "D. Coe"
+  ],
+  "key_measurements": {
+    "last_nondet_utc": "2025-11-29",
+    "last_nondet_f200w_lim3_ab": 28.41,
+    "peak_utc": "2026-01-16",
+    "peak_f200w_ab": 25.07,
+    "peak_f200w_err": 0.04,
+    "peak_f200w_snr_emp": 61.1,
+    "peak_f090w_dropout_lim3_ab": 28.12,
+    "late_fade_utc": "2026-12-03",
+    "late_fade_f210m_sub_ab": 27.41,
+    "late_fade_f210m_sub_err": 0.18,
+    "late_fade_f210m_snr_emp": 6.17,
+    "late_fade_cal_dithers_ge5sig": "4/4 NRCB2 (9.11-12.11 sigma unsubtracted)",
+    "tentative_host_z_phot": "2.4-3.1 (empirical Balmer/4000A break; spectroscopic z open)"
+  },
+  "status": "Archival candidate; TNS registration staged; spectroscopic classification and lens model magnification open"
+}

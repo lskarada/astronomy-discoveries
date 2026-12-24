@@ -10,6 +10,9 @@
 
 ![Summary 4-Panel Discovery Figure](figures/fig1_rnaas_summary.png)
 
+
+> **Independent Confirmation Note (2026-12-23):** Ten days after this archival note was posted (2026-12-13), Thomas, Lendl & Ségransan (2026, `arXiv:2612.39110`) independently published `Gaia-15 B b` (`Gaia-BDASOI-00386` / `TIC 339573920 b`) with `M2 = 51.1 ± 3.1 M_Jup`, `R2 = 0.98 ± 0.06 R_Jup`, and `1.4 ± 0.4 Gyr` gyrochronology age (consistent with the values below), plus a single-transit sub-Saturn candidate on the wide binary primary `Gaia-15 A` (`TYC 903-367-1`).
+
 ---
 
 ## Key Joint Posterior Parameters (`48` walkers × `44,000` steps; `max Split-Rhat = 1.0074`, `min N/tau = 127.7`)

@@ -1,0 +1,136 @@
+{
+  "_README": "LOCAL READY-TO-SUBMIT TNS BULK API JSON — DO NOT SUBMIT AUTOMATICALLY. Verified against live https://www.wis-tns.org/api/values on 2026-12-18 UTC. Fixed key names (reporting_group_id, discovery_data_source_id) and mapped native JWST filters to live TNS numeric IDs (185=JWST-NIRCam, 209=MAST, 100=F200W-JWST, 101=F444W-JWST, 102=F115W-JWST, 103=F150W-JWST, 104=F277W-JWST, 105=F356W-JWST, 107=F410M-JWST, 109=F210M-JWST). F090W-JWST and F300M-JWST are absent from TNS's 135-filter table and are mapped to filter_value='0' (Other) with explicit filter names in comments. Replace <YOUR_TNS_GROUP_ID> with your TNS group numeric ID before API upload, OR use tns_web_form_copy_paste.md on https://www.wis-tns.org/node/add/at-report. Secondary candidate MACS0600-C03 is intentionally excluded.",
+  "at_report": {
+    "0": {
+      "ra": {
+        "value": "90.035729",
+        "error": "0.03",
+        "units": "arcsec"
+      },
+      "dec": {
+        "value": "-20.149158",
+        "error": "0.03",
+        "units": "arcsec"
+      },
+      "reporting_group_id": "<YOUR_TNS_GROUP_ID>",
+      "discovery_data_source_id": "209",
+      "reporter": "Lance Skarada (Independent)",
+      "discovery_datetime": "2026-01-16 21:04:28",
+      "at_type": "1",
+      "internal_name": "MACS0600-C01",
+      "remarks": "Archival discovery in public JWST/NIRCam imaging of bimodal galaxy cluster MACS J0600.1-2008 / RXC J0600.1-2007 (effective theta_E = 49.7 +/- 5.0 arcsec at z_s = 2, Furtak et al. 2024; JWST GO 1567, 4573, 6796, 6882; PIs S. Fujimoto & D. Coe). Detected across 7 NIRCam bands (F115W-F444W) on 2026-01-16 (earliest detection F410M at 21:04:28 UTC; peaking at F200W = 25.07 +/- 0.04 AB, 61.1 sigma empirical; F090W > 28.12 AB dropout on 2026-01-17 05:05 UTC) after strict non-detection 48.6 d earlier on 2025-11-29 in F150W-F444W (GO 6882 o024: F150W > 28.25, F200W > 28.41, F277W > 28.63, F356W > 28.71, F410M > 28.32, F444W > 28.48 AB; a 4.12 sigma [27.94 +/- 0.27 AB] o024 F115W residual shows monotonic 25.5-min decay across 4 _cal dithers [8.36 -> 6.04 -> 3.50 -> -0.61 sigma] with diffuse peak_px_snr 3.0-4.0, consistent with a persistence/background artifact). Confirmed fading +321.0 d later on 2026-12-03 (GO 6882 o062; cross-filter host-subtracted F210M - GO4573 F200W = 27.41 +/- 0.18 AB, 6.17 sigma empirical, with 4/4 unsubtracted NRCB2 _cal dithers at 9.11-12.11 sigma [~54% transient + ~46% static arc] verifying zero CR/detector artifact, subject to ~0.1-0.2 mag cross-filter host-color uncertainty; F300M vs deep GO 1567 F277W is > 28.31 AB [2.69 sigma; 3.02 sigma vs shallower o024]). Sits on a faint tangential arc 0.54 arcsec NE of an extended Balmer-break host knot (z_phot ~ 2.4-3.1) at 48.1 arcsec from cluster center; candidate gravitationally lensed high-z supernova.",
+      "non_detection": {
+        "obsdate": "2025-11-29 08:14:56",
+        "limiting_flux": "28.41",
+        "flux_units": "1",
+        "filter_value": "100",
+        "instrument_value": "185",
+        "comments": "F200W-JWST 3-sigma empirical correlated-noise upper limit in WCS-aligned difference image (jw06882-o024_t024_nircam_clear-f200w_i2d.fits minus jw04573-o001_t001_nircam_clear-f200w_i2d.fits); also strictly undetected in F150W (>28.25), F277W (>28.63), F356W (>28.71), F410M (>28.32), F444W (>28.48)."
+      },
+      "photometry": {
+        "photometry_group": {
+          "0": {
+            "obsdate": "2026-01-17 05:05:00",
+            "flux": "",
+            "flux_error": "",
+            "limiting_flux": "28.12",
+            "flux_units": "1",
+            "filter_value": "0",
+            "instrument_value": "185",
+            "comments": "Filter: F090W-JWST (mapped to TNS Other=0). 3-sigma empirical upper limit (jw06796-o010 visit 010002 [MJD 61057.20-61057.22] minus jw06882-o024; 0.77 sigma); F090W dropout."
+          },
+          "1": {
+            "obsdate": "2026-01-16 21:04:28",
+            "flux": "25.62",
+            "flux_error": "0.06",
+            "limiting_flux": "27.96",
+            "flux_units": "1",
+            "filter_value": "107",
+            "instrument_value": "185",
+            "comments": "F410M-JWST earliest detection timestamp; difference photometry vs GO 6882 o024 (25.9 sigma empirical)."
+          },
+          "2": {
+            "obsdate": "2026-01-16 21:45:30",
+            "flux": "26.71",
+            "flux_error": "0.10",
+            "limiting_flux": "28.22",
+            "flux_units": "1",
+            "filter_value": "102",
+            "instrument_value": "185",
+            "comments": "F115W-JWST difference photometry vs GO 1567 (12.1 sigma empirical); JDox ap-corr + empirical correlated-noise + 0.04m sys floor."
+          },
+          "3": {
+            "obsdate": "2026-01-16 21:45:30",
+            "flux": "25.71",
+            "flux_error": "0.05",
+            "limiting_flux": "28.33",
+            "flux_units": "1",
+            "filter_value": "101",
+            "instrument_value": "185",
+            "comments": "F444W-JWST difference photometry vs GO 1567 (33.5 sigma empirical)."
+          },
+          "4": {
+            "obsdate": "2026-01-16 22:23:23",
+            "flux": "25.70",
+            "flux_error": "0.05",
+            "limiting_flux": "28.49",
+            "flux_units": "1",
+            "filter_value": "103",
+            "instrument_value": "185",
+            "comments": "F150W-JWST difference photometry vs GO 1567 (39.1 sigma empirical)."
+          },
+          "5": {
+            "obsdate": "2026-01-16 22:23:23",
+            "flux": "25.52",
+            "flux_error": "0.04",
+            "limiting_flux": "28.84",
+            "flux_units": "1",
+            "filter_value": "105",
+            "instrument_value": "185",
+            "comments": "F356W-JWST difference photometry vs GO 1567 (64.1 sigma empirical)."
+          },
+          "6": {
+            "obsdate": "2026-01-16 22:58:22",
+            "flux": "25.07",
+            "flux_error": "0.04",
+            "limiting_flux": "28.34",
+            "flux_units": "1",
+            "filter_value": "100",
+            "instrument_value": "185",
+            "comments": "F200W-JWST peak flux band; difference photometry vs GO 4573 (61.1 sigma empirical)."
+          },
+          "7": {
+            "obsdate": "2026-01-16 22:58:22",
+            "flux": "25.18",
+            "flux_error": "0.04",
+            "limiting_flux": "28.38",
+            "flux_units": "1",
+            "filter_value": "104",
+            "instrument_value": "185",
+            "comments": "F277W-JWST difference photometry vs GO 1567 (57.3 sigma empirical)."
+          },
+          "8": {
+            "obsdate": "2026-12-03 22:33:27",
+            "flux": "27.41",
+            "flux_error": "0.18",
+            "limiting_flux": "28.19",
+            "flux_units": "1",
+            "filter_value": "109",
+            "instrument_value": "185",
+            "comments": "F210M-JWST late-time fade in GO 6882 o062; cross-filter host-subtracted vs GO 4573 F200W (6.17 sigma empirical; 4/4 unsubtracted NRCB2 _cal dithers [9.11-12.11 sigma, ~54% transient + ~46% static arc] confirming zero CR/artifact; ~0.1-0.2 mag cross-filter host-color systematic)."
+          },
+          "9": {
+            "obsdate": "2026-12-03 22:33:27",
+            "flux": "",
+            "flux_error": "",
+            "limiting_flux": "28.31",
+            "flux_units": "1",
+            "filter_value": "0",
+            "instrument_value": "185",
+            "comments": "Filter: F300M-JWST (mapped to TNS Other=0). 3-sigma empirical upper limit in GO 6882 o062 vs deep GO 1567 F277W (2.69 sigma; marginal 3.02 sigma vs shallower o024 F277W; 0/4 _cal dithers >= 5 sigma)."
+          }
+        }
+      }
+    }
+  }
+}

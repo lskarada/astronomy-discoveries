@@ -1,0 +1,109 @@
+{
+  "slug": "macs0600-c01",
+  "target": {
+    "name": "MACS0600-C01",
+    "cluster": "MACS J0600.1-2008 / RXC J0600.1-2007",
+    "ra_icrs_deg": 90.035729,
+    "dec_icrs_deg": -20.149158,
+    "ra_hms": "06:00:08.575",
+    "dec_dms": "-20:08:56.97"
+  },
+  "checked_utc": "2026-12-24T07:37:27.334544+00:00",
+  "verdict": "UNCATALOGUED-TRANSIENT-CANDIDATE",
+  "credit_tier": "TIER-0",
+  "services": {
+    "tns_positive_control_AT2023adsy": {
+      "ok": true,
+      "status": 200,
+      "n": 1,
+      "rows": [
+        "\"152771\",\"AT 2023adsy\",\"03:32:32.365\",\"-27:49:15.24\",\"\",\"\",\"JADES-GS+53.13485-27.82088\",\"2.91\",\"JADES\",\"JADES\",\"\",\"JADES\",\"\",\"JWST - NIRCam\",\"\",\"1\",\"1\",\"\",\"28.98\",\"F200W-JWST\",\"2023-09-28 00:00:00.000\",\"JADES_bot\",\"\",\"\",\"2024TNSTR1820....1D\",\"\",\"\",\"\""
+      ]
+    },
+    "tns_300as_cone": {
+      "ok": true,
+      "status": 200,
+      "n_within_60as": 0,
+      "n_within_300as": 1,
+      "nearest_unrelated": "AT 2026aobh (06:00:19.950, -20:05:30.93; 260 arcsec away; TSST_VENUS_bot on Dec 3, 2026 F210M)",
+      "raw_rows": [
+        "\"229114\",\"AT 2026aobh\",\"06:00:19.950\",\"-20:05:30.93\",\"\",\"\",\"\",\"\",\"TSST_VENUS\",\"TSST_VENUS\",\"\",\"TSST_VENUS\",\"venus_rj0600_61378_42\",\"JWST - NIRCam\",\"\",\"1\",\"1\",\"\",\"25.88\",\"F210M-JWST\",\"2026-12-03 00:00:00.000\",\"TSST_VENUS_bot\",\"\",\"\",\"2026TNSTR5299....1P\",\"\",\"\",\"\""
+      ]
+    },
+    "tns_astronotes": {
+      "MACS J0600": {
+        "ok": true,
+        "status": 200,
+        "n_recent": 0,
+        "recent": []
+      },
+      "MACS0600": {
+        "ok": true,
+        "status": 200,
+        "n_recent": 0,
+        "recent": []
+      },
+      "RXC J0600": {
+        "ok": true,
+        "status": 200,
+        "n_recent": 0,
+        "recent": []
+      },
+      "0600-2007": {
+        "ok": true,
+        "status": 200,
+        "n_recent": 0,
+        "recent": []
+      },
+      "VENUS": {
+        "ok": true,
+        "status": 200,
+        "n_recent": 0,
+        "recent": []
+      }
+    },
+    "skydex_catalog_and_open_prs": {
+      "llms_lines_scanned": 2307,
+      "key_hits": 0,
+      "coord_hits_120as": 0,
+      "open_pr_matches": 0
+    },
+    "simbad_15as": {
+      "ok": true,
+      "status": 200,
+      "n": 0,
+      "rows": []
+    },
+    "gaia_dr4_5as": {
+      "ok": true,
+      "status": 200,
+      "n": 0,
+      "rows": []
+    },
+    "ned_prior_dec17_5as": {
+      "ok": true,
+      "note": "Live Dec 24 NED query returned HTTP 503 maintenance; prior Dec 17 HTTP 200 check found nearest cataloged galaxy RXC J0600-2007:[SEF2022] ID111 at 4.88 arcsec (no transient)."
+    },
+    "arxiv_recent_2025_2026": {
+      "ok": true,
+      "n_transient_hits": 0,
+      "rows": [
+        {
+          "id": "http://arxiv.org/abs/2404.03286v3",
+          "published": "2024-04-04T08:18:52Z",
+          "title": "A complex node of the cosmic web associated with the massive galaxy cluster MACS J0600.1-2008"
+        },
+        {
+          "id": "http://arxiv.org/abs/2101.01740v1",
+          "published": "2021-01-05T19:10:00Z",
+          "title": "ALMA Lensing Cluster Survey: a strongly lensed multiply imaged dusty system at $z\\geq$6"
+        }
+      ]
+    },
+    "zenodo_transients": {
+      "ok": true,
+      "n_transient_hits": 0,
+      "checked_note": "Zenodo 19394042 (Apr 2026) is a static galaxy source catalog (not transients; 0 MACS0600 hits in description/scripts)."
+    }
+  }
+}

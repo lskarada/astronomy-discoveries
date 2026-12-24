@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACS0600-C01 — Candidate Gravitationally Lensed Supernova in JWST NIRCam — Archival Note</title>
+<style>
+  :root {
+    --bg: #faf8f3; --card: #ffffff; --ink: #191d24; --muted: #58606d; --border: #e3ddd0;
+    --accent: #1e3a5f; --warm: #9a4a12; --ok-bg: #edf7f1; --ok-ink: #175c38;
+    --warn-bg: #fdf5e6; --warn-ink: #8a4b08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.62; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4.5rem; }
+  .crumb { font-family: var(--mono); font-size: 0.82rem; margin-bottom: 1.25rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem; }
+  .badge { font-family: var(--mono); font-size: 0.74rem; padding: 0.22rem 0.6rem; border-radius: 4px; font-weight: 600; }
+  .b-warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid #f2d9a6; }
+  .b-ok { background: var(--ok-bg); color: var(--ok-ink); border: 1px solid #bfe3cd; }
+  .b-neutral { background: #f1f3f6; color: #364152; border: 1px solid #dce1e8; }
+  h1 { font-family: var(--serif); font-size: 2rem; margin: 0 0 0.45rem; line-height: 1.2; }
+  .lede { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.25rem; max-width: 860px; }
+  .status-box { background: var(--ok-bg); border: 1px solid #bfe3cd; border-left: 4px solid #175c38; border-radius: 6px; padding: 0.95rem 1.15rem; margin-bottom: 1.1rem; font-size: 0.92rem; }
+  .status-box strong { color: var(--ok-ink); }
+  .caveat-box { background: var(--warn-bg); border: 1px solid #eed29a; border-left: 4px solid #b45309; border-radius: 6px; padding: 0.9rem 1.15rem; margin-bottom: 1.6rem; font-size: 0.91rem; }
+  .caveat-box strong { color: var(--warn-ink); }
+  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 2rem; }
+  @media (max-width: 720px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem 1rem; }
+  .metric .label { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); }
+  .metric .val { font-family: var(--mono); font-size: 1.04rem; font-weight: 700; color: var(--ink); margin-top: 0.2rem; }
+  .metric .note { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+  .viewer { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.15rem; margin-bottom: 2.2rem; }
+  .fig-stage img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+  .fig-cap { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+  h2 { font-family: var(--serif); font-size: 1.38rem; margin: 2.1rem 0 0.7rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  code { font-family: var(--mono); font-size: 0.84em; background: #f1eee6; padding: 0.1rem 0.32rem; border-radius: 3px; }
+  pre { background: #171b22; color: #e6edf3; padding: 0.95rem 1.1rem; border-radius: 7px; overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 0.84rem; margin-bottom: 1.25rem; }
+  th, td { text-align: left; padding: 0.58rem 0.72rem; border-bottom: 1px solid var(--border); }
+  th { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; color: var(--muted); background: #f4f1e8; }
+  tr:last-child td { border-bottom: none; }
+  .cite-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.15rem; font-size: 0.88rem; margin-top: 1.5rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="../">← Archival Astronomy Catalogue</a> / <code>macs0600-c01</code></div>
+
+  <div class="badges">
+    <span class="badge b-ok">JWST/NIRCam · 5 Epochs (2023–2026)</span>
+    <span class="badge b-ok">7-Band Peak (61σ) + 321-d Fade</span>
+    <span class="badge b-warn">Candidate Lensed SN · TNS Staged</span>
+    <span class="badge b-neutral">Externally Unrefereed</span>
+  </div>
+
+  <h1>MACS0600-C01 — Candidate Gravitationally Lensed Supernova in MACS J0600.1-2008</h1>
+  <p class="lede">Difference imaging across five public <strong>JWST/NIRCam</strong> epochs (<code>GO 1567, 4573, 6796, 6882 / VENUS</code>; PIs S. Fujimoto &amp; D. Coe) reveals an uncatalogued extragalactic transient at <code>06:00:08.575, -20:08:56.97</code> on a faint tangential arc <code>48.1″</code> from the core of lensing cluster <code>MACS J0600.1-2008</code> (effective <code>θ_E = 49.7″ ± 5.0″</code> at <code>z_s = 2</code>). Undetected in Nov 2025 (<code>F200W &gt; 28.41 AB</code>), it rose within <code>≤ 48.6 d</code> to a bright 7-band peak on Jan 16, 2026 (<code>F200W = 25.07 ± 0.04 AB</code>, <code>61.1σ_emp</code>) with a clean <code>F090W &gt; 28.12 AB</code> dropout, and remained detected fading <code>+321.0 d</code> later on Dec 3, 2026 (<code>F210M = 27.41 ± 0.18 AB</code>, <code>4/4</code> clean <code>_cal</code> dithers).</p>
+
+  <div class="status-box"><strong>Live Prior-Art Closure (2026-12-24 UTC):</strong> Cleared with <code>0</code> hits at <code>MACS0600-C01</code> in live <strong>TNS</strong> (<code>300″</code> cone, HTTP 200; positive control <code>AT 2023adsy</code> recovered; the only TNS object within <code>300″</code> is the unrelated <code>TSST_VENUS_bot</code> report <code>AT 2026aobh</code> <code>260″</code> away on Dec 3, 2026), <code>0</code> matching TNS AstroNotes, <code>0</code> hits across all 2,272 <strong>Skydex</strong> entries and open PRs, and <code>0</code> SIMBAD / Gaia DR4 / arXiv / Zenodo transient matches.</div>
+  <div class="caveat-box"><strong>Explicit Scientific Caveats (Candidate Status):</strong> (1) No spectrum of the transient or arc exists yet, so supernova classification and host redshift (<code>z_phot ≈ 2.4–3.1</code> from the SW host knot's empirical Balmer/4000 Å break) remain open. (2) Cluster lens magnification <code>μ(α, δ)</code> and whether the tangential arc is multiply imaged require evaluation with the VENUS/MACS0600 lens model. (3) The Dec 3, 2026 fade (<code>F210M − GO 4573 F200W = 27.41 ± 0.18 AB</code>) is a cross-filter subtraction carrying an additional <code>~0.1–0.2 mag</code> host-color systematic, though <code>4/4</code> unsubtracted <code>NRCB2</code> <code>_cal</code> dithers (<code>9.11–12.11σ</code>) rule out detector artifacts. (4) A <code>4.12σ</code> Nov 29, 2025 <code>o024 F115W</code> residual decayed monotonically across 4 consecutive <code>_cal</code> dithers over 25.5 min (<code>8.36 → 6.04 → 3.50 → -0.61σ</code>) with simultaneous non-detections in <code>F150W–F444W</code>, consistent with instrumental persistence and excluded from peak modeling.</div>
+
+  <div class="metrics">
+    <div class="metric"><div class="label">Pre-Explosion (Nov 29, 2025)</div><div class="val">F200W &gt; 28.41 AB</div><div class="note">Undetected across F150W–F444W (3σ_emp)</div></div>
+    <div class="metric"><div class="label">7-Band Peak (Jan 16, 2026)</div><div class="val">25.07 ± 0.04 AB</div><div class="note">F200W 61.1σ · F356W 64.1σ · F090W &gt; 28.12</div></div>
+    <div class="metric"><div class="label">Late Fade (Dec 3, 2026)</div><div class="val">27.41 ± 0.18 AB</div><div class="note">+321.0 d · F210M (6.17σ; 4/4 _cal)</div></div>
+    <div class="metric"><div class="label">Cluster Geometry</div><div class="val">r = 48.1″ from core</div><div class="note">vs θ_E = 49.7″ ± 5.0″ (Furtak+2024)</div></div>
+    <div class="metric"><div class="label">SW Host Knot (0.54″ SW)</div><div class="val">z_phot ~ 2.4–3.1</div><div class="note">Balmer/4000 Å break F115W→F200W</div></div>
+    <div class="metric"><div class="label">Prior Art (Dec 24 UTC)</div><div class="val">TNS / Skydex = 0</div><div class="note">Nearest TNS AT 2026aobh is 260″ away</div></div>
+  </div>
+
+  <div class="viewer">
+    <div class="fig-stage">
+      <img src="./assets/macs0600_c01_discovery_plate.png" alt="MACS0600-C01 JWST NIRCam RGB cluster context, 3-epoch blink cutouts, light curve, and 7-band peak SED">
+      <div class="fig-cap"><strong>Discovery Plate:</strong> (A) 43″ JWST/NIRCam RGB field (F150W/F277W/F444W) of <code>MACS J0600.1-2008</code> centered on <code>MACS0600-C01</code>; (B–D) WCS-aligned 4.5″ cutouts across Nov 29, 2025 (pre-explosion), Jan 16, 2026 (61σ peak), and Dec 3, 2026 (+321 d fade); (E) host-subtracted light curve; (F) 7-band Jan 2026 peak SED and <code>F090W</code> dropout compared to the SW host knot.</div>
+    </div>
+  </div>
+
+  <h2>Calibrated JWST/NIRCam Difference Photometry</h2>
+  <table>
+    <thead><tr><th>Epoch (UTC)</th><th>MJD</th><th>Program</th><th>Filter</th><th>Transient (AB)</th><th>S/N_emp</th><th>3σ_emp Limit</th><th>Reference / Notes</th></tr></thead>
+    <tbody>
+      <tr><td><code>2025-11-29</code></td><td><code>61008.30</code></td><td><code>GO 6882</code></td><td><code>F115W</code></td><td><code>(27.94 ± 0.27)*</code></td><td><code>4.12*</code></td><td><code>28.28</code></td><td>*Monotonic 25.5m _cal decay (8.36→-0.61σ); likely persistence</td></tr>
+      <tr><td><code>2025-11-29</code></td><td><code>61008.32</code></td><td><code>GO 6882</code></td><td><code>F150W</code></td><td><code>&gt; 28.25</code></td><td><code>1.10</code></td><td><code>28.25</code></td><td>vs <code>GO 1567 F150W</code></td></tr>
+      <tr><td><code>2025-11-29</code></td><td><code>61008.34</code></td><td><code>GO 6882</code></td><td><code>F200W</code></td><td><code>&gt; 28.41</code></td><td><code>-1.03</code></td><td><code>28.41</code></td><td>vs <code>GO 4573 F200W</code></td></tr>
+      <tr><td><code>2025-11-29</code></td><td><code>61008.34</code></td><td><code>GO 6882</code></td><td><code>F277W</code></td><td><code>&gt; 28.63</code></td><td><code>-0.08</code></td><td><code>28.63</code></td><td>vs <code>GO 1567 F277W</code></td></tr>
+      <tr><td><code>2025-11-29</code></td><td><code>61008.32</code></td><td><code>GO 6882</code></td><td><code>F356W</code></td><td><code>&gt; 28.71</code></td><td><code>-1.43</code></td><td><code>28.71</code></td><td>vs <code>GO 1567 F356W</code></td></tr>
+      <tr><td><code>2025-11-29</code></td><td><code>61008.30</code></td><td><code>GO 6882</code></td><td><code>F444W</code></td><td><code>&gt; 28.48</code></td><td><code>-0.92</code></td><td><code>28.48</code></td><td>vs <code>GO 1567 F444W</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.88</code></td><td><code>GO 6796</code></td><td><code>F410M</code></td><td><strong><code>25.62 ± 0.06</code></strong></td><td><code>25.9</code></td><td><code>27.96</code></td><td>Earliest peak timestamp; vs <code>GO 6882 o024</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.91</code></td><td><code>GO 6796</code></td><td><code>F115W</code></td><td><strong><code>26.71 ± 0.10</code></strong></td><td><code>12.1</code></td><td><code>28.22</code></td><td>vs <code>GO 1567 F115W</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.91</code></td><td><code>GO 6796</code></td><td><code>F444W</code></td><td><strong><code>25.71 ± 0.05</code></strong></td><td><code>33.5</code></td><td><code>28.33</code></td><td>vs <code>GO 1567 F444W</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.93</code></td><td><code>GO 6796</code></td><td><code>F150W</code></td><td><strong><code>25.70 ± 0.05</code></strong></td><td><code>39.1</code></td><td><code>28.49</code></td><td>vs <code>GO 1567 F150W</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.93</code></td><td><code>GO 6796</code></td><td><code>F356W</code></td><td><strong><code>25.52 ± 0.04</code></strong></td><td><code>64.1</code></td><td><code>28.84</code></td><td>vs <code>GO 1567 F356W</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.96</code></td><td><code>GO 6796</code></td><td><code>F200W</code></td><td><strong><code>25.07 ± 0.04</code></strong></td><td><code>61.1</code></td><td><code>28.34</code></td><td>Peak band; vs <code>GO 4573 F200W</code></td></tr>
+      <tr><td><strong><code>2026-01-16</code></strong></td><td><code>61056.96</code></td><td><code>GO 6796</code></td><td><code>F277W</code></td><td><strong><code>25.18 ± 0.04</code></strong></td><td><code>57.3</code></td><td><code>28.38</code></td><td>vs <code>GO 1567 F277W</code></td></tr>
+      <tr><td><code>2026-01-17</code></td><td><code>61057.21</code></td><td><code>GO 6796</code></td><td><code>F090W</code></td><td><code>&gt; 28.12</code></td><td><code>0.77</code></td><td><code>28.12</code></td><td>Clean dropout vs <code>GO 6882 o024</code></td></tr>
+      <tr><td><strong><code>2026-12-03</code></strong></td><td><code>61377.94</code></td><td><code>GO 6882</code></td><td><code>F210M</code></td><td><strong><code>27.41 ± 0.18</code></strong></td><td><code>6.17</code></td><td><code>28.19</code></td><td>Cross-filter vs <code>GO 4573 F200W</code> (4/4 <code>_cal</code>; ~0.1–0.2m sys)</td></tr>
+      <tr><td><code>2026-12-03</code></td><td><code>61377.94</code></td><td><code>GO 6882</code></td><td><code>F300M</code></td><td><code>&gt; 28.31</code></td><td><code>2.69</code></td><td><code>28.31</code></td><td>Cross-filter vs deep <code>GO 1567 F277W</code> (0/4 <code>_cal ≥ 5σ</code>)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="viewer">
+    <div class="fig-stage">
+      <img src="./assets/p1_macs0600_c01_forensic_closure.png" alt="MACS0600-C01 un-drizzled _cal dither forensic audit and SED">
+      <div class="fig-cap"><strong>Forensic <code>_cal</code> Dither Audit:</strong> Un-drizzled individual exposures diagnosing the single-frame cosmic ray in <code>GO 4573 F090W</code> dither 4 (<code>DQ=4</code>), the monotonic 25.5-min persistence decay in <code>o024 F115W</code>, and the clean <code>4/4</code> unsubtracted <code>NRCB2</code> <code>_cal</code> detections (<code>9.11–12.11σ</code>) in <code>o062 F210M</code> on Dec 3, 2026.</div>
+    </div>
+  </div>
+
+  <h2>Verification Artifacts &amp; Reproduction</h2>
+  <ul>
+    <li><strong>Repository Folder:</strong> <a href="https://github.com/lskarada/astronomy-discoveries/tree/main/discoveries/macs0600-c01"><code>github.com/lskarada/astronomy-discoveries/discoveries/macs0600-c01</code></a></li>
+    <li><strong>Full Verification Note (Markdown):</strong> <a href="./assets/DISCOVERY.md"><code>DISCOVERY.md</code></a></li>
+    <li><strong>Forensic Photometry &amp; Dither JSON:</strong> <a href="./assets/p1_macs0600_forensic_closure.json"><code>p1_macs0600_forensic_closure.json</code></a></li>
+    <li><strong>Live Dec 24 Scoop Audit JSON:</strong> <a href="./assets/gate0_scoop.json"><code>gate0_scoop.json</code></a></li>
+    <li><strong>SHA-256 Artifact Manifest:</strong> <a href="./assets/verification_manifest.json"><code>verification_manifest.json</code></a></li>
+  </ul>
+  <pre>git clone https://github.com/lskarada/astronomy-discoveries.git
+cd astronomy-discoveries/discoveries/macs0600-c01
+shasum -a 256 DISCOVERY.md spec.json gate0_scoop.json figures/* results/*</pre>
+
+  <div class="cite-box"><strong>Provenance &amp; Observing Credits:</strong> Independent archival analysis by <strong>Lance Skarada</strong> (<code>lance.skarada@gmail.com</code>; no institutional affiliation) using public MAST/STScI AWS S3 JWST/NIRCam datasets from <strong>JWST GO 1567, GO 4573, GO 6796, and GO 6882 (VENUS)</strong> (PIs S. Fujimoto &amp; D. Coe).</div>
+</div>
+</body>
+</html>
